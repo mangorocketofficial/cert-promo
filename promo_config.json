@@ -14,7 +14,8 @@
     "comp2":      { "sub_id": "comp2app",     "keywords": ["컴퓨터활용능력 2급 필기"] },
     "hansik":     { "sub_id": "hansikapp",    "keywords": ["한식조리기능사 필기"] },
     "elec":       { "sub_id": "elecapp",      "keywords": ["전기기능사 필기"] },
-    "barista":    { "sub_id": "baristaapp",   "keywords": ["바리스타 2급 필기"] }
+    "barista":    { "sub_id": "baristaapp",   "keywords": ["바리스타 2급 필기"] },
+    "elec_eng":   { "sub_id": "elecengapp",   "keywords": ["전기기사 필기"] }
   },
   "house": [
     {
