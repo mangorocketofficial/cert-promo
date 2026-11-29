@@ -16,7 +16,8 @@
     "elec":       { "sub_id": "elecapp",      "keywords": ["전기기능사 필기"] },
     "barista":    { "sub_id": "baristaapp",   "keywords": ["바리스타 2급 필기"] },
     "elec_eng":   { "sub_id": "elecengapp",   "keywords": ["전기기사 필기"] },
-    "infoproc":   { "sub_id": "infoprocapp",  "keywords": ["정보처리기사 필기"] }
+    "infoproc":   { "sub_id": "infoprocapp",  "keywords": ["정보처리기사 필기"] },
+    "bakery":     { "sub_id": "bakeryapp",    "keywords": ["제과기능사 필기"] }
   },
   "house": [
     {
