@@ -1,41 +1,23 @@
 {
  "version": 1,
- "generated": "2026-11-29T00:34:11+00:00",
- "coupang_updated": "2026-11-29T00:34:11+00:00",
+ "generated": "2026-11-29T08:42:17+00:00",
+ "coupang_updated": "2026-11-29T08:42:17+00:00",
  "coupang": [
-  {
-   "id": "cp-9769945069",
-   "kind": "coupang",
-   "title": "김앤북스 2027 무료특강 산업안전기사필기 단권끝장 책, 김영북스",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9769945069&itemId=29243201808&vendorItemId=96161610342&traceid=V0-153-96ff95ba22e6c15e&clickBeacon=9a8ce5f0-eb8c-11f1-9037-51245660bb0c%7E3&requestid=20261129093414521003762030&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/uLaeFTclU2ZgMRl4uLgUKDKGClh8-flFi4rbcG48wgccIXlu8HT1Umajmeomw4o1luzO16A9jc7mZn9vTKy5cM_WZTfrd6KVuJLxFXCRomNopiaDM4u1HkavKyNNBTwFq881u-1gYU_g-wjU5zkVbyvkn_aQyD_stj4T1jfIcRVEJ9xwCnbmgTQVrDWlUIa1oWAeVHvAbNlhBteLvMO9gLV1C9JI8kIaNs61ildlBashZiuKRiEy7EPNtSK2eFRBUPuxSLWTKa8cauyy7QsLi7wZtjmLeFVeqd-JQ3mlmVX-jCQC0fvBNcNzonNGRGsKo78UVp8WhaoiCC82IBx93KJjMaa6P42DggYSKPtLy3aKtfO_0LdJP-3uadCQlbxuQq0AiKfvRSycgfN8B9drNRaqXmZsH2kjkuOVFhLeexrxMQDhFj5IfWSoClIGby33LE0EytnkKwDhKl_HvK8G1qXxKkSKr2tomk8EebIEWZFIPd1M6J9fd5g6CW61U-DBfcXCgM-SSMFEqmk_jnKm_Ss3636IqTdBGwv-lZJllV37j6l_",
-   "price": 39500,
-   "rocket": false
-  },
-  {
-   "id": "cp-9788582138",
-   "kind": "coupang",
-   "title": "김영북스 2027 무료특강 직8딴 산업안전기사 필기 책, 단일출판사",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9788582138&itemId=29307228707&vendorItemId=94478375929&traceid=V0-153-35cafe7fae4f8420&clickBeacon=9a8ce5f0-eb8c-11f1-a361-4c3b5c84946d%7E3&requestid=20261129093414521003762030&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/YZT-hAgkCitCcR-VYVewnoToWcWclQL-rKJqJ3MAPM10Z4zp9l327jmczajrOZScwdI392Xk9OEchw8HqRPiKVMNIKuID1lUVuO9JUqGakZczOaeZGSFyoyjWfbsNRk3E_BzqhJ_1owSePK_sKQEy3VLNcUGFfsKZZd0XTBqkGdGigo-r4reE3zgoYVylwwFAdcwRA0QKmY1jPKlCrmWO3j8GkixUHtsmo7vQWtvGe1IGQmh6fUrB-sdIhmvJafAwQFaU9jBIWvDDkR-VK9vZRnRUteohC1IR8i-Re2G1uNPsr1kOyRvqJfAQ17ecfcfQBfm7XbZ7pPu-tUeubt-umI0_C4Aux_SDr44eRT0FRPYO8H8wZFntBpFkFcoWESVOn3JAoiGSAw42OTXQOiK3LNlxJd6eutIDr_Aez94q9CHEQiZnrhMDawfz0gdGX4UD8ypBORM7StHjQ4hQaPD5LDA5GTPqxuXkLJ6XkZyKzxn3-kPLlmdaknXQUCu9LzJveU6h2ikpzPminRRojA9Vh5xTnF05EICJ8FYsyXxILwwB-A=",
-   "price": 35100,
-   "rocket": false
-  },
-  {
-   "id": "cp-9803432176",
-   "kind": "coupang",
-   "title": "[책광장 모두] 2027 짧 굵 산업안전기사 필기 핵심이론 7개년 기출 단권끝장, 김영북스",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9803432176&itemId=29356431736&vendorItemId=96269350416&traceid=V0-153-690ad13031df622c&clickBeacon=9a8ce5f0-eb8c-11f1-b21f-359b9cf773b7%7E3&requestid=20261129093414521003762030&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/FBg4LoObL9uqroFVFGSjER6KAEsTtgmze64LsWapol78XK8HPYFax1XSXSPKfDdE-DzTKs2r82GzSNp7BXtW11_C1FjA7eP5BlmI-r60HPuoL51bwgahOe1AZ0rsAOQ7kuzVjwJTLUd2gK9en0TTR9Qmth1xeDWn0bFAJADTnNX_ZoVJOvaR7P0JYjq8BdrdQynxgxITYeFBU0kYg7pqvZOYeRiV5OPy6vFmHGRJQmS3Q2yxWXZmMdgnfC2cHwBKZo1x-ESd7-jzjnmi3wyF8VRSdGjarhEbt6LbzTn-Vcg_iHjyo6EyggUIIGhS_MueA_qg3-0sTLL2_Xid3noVviCgubao3_G4wto9uQoFyX53tb_RX9FEjOy9Qt9k50e4EdoQFvd65xi2wkER1ELN8E3nf_3okzubmOYsWDxdodTN2PGAx_DSXM2c1bPB9gxTZnIvJIpQWYgK2F0V05zLIXo3btdm-cpSQfr81zwjkVmd8nPSZzMBa0FgTQrV6H9BvFUCoRvEqGY_5pRy-lvLDArDnk7NbR7ER4Qo9EHX600yazs=",
-   "price": 39600,
-   "rocket": false
-  },
   {
    "id": "cp-9787125888",
    "kind": "coupang",
    "title": "2027 [직8딴] 직접 8일 만에 딴 산업안전기사 필기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9787125888&itemId=29303234327&vendorItemId=96238035087&traceid=V0-153-d9b20120e2eaf7ad&requestid=20261129093414521003762030&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/R-T-mBXyZNbWq3A8R2yYzBX2YWOQAlW5_IpLPRto0vsOhDkBOKRsH9dCrKk-iJIuDcjV1XLLxLSimDCYfUhsYl1XMTCAxjn6nug9FPL-B65bmWekiEyoonn-S5u5OB1GuDdQvDH9mztL1MDeAkLDs01CtvOWEde81v_qY_RLDQy8uKraC7A4ccPxmbp0rW3hUe0_EbwMdhakpD6r2s8oNp0rXsuRdF0WdaB7YAbBy320p0RP4J3BgZ9KnsYTimrAYqET7fSyC0Onca3V7f9X1NJ7j3uOzRv-fqxagrF7IDF607UBvWmbrwQrn6aF7PnBta3LpSjABbRhiPCG7vc5EOAU4L0-qGTwycSGxBHPVvA5iFRa3XBD9_uBDeTRZAhEBdpu9ONXoQT1lJg94NM1o9pevekg9MBT2LPUlmfnls1dYeLE43CWma9Jefvy854x5VPM25fKMq9XhCAfTIrbpCpg95JyJy5BnT7qYzy5fluuBA_xEDgUg1C_vYPSypikJYRsWCXoGh6ieikqJdAO5CZuRaMm8nQ27E9uUGRN",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9787125888&itemId=29303234327&vendorItemId=96238035087&traceid=V0-153-d9b20120e2eaf7ad&requestid=20261129174222641262305919&token=31850C%7CGM&pt=0&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/NSyhJqwNMEFoIZlyNefNGIuQiJoEJ8svj2QUJ0ZXHnCL3aQ85Rno_z2B3649cSi07_lsW893OyNL_uVPl1TsBwOMmGTi3FHYP_Hwh8iC6XmGP5dJ4P5IiUt06VUzPbgzmQpI8spMsmXEzKiV-Thplqm4ldEbwNWhxRRLXDBbtZ_sX1Qjw6s4PwTIeEUI6SLnJQW_ivAzoeppN_v5a3clHBFU3OZZHRCY8-HyhIRhGrY_JNpj5pVx6XW1IKPz0o9vnhSMxgkzN3Zp2jEX0JFInAn42plo1gkJ07mibHP-XwR7zkbqg5-yCBwutBlKJuHZUEEETSclacvTpAyEvNCIijd2fW6PIwVlSpG5tJCEqYNNSqOUAyVdEXzpYQgiZMpAnqYQMAFVoGL9yx6EfBQBNUdEkUsccLGo-iKvp55XPVB_SH_1a4nGm2J4jn4Ag_rOaLDGxQ-nk__BohwmJyYpyHnZ2Yne07tX970_zJ84Yxw--RQgTIGWHGbEFBR1gXtlhXVtvAmsFCxRb9WUD-A9jaMl8wrztNXM2Fsbsw==",
+   "price": 35100,
+   "rocket": true
+  },
+  {
+   "id": "cp-9790819317",
+   "kind": "coupang",
+   "title": "에듀윌 2027 산업안전기사 필기 한권끝장 무료특강 + 모의고사 + 빈출 핵심 요약집",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9790819317&itemId=29313521356&vendorItemId=96213377194&traceid=V0-153-07d1ea4dcfc75f67&requestid=20261129174222641262305919&token=31850C%7CGM&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/tpRIMitOUOrTNZM7ti5AkHVVd_sldGyllBzLwWZY7rqFhOlq47HyZwGt_fNuAaxo4mtYqjER4yI0TI48ckiB9NAhInjVCHYrB2QZp1wr96bhr3XVMGI9gu5i7HK4Oc_HavDHU8UgmgWJkhJfN_Gkl6tiEd6PPsUHi5YzVaNvaASCNtZzES7I9R-ta_E4hK0tRjDgWJWC6aGXgLA8CRq9cVlu_qp_eutFuURzhFxvNjPlOqPazIi0LXLM1lZmFSSJl7qvJNbZ-kthiWeaJJg-cwknkdes1vsyk0NJe-flF1EXhWn8_jRqOX5tlHp-DK_Zyqz5LIZvvf_y4iTHN_AUxy07fHf1VJjFOoFOP-aNSaLP_8YzJ4qOf6_m8i6mkzGGurVQJWtCGjhPi7eyK03bd16IYLQIcARSAe1s90hLuRsa5zUBUoL3hLB34a-eiPylm4Ssm_IAPlRucqA3YjLMQzbGdFuIysNru_liwOtdXw7MYm96mWQX-jpc-qEBi2mQYVkmWDi4Tr1eYfza4uN3ENMC9ww_Cf9wS5EPO4muPqeav_VCCsORa-UwtSk=",
    "price": 35100,
    "rocket": true
   },
@@ -43,18 +25,36 @@
    "id": "cp-9788638176",
    "kind": "coupang",
    "title": "[스프링분철]2027 최창률 산업안전기사 필기 한권끝장[이론편+기출문제편](전2권). 스프링(2권)-교환.반품 불가",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9788638176&itemId=29307474979&vendorItemId=95290232688&traceid=V0-153-2bed7640880cf70a&requestid=20261129093414521003762030&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/mM1SmM8QLhxJTmLPmF9KPw2czuV9uaguVUBTJE2wDJXJfnXKhO8G0-n1mHY-eZP0I4elo7A0oQaZzaxRhY0f7GNZnZ2IvCegwwWuYQKkh68SEnnemScAodyVfnlPYKQYEWTJ4tAUkYljBbkSm4bM_Ur_WmrVX3DH-LqtD2rr5uP6j8HH99lNSxSeW44s3YL05t15hd-P1mcqp4CCGjTOJPP2veuuNmevCDBFBybIdyhvji3eelpNZ-NmT5S9jgDkoW312OYS-O1-yVYMspWJpMjGEm7u3Rg6QCg3uqOG6krZxNbLrWL8f2hTyo12kyjdzUHSzWEONdcgpb7dZM5SsXcsScUsCG5F9C0otyZcDIOZchvzKkYaNAJNdBlf2zpaLWUlhD34aDcijqo-QJFDHZWHVmh6bf6MRvuTRcQhjd-6Ue7-JK-DBqnV7hM0dhtdnBT6lBc0FI-Ia6H7NkdYgKkKBxWhC3qOZFNiPSKHgaXN7ICPEp2HHxhW-YTBFG1sFlyVd88MJDhtT7UGiWjPjl5cs1lQdWbM0L4npRAbKyEec62CSXZ8fnc8tOlA9Q==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9788638176&itemId=29307474979&vendorItemId=95290232688&traceid=V0-153-2bed7640880cf70a&requestid=20261129174222641262305919&token=31850C%7CGM&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/MoeUGmTzPKo9X0EbMgRJ48rjWOIn7WaE0uHQtha5-bLMXu-6Jyq8vohyXvDhe2D0ub_T0SEBErGC1wMd2GZAwxfIjTo2fyJnqTD8WNq1-K2yPqcN9tFv6WprTVeOCvl7A7iPLwGMx5NaYpLhUovjZS3dpRWsh8nE60u3CAoqCEfShJ8dVyJeHYz4VbV9MwjOSbp0hQDZkOe3KWYuD1A3Qu5jg7sPXqvc5JwYTk5aa27LyozYBaOXPn5oHyJ42ZUtzmepgEUsDbzSZm9t7mDqGHYCo6ne6i-p_QUcUbK4FzLHw2kVAm1EDZtGjI1P3o1q8HIp7bALCV1TkXg5EI8eqe7OY6CT8cHWsTnCtYliQ96uaDvZEhJAk5KtTF1p4gvNtJVuKWnreDuLVuNaDz9uvkEsnZquHyFqndQcBoiVy6AspdgedvnMxir3YONOUezltY0GR0l6BCIKOcjQjqrYMJl0a2AhepmKC4nsX8wDNRlkQ8k94655Rw3bYoMkbynCeBefB0rBUD_Nwu0GJBgTTAE7MvTdlMYkKxW5kRSmPuxAmJZPKWutds8atUU=",
    "price": 36000,
    "rocket": true
   },
   {
-   "id": "cp-9790819317",
+   "id": "cp-9788599551",
    "kind": "coupang",
-   "title": "에듀윌 2027 산업안전기사 필기 한권끝장 무료특강 + 모의고사 + 빈출 핵심 요약집",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9790819317&itemId=29313521356&vendorItemId=96213377194&traceid=V0-153-07d1ea4dcfc75f67&requestid=20261129093414521003762030&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/AM64UWEb3Lr_PNYbAOt1VohIvmfMWKCKBzsL3qiRPjw79bXejd-q1W5vgHm77B6jhWMkwumJdp2326h6iI7XqHixffPRdhl9jWx9O5SPtTyuUHO3VOpYbrzotGTlaJZorzXZ98Se3TiwXTkzGIHqf_lPkf_l8bpXaDhsf17YAh6rqTA1LPRdMA5FXfIL_pQQT02rKP7u31uHYwXtZDOiRjxmKKUti4axnJxOiEfwL7DXPsZodLKqTsCUUKjHwIwz5sowp5JwkqmdtAuD14oZKP1wbRuDMaFA7EZ1kdfHTwmHGaG5ySZ6r6-VrTP01uTLdwkXLvnvxEaUvWkEx7RpdANHuty5pufJWvSI1Tnt1ua0JxeQd4hFiAuU4E6Yz2ulWZnm8k_17zXBvSQnH8ZYh94qOSXQcim5LDx1mnWJQgu584OBOwZ37PRlB8yniKGopNFckU9E0A5piuJyd5x-vgeoUUpQ_Ip32P3UBFRPy1sJ90AEB8IkVeEK1XbkcaIaFF8gIaByjuR5CFcrg2Ccj6944Vlz7Rs8bNo9iuHgd4SdLZ0_ifcpL6YY52T3uk2u",
+   "title": "2027 산업안전기사 필기 기출문제집 필수이론 + 15개년 기출",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9788599551&itemId=29307301997&vendorItemId=96224102198&traceid=V0-153-1b550aa2d08eb1d5&requestid=20261129174222641262305919&token=31850C%7CGM&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/TyLfh-IpYKQGH3N3T9wkZ9Ro9N-Vc7ulwGaW_VqFa7VAfItZkCWWl7OuhZA1CBtrZwa24R7y_ePgG7W5mk57102qmS85N4Hi0KfqKsLhDbO-n6PlGASFjvQXLi_dbh8GHSRBQLxBfSq2yTYz8yQ_tlSkEZlZvgB916r5taHj-a1IfXcpUkTHju5q06usOC8XSJI8zSsV8YkhE28NWsZNQGqnr3jPjLUtgGZISGfjSOoiHRy9XG_3VqLNU3eHky-cv3TGJCZAi5FXCiby4Mon-ImvqcDJNyw4fpjNV7JsFJperAMGb0n08ZuL5Ra5rrWo3ZmdlZy9pphSbTahrXpzZn0dM-OoQyUw44qeEcX0cqvj4E9CP9thvr1nRjcc549nOYrYcPP7ygDPN4j650N6OzGn_kvgr5pIEu7nUynzNz--GYhsOCqb3Pnt2CKU5tRbyMXxCiaDvAa6BtBrb_f7d-TcDiZnha32my1dQU_9d6IrKZgI827GDLfnJt1VAquycLWGpAIyhkPNnxEvpyRFndWR0FTWr_9E3DaRDeo=",
+   "price": 27000,
+   "rocket": true
+  },
+  {
+   "id": "cp-9773762214",
+   "kind": "coupang",
+   "title": "2027 에듀윌 산업안전기사 필기 한권끝장 이론편 + 기출문제편 세트",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9773762214&itemId=29257151456&vendorItemId=96177101314&traceid=V0-153-4a707e861d7a85fb&requestid=20261129174222641262305919&token=31850C%7CGM&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/L0oiMTsCACv2k1umLyXRp6CzcI8c25160pYnpL5klfyQOuUgA4OGFBv8x8J-TMpzhjRRezSqYEZ7yoWhQUr_gJwxKJHi0xHoJBySD2ccKNSXleGESHez_2HkUpsO65bkRMp0VKqT4fLB8VBVNPLhbYcitLznVVbXPFb7bMirwqCX8Vl9Z-OdjLQ4rvU1CVx-WwLpSbFQn68klKMHEAZRNRVxlU1BjTrm9AELyib2WbPvzTx-dGzXJ98LOisZweYay9vk2UXHUppZgQ_8NniJmQdPmqk08ABvhaQaN1RmTNaXmghROolD9Gz6LjlpuZn3um2v19pseTq3wAuEYKjKs0h8Q2cpFOoNoscEP456D3lBKI9-IRWLeQa9MDOFwgXLQy3t-tgeaVVXig8Hg0RU9_B5Cn-r4v-3yacyMNOyeR-HxNVIvUBNwhFcDvd6EP-0LHWmTPX1_KnvExTiMcSm8XKlMeNu-KkIOGSTwbv3xEnP4m6g7RY4MVwvN3W8-blDBYiNYCmv2td2BYK45nrxuS8e8IIj5PXRAoAng9Q=",
    "price": 35100,
+   "rocket": true
+  },
+  {
+   "id": "cp-9787269988",
+   "kind": "coupang",
+   "title": "2027 산업안전기사 필기+무료동영상 3종 + 핸드북 세트",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=safetyengapp&pageKey=9787269988&itemId=29303692966&vendorItemId=96222738800&traceid=V0-153-7d6cc2027b759d85&requestid=20261129174222641262305919&token=31850C%7CGM&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/de5_fLqnBVxWVq1_dQ5KQd_pX12z0-gPqCW0vbNnNmBnzq8uPUhBOetehlXYJUYJ0BLL7nG8x5pG84jKaFm5QJaXIzI-3TWKYdGrMapxgDhEWdYtXMPaZZglUy0hhfeLDojCAOaU-9j-qmykKFJ3PQEDA0mDd4RHilNqSlr6zn06OK2IpTCbgKLyzZiBkhYgHeAMQlq-2rUIdNgB3PH4iIY31tupM9n7wcWe62RNAmV1YVzlln3iM3JsC84MEaVKTn75LkvvhHI15ScLUoLyCjn7FlehuwpsnGN_04EBZuCEnSaGbRoPhdd_XfCaiyK9tSw5qUZVX6WNTNzZWSlmCaczvddaxg-4yUggQDUnUxpR4RwgVxBUIBvqXDJyPtS_WsJfRT8RSHmYqnNyRqnhqULEIOCf19vtUyiHcKvB9KK7mX2YOz7oKwZCEourIMUhZZp4JQPJKWQOLp6_3Frgc7r361Po5PKg3CctdKUga34DL3TELoqyUj8U2mSqYRD4FOUaY1eivjZn-nV6sKe1_jN_GuPoa188xJ2t",
+   "price": 43200,
    "rocket": true
   }
  ],
