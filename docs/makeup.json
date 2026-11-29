@@ -1,41 +1,41 @@
 {
  "version": 1,
- "generated": "2026-11-29T06:49:05+00:00",
- "coupang_updated": "2026-11-29T06:49:05+00:00",
+ "generated": "2026-11-29T09:48:02+00:00",
+ "coupang_updated": "2026-11-29T09:48:02+00:00",
  "coupang": [
   {
    "id": "cp-9708507205",
    "kind": "coupang",
    "title": "시대고시기획 2027 답만 외우는 미용사 메이크업 필기, 시대고시기획",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9708507205&itemId=29046268397&vendorItemId=92413743112&traceid=V0-153-794fe7d4aa8ce739&clickBeacon=f9fa61a0-ebc0-11f1-a900-7c1d5972be4f%7E3&requestid=20261129154908475036408950&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/nT5CyWfhc897jG16nRu7TNluCEmHZKp3DVrsk-l9DVIAqHN-8Scy7JShbkH_pf58dgkWNzxI4ayVhqD4EJAxfLkDxX_iZMdYMve1M4pYAnQHmokilAXGbMbAukkeyrrjpQJ_OTC-8u1YNkQ_tJ1HYBGmQNzbpZlOzyofTGfpWXh0Ih2lVl9d1JLTkeXvF3-MbJAyMZUu5pROfX8sCK7BotWxWJI6Z6eIn6SRvprfPeDlO9Rw00pXqkH2T-Ne-0qt3O73O9TYaD8m4fiNnvxVgFay_mXfGS_SGqjPatN9DbsqQXgj2gIj88_0Iqn7m7e5B57HyxMBc-gwW0EOoS118c-SqegLakyTXM7eBpUJ7Cy2oEbbcHMNlENJHpDoJVbuIkRyra1kMAvP1y6gtCoKy6vpcK9XbgAqzR5jprW2jOXl5opbpIqOjyqN8a_xFwBnlFZhJ-n93w4VbRTAIQPPo2r4Nbc1I-dV4W0Q3MNwxUOFutYQVYjTPWkjcA4QZd9Cu5zbVqHuwQ3kWBL1X5f4qWoTNXWVY5L2M5n1GWZdUy8Qig==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9708507205&itemId=29046268397&vendorItemId=92413743112&traceid=V0-153-794fe7d4aa8ce739&clickBeacon=fbbaccf0-ebd9-11f1-a84f-ffe0c84fa7f7%7E3&requestid=20261129184808841059567986&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/8RBPjbFugyolhKxP8ePzd7fwENDIVisph_NuGpN1HZa6cbK61t7_dqqi_OHsNHrIGwIhBfrkLG4gu9vQ1jNPxH_rT3nND5U2kKhfRFNrfOe5LZKkmJ9nuvIw6UxyFGjAhxYtcAiRlFLVmZBZlDRYD9-EWPG6ld1VnrD2bIke-holkdtCYj9PaJTjEDhJMV7ZZpZw8CPt4U3L7O-kD1W5wRmjfQvPBIoXn9lx-S8yONo93q9fTHuG-lSSgx7PGbhLAu2rwp1pKMgd02dsG7tAtaJO8ccbTsFX-7fmUKVJvAVdlrAKGZKgMaXZt0tHGqXwGu90C1PSfFogPL6uo75KVbxJeeS9G7YfFfwKLD9XPfVx2YlsxhDy0l1zIN1wb8UMAiew6KqbT4tOQiDdNIoNMabT-A8D1kAbueylAItCeFnlTIp_y5-RBsj_hm3pcQ5AfWrbtw6GQkurArGXxuOjfWbect8wtCtRekLYGI4rYo-VseoFq2NXvHfZkQhnKQRyBcwN4NUM_wTk4KQhmhPIGr8bPj-4exHZmMqL6mTeGQo=",
    "price": 20700,
+   "rocket": false
+  },
+  {
+   "id": "cp-9773776859",
+   "kind": "coupang",
+   "title": "박문각 2026 일반 헤어 미용사 필기 8개년기출문제집(최빈출문제 60) + 유튜브 무료특강 + 모의고사 + 큰글씨요약, 단일상품",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9773776859&itemId=29257206609&vendorItemId=95252592532&traceid=V0-153-2ee2be3f1d75f357&clickBeacon=fbbaccf0-ebd9-11f1-9601-d7af94496512%7E3&requestid=20261129184808841059567986&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/2BLmXuKYYJAve8Wg2FXd1JFGRepe_by1eiCMND5FzKhXP7yOlOAh7tjGis4PgtToX_XegsmP0peAgu89eYViZcmec3JQ0JsRCY3NB7sy1j5dv6-aN6rYZcc_4E7L2xJWjwgpE3DJq8wgllLAdtvDE95L_oLPO6y_FOAlmdJKFfRDFJXpEDbFSICf-gQnpLy5zJHfqbdI87waP2AmxqZ7vO1hq8MGK7S-oQRWRWn8_RQq2nDQm-vt4bUQDsV0rSdVoA53ck9bT8nK2gUcu9OkrmGOqXQbKQpi3rWZ47MNoql6xCmYZaGBBrrr5QijSB13hLxMyD-Ojeb8mV90MiHhSoFUTck0H7cQFxChJ8lXsIT8hPoMSbggUXF9qhMdw4uJOUlcXdHd_ddxFvpGTvbZxeed_b9lsIZdx6n5YLwdTiRTatf8LdDgSyx88ELTrytQnUmUcbnD6JdlHY88txnhKFCE3FG-iyYYFAF7PUE7wI8pA7KDBJAP4nxSZ4UeneX_qeiRtMDYvpBfp6WiwFUMDsaWa99IRpK0e75uVDcAfak=",
+   "price": 13500,
    "rocket": false
   },
   {
    "id": "cp-9815393048",
    "kind": "coupang",
    "title": "크라운출판사 2027 미용사 메이크업 필기 7일 합격하기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9815393048&itemId=29396558877&vendorItemId=94505835618&traceid=V0-153-787c4f8face68a92&clickBeacon=f9fa88b0-ebc0-11f1-bed3-430231166c98%7E3&requestid=20261129154908475036408950&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/XWGSnhL8g6LOBp5_XSdQiAEyQsI9-dZBeuQ41fEB2NrdUVg0fdmnrqExO2mjyK7LXdNRyfm2zEgvCwYYTuB5pOeO6vOBjgdckXZGSoSr64crRewMvi9SwxQ7_ufNuXeKN_CaueAqi61QF6A_PteJ1WYAPVSBgXnHkPO1BFVktFJDvcAb5TWTL8YWVe022ZANkVn_ZpQ6h6ZGtFPqXFjAn-f1Cx8rC5UEpRkopudtSEtOFfpdTOx3IfbEUl4egx5ScS2sI5ZsYrEljuCdGG_9MHn9pEZW6VvIErmnqKiyKw3L6BV6tSXgUYFDnxEMY_z757AsToCrHd1_FxIqrbRGDM5ipi1AhB6B09DOomvzKHSI_iuyhY_f3iWcgLtY95njYFdLa0BAL241dBSIn4zJ6Z7FKeBb_bFoZvB1qL_wps4LzHj35-U6SVCAir1m7biEMxUP9LMBFLmQRTnRUrt6BEfKFFBfFpgMh2MybBiJjx9whAbfNfgPF5oSY-2YVM4Qightt541MjKRm15KlCc2lnCnQLJqQxEkzPe3V1ktbsw=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9815393048&itemId=29396558877&vendorItemId=94505835618&traceid=V0-153-787c4f8face68a92&clickBeacon=fbbaccf0-ebd9-11f1-a7ab-f11e0ce577cd%7E3&requestid=20261129184808841059567986&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/GoF84UQfFD7wcRY0GmOWVd5lfS3EZ1s2HVsiqttpQ3Ndm9hZBu6G-3bn3dUvtv4t1DqOc9wIReW4M7jUvJd_f0Aw8HBuMyJQtWFLhaxXzFu6Kgsy117XB00iGlXJcryghuIU-YZmdN_OtA7F2A5Fed330el83CNC6lnDZpo5kEIzUZ_kGaRjZnvJMdInUhIYeOPzPo7NjWdCmWs3C7Bc70t1aW_IwRxJNIYw3bykVzcyq0SLgwTrPZVPqjEC-WEoHhwHDWg_yH_DD_Fyve2gi0P3Y10EtIWBSwfWccRv2b5c9E9ADV7Nl0-8itDiYg5oKcqpLsWDl12TxsfXxMb5RVl4suMq1kjFCtEKxv03yebiUIKZcE_HqDdq5Lencs-sh2Iefz7rUIEUQRNFUR1xHMaTfoO4eGPDqUGKUD6FmLssAmHoucFfEdYN4ON2s-0Pt5vwgs0FVsZdlYbEuH2dw3tEdrCpeewXf4KVO6VbKWaf3jzj1xDg7sh3jDz-URi83BvxxF5ErI9vywns3LAONfw3fhU5XYNgBnH7d3xR7IM=",
    "price": 19800,
-   "rocket": false
-  },
-  {
-   "id": "cp-9814970736",
-   "kind": "coupang",
-   "title": "크라운출판사 2027 완전합격 미용사 메이크업필기 시험, 크라운출판사",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9814970736&itemId=29395268765&vendorItemId=70173730984&traceid=V0-153-6b98a1bd271f713d&clickBeacon=f9fa88b0-ebc0-11f1-a93f-b31cb39d761a%7E3&requestid=20261129154908475036408950&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/V0yanklad45pQNQXV9xxQek8M59Pc2n6Ua2I0oPckJLXm9UEYaUA4Z790Cn5x8X79NiF8LbvUJFcN0rn8pL02svwG7QRrR1WBootTJOZMDlQlQR1Phh9-dimsLEVW3JGwyAkn2Y-B7M3hpu4iqdm4f0MnfeX72CfymFtWRbnFerRS9-RjdHY0vsLdEGHJDLzCq_GiGGtAUijJOtVRT8rvRMQNxKnVilqDw0ixWofSFrtERYiVFv7mHIAbNptc51g2qDgzEnDHQdmpduvZS2B_09aQvFmC26Gfz2D-ytUZ410U54OHVjAS8YWFJgq-ilvgyX-FKOs77_bboDAmq9H5Jpa7JlVoNZlQIqPpG6aSshYJ2BmVprXNYQ-rf44W34rHtTbQNbHcHS75213OddsX9GK3o8glljxn_OXVuVe2OjIU6bO0Fh6iwORtqpu_umTXJBv-uVLuemlB3-D_9-171XZPIV88uo3tArwBYxuqf44P4oEbg0PE2JuznCyzThjHYpRZJRME7j9qV9VqCCI0Mvq6DgMnd2DUqGpuIt6WNNz",
-   "price": 24300,
    "rocket": false
   },
   {
    "id": "cp-9823543137",
    "kind": "coupang",
    "title": "2027 기분파 미용사 메이크업 필기 : 동영상강의+ 추가 모의고사+최신경향핵심빈출문제+쪽집게핵심요약집",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9823543137&itemId=29422565890&vendorItemId=96332614510&traceid=V0-153-b7782c37776b423c&requestid=20261129154908475036408950&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/nXZALgzi5Rohv8HenR8nmZ0GaWmIsvK7Z1v-s0KO5DNbwjGkdCycDagpdyDc9sgZgXN3hlwfjugla795BOO7WAMM60QUuZEkp21SfnFWGA4AtEzLU9kTs9iBSEb8nstnXPypPeDtVfAW4bwMzLQ7Ictf6WNnQSDE10o_oqJdCKiyzsJb3JVtuP5OGAye5XIY0rBfM7fv_SJRrTwE4A9U7kzEs-KYjcvDH-C8JPmmSriBMpvIZjPY5SoqmUB4Qf2qs3bbP9ceWcd2TcD6jQ0WR136x1oqdQQTLyPFHKl8KteXdsM5v-yRIUXhctLEPBFRVseolYBO9-Xzw_SZAILakxrqYiyslawxanu3encq1Bccv-aWSfMuHu6QafWZg3Qd7y0KNATAh2VhbraaMqxksffwgO2twE-23fnp1NPBBLbbHYsBUVOhI0UMYpCqNtlXD3t5hFOU1vziV8LSJCjwXLK_XR22w6ytVBfMaUPulD9NRhvkB7AdvFu3u7atBx7o3vVRMp9YwQT1V-oq70AhWdZ_RNpdN_vWgNyiuc6pD3VfEmJaiIxOh0NKSA==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9823543137&itemId=29422565890&vendorItemId=96332614510&traceid=V0-153-b7782c37776b423c&requestid=20261129184808841059567986&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/He3k3rqQZ18tC5uQHaeOWmF4b5Gi3BEWSSj2f9KfwCbarAABfJukAE4xNPTq_gktaNvtpjA88WKbxSWZzfCZZKTaHJndZC5-FYNvsq-bw5M7FARR9ggo7w6gX31QHYfVaJ5wX8Il1kQhEW6JV4vZGz7LCBOCJcvaVCg8BLESbQaQUWnaD-FebbekuNRHcFh-p4Ld4MPasS8poSELzZlrPMnRzmCwh5VsZUjRugAysi_vB1fXYJ5dGQMC_F1c3tr_VsH2rRU8_Qc2kAOJwDRAeX455NtLjY2l8Be4CX-sPBVX-vr-x4bAbnT0XOtH7FtduQGmAIOssfCaC2SdGdwcDpdQqvqjU720aSftMhmrleQXJjBmCA7aaN3fYnmswoDLFhFcgb6Kkr38AkHez3DSeCp74ewtp5olRSEuegL3gOdIow11qJcwH6eksmONcsw68TrtVS-HJSdG2o-Jb0_RXb-jN4yz5ntSWs19gWHD85Yg-PQuPJfJdi32Y9GYgIAhTPjbVcH7sIsdHasBmr2B0DSfoFtpIcMOqZ88_m_80ssXm2sfa-Je9Q5wuzY=",
    "price": 22500.0,
    "rocket": false
   },
@@ -43,17 +43,17 @@
    "id": "cp-9086830764",
    "kind": "coupang",
    "title": "2026 기분파 미용사 메이크업 필기 (동영상강의 제공)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9086830764&itemId=26699647068&vendorItemId=93708718273&traceid=V0-153-9177cd3a08717c67&requestid=20261129154908475036408950&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/3ZPX7UKeTyujg8Qs3dObhRrGKx8_JMAbj5czMMLmd0zsYgD_nRWkkhsu8HRqLbcleQgYCd3DmfVuNSq_TFtD9fHAVDri0TRDIYd_P5nUsmcXeaJ9i9dNvh42KNjVGbB2cB1inBZsNJi0NclRgRBlg_1gbVFfNmdIbD1_5VmQOefDx2hISsg-teClHqDhmAonJJurYgoJB3k8V4cWTZiyXNBzYrRYcJs3HHYOQY__MDW0bkvw3J-Yxa3TcztPK_DIRG4zUShPgu4WHhNqSCMtvdNmB5-gbsTFyr4e8hyWEmeUKVe0FkcRhteAIzxu_jWPhb8JipC-yOmThYLrl90tXcioqQQi3_ityUCpzIUN5TJSnRf8BE9CZLDTI48x7KWIhq1El8UM04q9Ywe6tk5MAguO6OUkn6UBzUXDofqoz5F1SrYhyH8aVTQH5jfVoIuAI2JdhV0h8wsTqxTOgsTFK8OyZhGo09Lqkx_GrVnBFQAdUgp53Q2jdng2_0qh8mzkxNgIf6adhbJ5wtsGlNPKc4190S9pI4bCXmxhKA==",
-   "price": 22500,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9086830764&itemId=26699647068&vendorItemId=93708718273&traceid=V0-153-9177cd3a08717c67&requestid=20261129184808841059567986&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/wVfWUxs-CmtXdXa6wexg-hvUbND7EMc4r9-RdqHcMuNJTD0ycvnt0yUdCR-J5MVfNuWjsjinFOcnbsHp7oo2-J6QFAwNve0msivy3-hauVx0J10Uycaa_934T9j9zzBJJHymrFONOgrTv1lRtSCCfWR77a62BbqGQMs_XX6RbYJgpxeYBc8L4yKN7AWsIwMQVLbROBXeWsvBdwLSHznxB-8VOJOQUV8Rn8nqH-XZGR5GF2xNcZjsuztJRdIlrviCfBpzEQVwRHsFQ5PFNh2Zj4LXNQTYcvPJJPiMK06qO6aLzWdtifqI6blbxQ7Hz3VVVN79oHIDoAVhyOuhJZAtHmycuHg-bnhsc9XRX9QbdkNG9mZGW8jylzJ6cq3eJ68o4LXQqOB09o7VFu66QGEhEneeWuZiEV4F5wERU8eEYGw-DTljGyV4i0Lndf15q2xBpyzy6z24u2penH69dxD2R7-B1--8Y3mESf4nBYfIqMt-WLuZ3cPvX87PPw2jo2gYuVX8mgqfQYXbY2QEpNRA6FuFIGZ8a6u1r-jH",
+   "price": 22500.0,
    "rocket": true
   },
   {
    "id": "cp-9816439362",
    "kind": "coupang",
    "title": "미용사 메이크업 필기 7일 합격하기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9816439362&itemId=29399904547&vendorItemId=96372042759&traceid=V0-153-5e15e2e5711c1848&requestid=20261129154908475036408950&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/FchiilNQX8bxUH_MFb_wTe71VIfSAd7GY8BP9c4SQy0jZGH5dNrGQ_p1DtaW1HNIPRj9SJD6SXJFEHO_WIMie7jzVAwus4gyFV9Rcu_F5ST0M09uFaMUbUgucvdtfIvm0DWPJt3Gy9wvt8wgCXB17IZD4le-HTcSCEEwVUzUZ6_WNdDUNQQ4gjFbBIwGmv4vG9aM7dqiwSBKFnLkTetFFr0VFlOKM5vTMInddR-dQqLI_TSZtmYAm-WDi_PAl4-dlxcarLqaiBOH8GhFHzrSahXDJWMcUe8sxspuK7FRdm-nvw-CTmNzLbbwcXaK91dB3xZ9qolPIifTy10MACQSSLd4XmfSkrOahWCG_fMVCbu9zxY4Z80pXmHBvM4EYWLDK6MTZMFWQyPudvz5FY298GOfvY52HH-j8XOXIlEBjDlEP74HyVa-EVxFFns355QwhFo_tIdVGyXyuXLafMcl87uHkN2f2_A8duzB7zCHqRTe0D1IlV7GdUcc23quhST2lWFGiYt4cJSM48c19OsZjqbcAq9hEPAmZeMYNg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=makeupapp&pageKey=9816439362&itemId=29399904547&vendorItemId=96372042759&traceid=V0-153-5e15e2e5711c1848&requestid=20261129184808841059567986&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/YdwTiSHRPFSY0d2KYQFaxkz8J2QwkGLOrizz0RC01g3ntNUAyKkEQ9_AxWekg73SKBQIdBGfLQ1ak_ZixotykrKigEKZ_PXnYwVLo4veAF4CtJWsKS-tDKErTUajY8LiOIKKaHIndV85CtyrfPOuEWJlVWVjw3qJIuDR3D0qeMzwsdDIwrK_AxRL9rE_bkS6LLIECmNdTAEzG8b-UGB-QbKd8OR_WjjIbd2Fmn89Xr_RksFJKQVfXzP9p0t47_o4BdJO6CjBI_cG-Jxfrxwetq_3-b0W2eH0KQTaz-Z_n3Rxodtto2xAquvqXWVNcEOfFYMLEdx1i6-uiTkGxYq3l68l7Acy2Ou924lHssMnapN-vTphPOTJ47I-rzHp_oynyWPfgNO8VOZZL4XmpHal0mZwweDnxjpOeXGO-DRRGY0eInyYV949aPM-IlmyoMK79wI90SgFgsNw08QhAyBcp0_m9zyigjD0adBoM0xazu9XK-I_aQ2wxPRYlPSexTn_1xKjldwbvOyTUY_4Y4LYGkX_qLSjF9TpXwh5",
    "price": 19800.0,
    "rocket": false
   }
