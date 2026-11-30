@@ -1,41 +1,23 @@
 {
  "version": 1,
- "generated": "2026-11-30T00:06:51+00:00",
- "coupang_updated": "2026-11-30T00:06:51+00:00",
+ "generated": "2026-11-30T06:04:24+00:00",
+ "coupang_updated": "2026-11-30T06:04:24+00:00",
  "coupang": [
   {
-   "id": "cp-9716092899",
+   "id": "cp-7817794725",
    "kind": "coupang",
-   "title": "박문각 2026 정보처리기사 필기 기출원스톱 1800제 + 유튜브 무료특강(프로그래밍언어 + 25년 CBT) + CBT기출복원 + 핵심요약, 박문각",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=9716092899&itemId=29073502448&vendorItemId=93836379467&traceid=V0-153-d0758496899313b8&clickBeacon=f4d1c3d0-ec51-11f1-a776-91c268db8fbc%7E3&requestid=20261130090656833017122536&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/JNjVyCy6IgXXAcf-JNqPE_KHvkgMHDGLvRKJHivaodFEkxTSEgZ760cUcf0J1TH7qBHp9vKWKKbPw1Xuu4goS_8thC0LYwcnTsHn4GQPyml6_7Ckk2FCeos7nVibNlNQkUPZGhldhgPe5ski2Wo59JkrhynB9PTobsI5VkGVLYYjtfBq9XlAiFByGLuFkVs5MshgcxoUytOKPE5uZJf2dJCfMhOB5dXW-iyw7a_rI4nbJTo4JM4LnyF_qUxcn7hCbRPxR8n38Qhi0ezJdCttAFE3hxdfD-xYdtKYBz6253MaEjP00ZResq685iQVhiI6jOJKCkwPoYu5OV11akEgilYHKsQx23b4jBV_8Kep-bOdwvn4A7zx3ImIVbiTfMYFVL_ovt-0G11ZHKdMzcg_6HiMaaucfY6v394e8IPFQtn_se51-Mq2za2rg2qjQjHEBoIalWG8f-cR-fWglLCj2TSNwlS7fX3miAQ4HZois-L8QbU660VyJfGuYVIBE-KUQeHoevSOyvLmcwfGQjdoCgyJp9cEVDBPAtY7lhgzjvvo5w==",
-   "price": 26100,
-   "rocket": true
-  },
-  {
-   "id": "cp-9789252637",
-   "kind": "coupang",
-   "title": "[책광장 모두] 2027 해커스 정보처리기사 필기 한권합격 무료특강 이론 최신기출 핵심, 해커스",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=9789252637&itemId=29309115759&vendorItemId=96224344797&traceid=V0-153-c4a09b0468597e47&clickBeacon=f4d1c3d0-ec51-11f1-a9e6-0f45cd33d0c4%7E3&requestid=20261130090656833017122536&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/Y4HDp_Wg0gtAVp6wY_MvKF4LDRUS4g__lgyg7E0cuo2X_ZPrNgvsZdzLlip1JuszgDehzkEbltgt6MK76P9YsLyyBTolG1F4C0OuHiJ6EMtMgK2y-gfHykyG-PjP7o-qzKkhaBxxSXPbFaaMPXeu-3mMvMPkfFh--hcECdjhWHMvYM-8ct1E6zNI61l5_M07PHyheO9eBrP9AZVaU0TE8s4IRrdZ4KbzRx1alVF0rSykHa3pNsMHzODwWA7yHy3hkbGYfwMmvdNoRNSgLQRZoAdVzCWjxWEk1yU3FIDsF4heo_N4Ucjk9BeIYXI0hnbgWDXytYQKuVls4ANI5g8O8Ej2L0R-KXNIsg_RCZblxojeNEj7UnG51zPO-VBJIjFh2xK7zZPsOo4b0pUeFpNlR500-TEya6PRBHafmU5sz3I8g3BSvpQBozTcI8DgU2SrV1X4KdSB4LUBy8WWTCL1ZG7rTAOiSGCMBoU6PjTFuS-0FOn7aC0JVx5wqEEbzj6fQ2Ol2BQ5xC34jnqRdGN3eC0uKL3YP5E3khkxkc1XLiI4q2k=",
-   "price": 35000,
-   "rocket": false
-  },
-  {
-   "id": "cp-9324105415",
-   "kind": "coupang",
-   "title": "수제비 정보처리기사 필기+실기 기본서 세트 정처기 + (뽁뽁이 포장), 수제비",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=9324105415&itemId=27638107199&vendorItemId=94600802372&traceid=V0-153-f4341d03d8856fcd&clickBeacon=f4d1c3d0-ec51-11f1-8c46-a0b5ee38ce29%7E3&requestid=20261130090656833017122536&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/a-gZ8Xs4fvpBWyGrax6Z3reLsfPP0BNoWWkB5s4dFcGeyzROsqfKpnAcaUwm_sy7DQkd3xBqzhjI3yxBhUFtVnlBhO9W8kEK0dcN_k4HXR6qcBMe7LleAhhnyIt6i1s0BC6EtdOj__GwtSZiVsi6NOss1FMKIk3e_-sJzX-jNarKW9ah9PCEfc8FkjDrrf3NPUCY_msAYS1gJ4NH5B_gX6A_95FBV7b3eKBlLHST02HMoifiE1sTi2Jq1VGhWjruHOZOkAriuA8gyJOKx_zNBmJS3O6B0oKWSY82MTWqLd9vTRw_K7ElvcHNx_ac_G5hDwH-lk3xUH2zmbq7RljFjZHJhdi_iHgi2uX-Bx-Uua7DHPATSGmI6Tj9ibaRTxKACMPWZGYo6j8rg89rAqk2Zd4whm5OzHBlWak6tV_gABQzUpaGTvZ6_D0JhpTxWlWplqb-Fz4Wdn8-bdkQRIQRE1H7dK2naC97lNj9BaCvt9wHU-h434pZ2iP9D5bkqdFRnRhYO-W_mqOp0TmK7eecSEorBZ-ZZvQpuE0wWfcrEXBQxQ==",
-   "price": 68400,
+   "title": "2024 EXIT 정보처리기사 필기 기본서, 에듀윌",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=7817794725&itemId=21225313094&vendorItemId=81012182421&traceid=V0-153-e2bfdcfabe65238f&clickBeacon=e936f540-ec83-11f1-8ed5-2c7200153e17%7E3&requestid=20261130150432220101569868&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/OSWiGVajSoR5AHqtOQnWddf6lnr_n-YVJ-V3Zb5e2GslzVcY3cJqmfXEo9wNxusf8sCRHCziPOZWLeekTvvYtVz1jv7A_4mkx0HqAc3khXvv72h19rl7rAGoDYol-4PbYNFVyWmX8jY9luQPJPFmEp_uHU1GR4k4lM3TVh0y5sUbnGi9TGkSgjjbQpNtr3kc3l81SIdvB8TFvW7QRhHtPoo3yNRGX1qNDiy7B0AYSJ3k49MHpvpEMEAk5sdcqJKYr4Z59Smk054mifIcdUF6MgtSyyYhviU2BN6VCwwu8pTroQK7hKpgNeSUnvUHBDQIVCS2Q5DfNnFc3jjjdNiv29iVWovaOqo_f3EC6DOiCc_s8_hXG4xP1SuvsHE5awnDMttlNj-Aj3J1toTGUTRjgAdW-nkM3Q9yDDhkdMXpfldsnmMSPdiBz_ifNamUP9kmDKl6ta8RrPfW3nFqNqB1Y3QYiWY6YICtiNJa8dbGpphajWwqtHHfF_GgBTwt6jW5TvwE_JkniNq4BohttjiksOy_l8EmeYbcDS7x6am4wiGsBw==",
+   "price": 31500,
    "rocket": false
   },
   {
    "id": "cp-9776869857",
    "kind": "coupang",
    "title": "2027 해커스 정보처리기사 필기 한권합격 + 무료특강 (이론 + 최신기출 + 핵심노트) 개정판",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=9776869857&itemId=29267857938&vendorItemId=96252896560&traceid=V0-153-1e6ff556ca734e62&requestid=20261130090656833017122536&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/jihRBlP1V4TLQ2QcjlokNu5gBbXNqvvkuqrn2zrjKRF2N5lqrCtyDGcUyYb4YUR3kX-7IoeD5naxHyFa6kos47_z4qbN2whqgDi_pPAZvZLf8EQ3DJuu-FJaZnPj9GUgJg1fHcUlzTOTCBWh_3vJ0isBH9deXnPGUkKiRGgwS35HjRkJn1x8j0Zh-bCh3GkKoHpHtkczpDZxwBD8Pqeihd1PaZ0SkTobP4qzuWZiK6AlAiI6LAkLwCF2Qx0JQO9kM2DhaM30VQje0XUe2J3Q7dgVehJ_s31Ve__NgtVQvs2b0KoERT-ST1IgD2ffUBNKxLWn3qLyHt8H3MksK0CVOZ6CdEFKhe-o6jznTraVDgbSEKMivXuO4_2qz3W_UGen5SnM_sVRA1YwFFzV19rY0ArmXcJVmj7LJeZhATAlPmzNWpmZO2lpuPFIvfSS2zPP_OGuVaj0Falo11jhsin_pTCb03ZKCfSR3Jborw_N_Nr1V2F34ncGQwGZpNanXQgapotAdSOMLLRqZHJaTpIrXDoxcFgixbYnNnOTUK4=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=9776869857&itemId=29267857938&vendorItemId=96252896560&traceid=V0-153-1e6ff556ca734e62&requestid=20261130150432220101569868&token=31850C%7CMIXED&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/pa4YdBZlL9j4qCYjpcxwOkL7U4PbQZ1tgftrPqquFfGc0ipqpaZiyAgeQTeoYb5jh4RWYKd2uAjl4y79Zpvw_ZYuStdZgL6hP-X3ZegfIaLYOcTPXbZA5a7coZi7wHZlJShEjbRl31LVaRiYeaHjPxps52laz9iQtDXWDSNvgr7UfWWOchXSnfOWDruR2-N7FF26HPwP9nNkFBxcYMfWUeKMu72ljK0hwG0y-2Xg1xNy4Qn2CLyrnor61Hl-ClleUBeDKj5sMXAoXBlipnPCIFj1pLgQUF4zO6V-lA71stJDzjFky1F7kqnTQEzU87vuLylLYO5pBnVrmEwLVeDDaktwh-KWxLu7qpoRABCVUNwr402xnbMA_LLXRA9tGNWpXPucWn8g6D6NZnD_JYkyDWKQFgm1o8p-iKsLLOjnGw2vy1ziMfYWFozvIyk_EYLhH8_u0b5oNFPY7AQiBIh3SHxjWYgUZLgzkbQIkxlatP5toHqwvYsds5Q1PAR4z_01PnAi7eeQMcVG53VQ3kd-n4qWNDujqHfCKqRrdIA=",
    "price": 31500,
    "rocket": true
   },
@@ -43,8 +25,8 @@
    "id": "cp-9131562282",
    "kind": "coupang",
    "title": "2026 시나공 정보처리기사 필기 기본서",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=9131562282&itemId=26869673850&vendorItemId=93858552446&traceid=V0-153-5e6f72e56a3c3b6a&requestid=20261130090656833017122536&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/1bSJjdPPbIJQ-5L11b8glLg2AYf7NBHv8dtouObOhYHHPf4mVN7cfojwHZr_mW7N47ksK9uWWZUgGNthR_D6GHEyWV2GX0-ivXLhnxYJiTrhVp3eaZWMDTq00UsNrEavtqx4sk-eNWljcIuAsO1VGo6pjF3qq91cXWzEZm1FGja6ahKo-KKPu0xvl8g4PYerSnN6gVEBCS-PGtid2CILgwPHb9Deeu3tqmN8GvxBaqFfestGYKwt9arkPMq3OB-SKisuQaM2aKq1w2GGODpNfsMn6dH8sTVtq3h6wd4Y9O8Zqn-AYPaaOI6N4_rnl0-uevYIjeKp_xrOg_m0XzitfVcswpxr7hxTEhiZCzYsz8BMicZQsai961zI_2Fiab0FaHdy9zhP7f5K-ej0unZeRAAiRZJlmhKqYdh-X36ge0gw0UdWHHMHjD9GD-4w_-H3d-ghvo8TehlXPiBsZTa1LkBrvV0A09U-UrKaFNHxr1jwTxkYNJHZae8uPNQhKUpvmRi4CEdlBsYa8g2Ino-6txgAP93eHrAZJa1lu5o=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=9131562282&itemId=26869673850&vendorItemId=93858552446&traceid=V0-153-5e6f72e56a3c3b6a&requestid=20261130150432220101569868&token=31850C%7CMIXED&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/UQD-Lk4oYwqhmgLEURCud9GXLd5f3R242C1HJawdGrcZLE_ooA3oVB308DQF0dMmEgK2vanANL_cPTm-PdapEEqccBFPFlsn8EOd0CDNbEzZIzLlgD_u5oylwwnemympGE2i6mC3RO9FyqSd__WxcYMFV0t7We63i_ZeFsHBOOYkLvVgVEZ2vjLp5X65z5T9o33Yzqs2E9rh7fQshvUGIn5PPpgzkZ_3RS4POXEzDe7Oo0Sl_7uYcmpuuQDah0rW2wGDgMuh4i5gJHKLLqh4kfXk2MHi8M279dxYGaYokhETmNsbsoIsJB85Hxro3NFyZQqUQtEfa755t72LaW0xTKd4TrRdMVyX-lCv2lbCeVPa5pYV_Myws0emQWQT2lDgjDtcrJkSRvregrEV7v1_nlNdqKaCoPYOFgAdRa3UhJd4Aoi1eNHQlHD3Xjj3MGA_kRjn9iASTHeECaGKGYZ3c72Wkh0mPCJVE_Eq7cfoeOEQPFTlpokti-7Zq623CjEoVZCxu0oUK_iLMH1QGgRdJCQguVLNXJZ2jPt7p6M=",
    "price": 31500,
    "rocket": true
   },
@@ -52,9 +34,27 @@
    "id": "cp-9795099225",
    "kind": "coupang",
    "title": "책갈피 세트 / 2027 수제비 정보처리기사 필기 기본서 수제비출판사",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=9795099225&itemId=29328302246&vendorItemId=96242566562&traceid=V0-153-bfd369528dd8c3b6&requestid=20261130090656833017122536&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/qMo46dKuL84h7tmqqKrIZok49K0NDCFP3-EZILMnQWr4cfBQOZ4o_VFJqhxMMrnswGd0sVpXJb1YrolIGtnr315CRU5xZSkBShtd1Vcyp6dfk970Y_onOJxH--GkVtdlJ7Ha6Jq-P_TMnArRGdY96Tq4E_8KMgGT11H59yfcgqTjbjXLs2EnvptHMk3c1i9D2Vzw4KQVXQSsU71DOBdL4YsdMZXvxtJGTVt-0Pf8JjGQ5y580_GyngIrKIGA3XQD8sOeYdp6mOme4RaeKiThnA8_4Y2G6XE9ieBjNucI3R0jtYetxz9bn6HHMfBU85ixdN0vg3EC7SeWfCbs6aUppQQhWedqFO9-o1TEXjb_f3-nqpwmPM0WeziJ7Eg0An_7yfX2QuB_woZN_0QkdO9wT7p7uvN6d0U5DygntTRsinwpzp24A5lMfain-Es_zbioul-qh_Ndr8081SBzYA9BO4_fKObcyKhx0qA0Yhq32cazEKU-zWlDaDqlEuz75AjJmu_G6npIB7i_itC0Z9fzxkkZWdm934-A4E8_lia7gju0xsAfpQ99TwNRQhbr3fM=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=9795099225&itemId=29328302246&vendorItemId=96242566562&traceid=V0-153-bfd369528dd8c3b6&requestid=20261130150432220101569868&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/XIn8UzFEGqEu-YecXIhnFEek1jdDNSasyxXLrnFzEO5LUOABnnSyTyG27dCs8Deh71iohJ7uczGhqocAwxkRiNCnKSpmM7tid0zJdIU91m4gc0MdS8Q7pztzqVmuU5h-4p4_8hJgmjAWh46iwIs01OFPzy5LCbbvS_WkSdk3Q3d-rx_b1XuVh9GNUJjUbtj45Yh-lKmikQl-QeGRQur3CdEjj_lzBqullec6bFDal7x5s45nk8tg9_sqCrJ9_36nfuKs7jIATVvAFHgeHwS4-nI2eKk7RMrOkg4rCZylaeWeKfVTRIGjWJTsy4LxwPiAXUEMEQZ-1LxdsPdT_3Jd-agMxBk56UNvDuRHVWtG4FRuVOXI0j3mXDh_z-KdzfMp-Vmm-furDQ4ZxFhfYn-W71s1JoZtKr8g-Exxdu6qLUigit7IFOQoLaGnYLf8giAr4CskqVhgazpUlHG8sG0719753UbTpxk_JmmP24AqwdG56Y61byCQLmxWgBOicFVjn-alzXGk9Hr_iYuPElzUF7FYH4VUsI1Ff2ZXFkUtBE__oASIDGg7GPrA2poWNYU=",
    "price": 33300,
+   "rocket": true
+  },
+  {
+   "id": "cp-9795076036",
+   "kind": "coupang",
+   "title": "2027 수제비 정보처리기사 필기 기본서 1~2권 + 별책 분권 세트",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=9795076036&itemId=29328229995&vendorItemId=96242496402&traceid=V0-153-931c95bc781a65e2&requestid=20261130150432220101569868&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/ZUMjW3PwppFnyliVZaE_O5OJrkMjZ-sy_7k9nnSdvYhrH5JXoOKMVifSOimnCL9l5yP-Yw2ZtKUbeBTwCVo_F_6GDvTeLkh2Aw1ffdlGcl06B0wJbmVNEX0NQuusujTjy8ZhFYxzx4zTbd_6YNgyv06Cavk9MDVAbWzmB3jdY2_Rthkw87ZmvHSUNKJjwtUTx5sLLyK6RtlZchmoF0fVKVYzOj4z_PDvSB-b0mFEDMl12VHyjgZgPHGHv9XgC4FZc2eP9XHwTpAAgAdsbK2S2BR0dNVe6HGNdWYL3NEYx10W6d4d_iUsWzqedE3FOEHvfL5oFj4gyOQHLPFf9aG-RSgeYW8l6lxElXVP7GQMXjI-xLLydoDfJuhUrgpqKhhjM2LC6pYbLssEYXJLUfec516r-0CNj-cSml8gYxJA1oeomSOOICjzzhr_HchLILiuuYb4Lnq24z4dTlmX39y76kF8ntSfZPlJE-m8jTfRJumtrhsrItf9tVoFJY4MurkcgwHHhdh6fdXJrb5Uw4489zoeP0cls1L-eoee3dU=",
+   "price": 33300,
+   "rocket": true
+  },
+  {
+   "id": "cp-9795095557",
+   "kind": "coupang",
+   "title": "책갈피 세트 / 2027 수제비 정보처리기사 필기 기본서 수제비출판사 [스프링분철 3권-1/2/별책]",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=infoprocapp&pageKey=9795095557&itemId=29328291023&vendorItemId=96242571271&traceid=V0-153-fc0cc151d533a378&requestid=20261130150432220101569868&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/V2gUtI89lXuDZ6s4VwfwwaflhESqQW3RW_J6K-cGXNU9mdKD0WGnHPOOKcM8ZBlMLk60OMl7VDmp14kQ0i9t2_V7r9xR0kT-fJulkqMRTgIBWwg8J-HyiMv1R1Vi0_fJDDl13teeXOHWZW62DSGLi1YT0HMMimX35ormM8lBA4LDq3dBcm0JCeOIW3wYnsnGXsN4lsoW5jCTmovUI6LYullFlvVtmLthREPxNLA84drxOTKAdF1a7J5LeJ5EjxsHAkAceM9qWuQRHXUbtKrvgFQbi8CWjBlk4ynMi7IyEdUGQwLcAZRiUoMRRTh3H-lCtYk-y924nQs_VseFPuy-WzR_obXzgmLZlPMfmCVRW4VHglVNMICum0sPSIJaAnctYfGWulFIFQJ_Lzpl1h6mZ_ny2iEBgMjfYO8Ukt62G397fGmXbfegcVBQ3D0wTnC-mjWRNVPAWTVfp3gqV-Z3nDuDovFwmGWqKkuOOJN-D7XCvaiKuEUgr0gczZBjFQKye3Lh2lmjmL2ohS9TBI2ukgkrhYmWSdMtT4Ni9VvPjwwIs0MPoM0Ij0SSOBif",
+   "price": 39300,
    "rocket": true
   }
  ],
