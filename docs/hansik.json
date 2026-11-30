@@ -1,41 +1,23 @@
 {
  "version": 1,
- "generated": "2026-11-29T17:46:06+00:00",
- "coupang_updated": "2026-11-29T17:46:06+00:00",
+ "generated": "2026-11-30T03:27:45+00:00",
+ "coupang_updated": "2026-11-30T03:27:45+00:00",
  "coupang": [
   {
    "id": "cp-8487035469",
    "kind": "coupang",
-   "title": "2026 한식조리기능사 필기 싹쓸이 총정리문제집:기출복원 모의고사 17회분 기출문제 반복 생성 <AI듀봇>, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=8487035469&itemId=24562569677&vendorItemId=94253175808&traceid=V0-153-cf5e6ca841f2d25a&clickBeacon=c6a2bf30-ec1c-11f1-a840-6f1fb67825ca%7E3&requestid=20261130024616028144783329&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/1QKRNteeBpNeruSi1fdU4JtUeLe9C3qGj_WYqxJBGGyYDghv47sPFjqcoB8a8P17lj3QB__cnaEkux4dHsSxmmK-x-2UXtCezjiEe3MHm1lfIH6kj-Q69xhJoU5qXpf_HxrmjyuJaMEMkeksH1C1lb9Vs6ikHxYhBVwaw9WnifYjb6-84faCs1-hd5-73qzuDIiNnsUg7rUta8pCQtM58fPGaD34rMh3gQI0xpp8GK5u8VPK-raNX_qoSbsvzZ6StlqwVEspt-UW3IGkEWOdGlr96cn3ZH_xg0PrLp8gX4JGSe8cDHd9kxYKex8LLZE3XQiAGPkCxJyPPJ9g_2a3pDbC9XibvLRmUQ7fWj-cMVfZzt9iqF6l8Q0mc0eKmAty9diZdjSVnaJSntqZeHNll-HXPQRqYxSapTSb6FtjdP6xSxEyOcFLLzPdpxpwWYXi9S7YmEttYSiJ1NaVukgu67sv6NztlIPOX-3RSDusVR2bnhNNDw1A_zISN7FMpSv8KTOG6KjiPL33S7kNC6_ZTw==",
+   "title": "2026 한식조리기능사 필기 싹쓸이 총정리문제집:기출복원 모의고사 17회분 기출문제 반복 생성 <AI듀봇>",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=8487035469&itemId=24562569677&vendorItemId=94253175808&traceid=V0-153-cf5e6ca841f2d25a&requestid=20261130122754034082598426&token=31850C%7CGM&pt=0&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/XhN4kFXYh7JKZ7XUXurrRAUvodgVekDcgHOh3F65K91xzuL6Y_ZFOn5jHujIZpqbtUgeBq_NcL8f-UT6jsZ8Cv6SnuvM6r4gFp_BrughH73a2Ad1ifXXbFG37yscYr25KiV99lUoinYfJCo8m8SM2nHbJIQp-imIB2BmkThXpAIjkPgeJ1d7JeMI8Trf_9O4vQ_OgJ2wpTS-s95aPoz2gk4iAO6SBgeXSb-w-FBC7rCjm69Vw07Lk3gtQK3ZwMH_44Zip7fgI52sF1aRAEfy_Jv9nxun303VHJLmberecemYZXMk0cMKHKogw5Cyp9rQDVbqkh0dUPbMucrv20Q3d8gRN9R-iiVkDP4THYkKnLzWB4yka-CvJkV_SDvuDTaz-wvUARNbzw0JgW4SA8QUD6YFfuWCl8MGz5jQ2RCQvrEvaruhD15BKuAtEffLs5XmtKEszcz1FBnUblV_kPkTg1c-XJDvAFtMHonQ1xPwGrF9TQOK5UPHkQOlTxLELueTmKt9Mu9szSkYI5jhiEHm7DjTwzsG23G3",
    "price": 15300,
    "rocket": true
-  },
-  {
-   "id": "cp-9803481962",
-   "kind": "coupang",
-   "title": "2027 에듀윌 조리기능사 필기 5종목 통합 한권끝장 (한식·양식·중식·일식·복어 핵심이론+기출문제), 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=9803481962&itemId=29382860841&vendorItemId=91339170225&traceid=V0-153-a795797cbf1c235a&clickBeacon=c6a2bf30-ec1c-11f1-80de-1ffc37c0be56%7E3&requestid=20261130024616028144783329&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/dJp2Xq4HEQI24WCfdA7aZbtgDesWmwIYL9JURhqGBwfDRCVxA9dx6LQGgioQPDlvrWJEl0qiMoELtDIp38-5wrJCiaJ4dHBR-BpykoeD1vlYv68WZusKsbTX2jkT3Fg0m_0KQG759G_qswPzdr2hC3POp-ZEBu89sR3D-Et0PXCfrj7BW9ECpgQdF2eA71SJmPGGkkQE5fbeED3liZ_kYQJ6nL-jyjg3xp2r08D4VVtrOYFfpF4tXpjdQXT6QmOcGae-CHCJkW5K9mbiAl--etuvVZrNZ-2hRHZSKQ8u6hTJDqdd2Nu0uyjpdk_yyKWJ0EF1DjXLoMeA5ZLzo6RIKwIUsfqcqj2Ez_QVYdvOs55OQ5I9qUgBHxvaYjEOInDSodSzh9MpG44vEKkHyvXmgOBtmAOLdVpR_twAarRKMDhBrImYAG1PXuIEUVqLxKSS13hSeuxFX3i5UVZvG_SesglSf8oIsKzLjcAnL5Vi7_FierrwJbHsXA9xVw9wmslZM9QfL4mRqPnlSkWFVI779cIP8skd6CdMlc2tvMBSLofg",
-   "price": 18900,
-   "rocket": false
-  },
-  {
-   "id": "cp-8487180331",
-   "kind": "coupang",
-   "title": "2025 한식조리기능사 필기 총정리 문제집, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=8487180331&itemId=24563084287&vendorItemId=80703280807&traceid=V0-153-f2cbe7107a379cb5&clickBeacon=c6a2e640-ec1c-11f1-8082-d863a744a3fd%7E3&requestid=20261130024616028144783329&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/aalHUj0egXIv6SWuaRf5hoZYpKD8R_uWwtWLLtI1B418fz5KREggaVsE5E_n3iP-al8QuOBO4nrEyiGqqV_XKWS2zcVPkqPv-jWqsksF3Kt2MAX4axkf0CQn229K1dm4-k1iFurU5h_C0LBqo2tfqQV7Icrn5JfjdiVOe8U-GyN-IZ8tWrH-FnrS-SqseqaqYo2FNJpN0-MZDD3OqNypKPm8EWyGPDrT6jdjqmA-LTCdxOcjfm99OjhDPttSAoxyQfqNI0bfyXxnbCFORsYHy0D01wV-CrVPVdFicWWMuOrRBvEHYddAdj4mKhmppbKqS132sCV8yqmLe8fNXvdVaoz5Y0ILKYnHJQoBoCmdER9poHKopPdpKbed6z4p3Y11MWZVYNP-cKOl3F1UwNVhHBt6YjGbU7TfR7hXrkD-DOtMO0H84StXTW4F2D2YIJElwkRO0wH26JkdgxLYilRNum7aoLDD_q20vcVZ2gRO6A_24eTouTbM0analUOfQFZUbt-TrtGCFYTqxmjcg8i35UBmy2qxkwUMsCaPJhNMyRvl",
-   "price": 15300,
-   "rocket": false
   },
   {
    "id": "cp-9836570811",
    "kind": "coupang",
    "title": "2027 에듀윌 조리기능사 필기 한권끝장 + 무료특강 교재",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=9836570811&itemId=29464191080&vendorItemId=96359817376&traceid=V0-153-1d19db6e65ac303a&requestid=20261130024616028144783329&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/m9vCPoQnSMNj-SJDmxUjUQwfq9yZg2mOK3_-Sxs6mhwZzST7SPBsOsCdOvMjoQ7fCrzs4hCvv9jjSxjLOiIkNb3c6xIKPu_qy8Ml0tWUCMK3piNqSGx3_bGDqx1CWs6ZcwHKIKSJLsxK17bmkVDoAZUo2kRIulnsGuLsK-xvVFM6DxgAabzbbsHomZl2qPtWeoQhBdvBxJqqPXdoyXjVcxkCBzayPH1Au9_x6NQRS0LhWPqrjfNebJY-4nDj9mcEBc5iGcHJKZHKmdJ5nZcUHnYr3k_RjFc2Vcy6-3TeT-yYVn9ZqjmLJBKQvjSc9V-XK-raKqh6VQCIdxfT_nzG1qfIA1OW4xSufIUzFF0IaGZ3aCHG037YX7TYek6UkTc6ml2twziOKv11BfWbc69IeMcDj9GIJ-jywg-whRUJH9ereA9iVmmD1vNfaYhT0JVUZdZDVDv3MPUR5ycpuMId-fY8wBtwk0DdtHtl3dWX6ZNax-fN-M_TQ1RMqIL14rLty7S1IIKV7ShW_Ag4V7vEfQddasgQVZxBcut2aTHVg0HqSlHqs9bN0noQRQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=9836570811&itemId=29464191080&vendorItemId=96359817376&traceid=V0-153-1d19db6e65ac303a&requestid=20261130122754034082598426&token=31850C%7CGM&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/BkX6-oZAuuqJzepfButSwJDRB3w1QVFAJU3cJYTl8SCatV3BZGEt1135LhnSJ64j0nDs6bLMaYLlz9UnBck1HXzL_z_sGxj9oPVdz7UBWFVELcQYqBbsQnmROv63rG-Kl6Tcc4WerTCaJufAtzmTtwyoJ9LJTmdtV26zmuq_fdIQWOS-ph4d74Hd7pTzLAn91OydF8cyB1Aehs9hTb_F7WpF06j8q7kPwMhcliGM4-G84jsLgqyPxNePZEgOkaP0nIOYu0xC45nFz6k54N_69MpWxxl4o2l2Lzqj7x2Wg4S3k7rm0zYNoTkqsF7HvWNzMKiQBpPHG4UMrfUkShQLjtLvVcawG1O57YcRddAqWjZvKS85Pult6h5WsqO2yZx_xM2GNSRAPqh6J_TvJO_6dV_kq9DEREGwPyZDpXNqaPRn2iQsgG65JGAIERM0fGjVnQPuheuPwV1MuAeXOW56ivgphLGT-3P_NZwv-U-9hEgA01hLZBrZT2Ylu74gg4x6u1WpHjSoXVTiCOK9qGs_vNK6btfptLjkVntVnlIMMCB-txscSh4AcjA=",
    "price": 18900,
    "rocket": true
   },
@@ -43,19 +25,37 @@
    "id": "cp-9681859491",
    "kind": "coupang",
    "title": "2027 한식조리기능사 필기 초단기 CBT 핵심이론 & 기출문제 저자직강 무료강의",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=9681859491&itemId=28951874710&vendorItemId=95893648533&traceid=V0-153-aa7fa6efa636f4c7&requestid=20261130024616028144783329&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/ZKCC7MIw13xk2dGsZPZB5aMT4kasTA6Yp_jfhz8w4d1RqrbEgB8hloSjaot4TbclGW7uOYx8pkz3ekRkaPbOeg8H2CEqzK7hPK6XMQq2B0PQkutjcvCTyk4FCpepjVcDwwrPXrmlOzcN9JGsSmbz9ZW6mDFL0IoxnSPoA_s6OO7Z72nj3XA7PUW_1ukARlmYOynAY3bwpS5oH-FhrkpQQO7i94kbV5dbDnGwma8q0TCV_rFTQ9xmDYvDhQEh6VQiJ9O5JH_pa_vyAnk-pDyStv1XyYAhrAOYEknSr3Jec7R4ktvUoPZIeRwtK7xIPePMvxgSZNp-vwJ-Q4Ln3fYVXqzaZeFyJWGySLshXy_7Av1gn4lkNEnq_7dQWWM0StMTHNKOVhX3lLLk9odjaeCY19y-UC8q2HEMtasXWb6dLD6BJqwbbmfjAVz_JVW9TncuTIR6RbFHg5KmSwTOkJq8XP8Pl2ssOFGa6qkQ9CuZj6oLsH4oHRon86tA0rox3MuHDME6UVRiC8ibw_LWxEgewAaOvxxOlKsWu5a20w==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=9681859491&itemId=28951874710&vendorItemId=95893648533&traceid=V0-153-aa7fa6efa636f4c7&requestid=20261130122754034082598426&token=31850C%7CGM&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/gK6AE9l0F3V_dXSegE73PQ6XPA83vC-mb5bQmlKOv-MiXt9EHuAf4lxcOFjyD3YEtA7Cfj2dww3YyvXurkXgN3Dz-bjcSOTiGaCzahrAHAoxJlnmZiQcLsI4GYN8d6tTM657T80VQNNVlA6N8i7oQEEDBhJMMYEMICYs9XGJ_jx4idWGkM9TB-KPPfrMpKThao6BmexhgU1izrSk87_jM9sHu2j2gLMBwNBjqDeDrJpJl99RaJQn5zBbXupEjAjutVoVjoYT2IIGlWXF4W7mSFd_gb2sjOL7rLfhke6TmEvQfOoRd6w_z6bW8PpobdYshlZF59G7lDYiK04-E2XiqHqX7SEbISD6obydN2Cejr4tvm2hqgINVd5JH538KLVqMsquwenxUftAmeA_KggHe7Ehlp7Alw0Aaa5Owm1LiOAjCPazhs0JUKq3kLA0p2r9Z6Do5Tg8k_zcvKqYcFO1t3deeinY8xoG1rlYuRrOIMNT63dI6evFXhIKA1C-UTgoFiVT_8IcsGKl7yBHRmHFXm0nbrVuUM96Gek=",
    "price": 14850,
    "rocket": true
   },
   {
-   "id": "cp-9840220272",
+   "id": "cp-9243625406",
    "kind": "coupang",
-   "title": "에듀윌 한식조리기능사 필기 총정리문제집 책 (266972)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=9840220272&itemId=29475289455&vendorItemId=96390772629&traceid=V0-153-2d20d46dc0e4341f&requestid=20261130024616028144783329&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/3-J5QBiwAwOTQrQt3wH8zgUdxsRbKDWNkMXf6ebcjLzjVcQ6a_j5fGUkQlm8-40R5QctKlmSP-zw_HbuWfjrYUkDrH2n_-GqEgNKAH5OxewYokFlUv0fdAKcphLSKQ6_mX7DO-zYC2RyoZcQAie7p4rxJXGZ3WwGkLlETeZE1nyaG9pgHy9iCgEvtXLTKYiV5cA_4KMtQcm5LwuZkRZquFaImRoz93aye57aHRukDShq6YBQBJC967KK0RJ8z3U8Wuc_SiftVV0AoMGMFSlfW62bPJapv_a9VHYJJ-H2Izj94m29NYhljHjkrsd7E0M8j7nTIeniw4sG9e4ntNJel6E_0KY55XuILqXd1tNisDfHXXDdHSMmfnu9XidOMmbNzGZOj87fzXckuHRz3gNF6LES4PxbEn1Ex2SgPRG8BeStb-N8aAhCbG2ZauI5w7XqBH8HWZIF7M8CM0jLnaQGSOMmIj6R4cjTUbWYgtDHwMLTN0UbMYgCJYNKMmbGNYYsN15EE2vQx1fMYjPgDbGY3ADf5u18e16RzDPW-kfudHOa-4C_BYDhYgLkI6ry",
-   "price": 15300,
-   "rocket": false
+   "title": "2026 원큐패스 한식조리기능사 필기 빈출문제 10회",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=9243625406&itemId=27335550579&vendorItemId=94304355626&traceid=V0-153-7deb861e5daec10d&requestid=20261130122754034082598426&token=31850C%7CGM&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/voC182cqsrBWEiBwvrVMq8tO36O9HGQcdgtcemMPzBjTdyV_wLzK7HYjYGzoLb_iKOiwrwUFS_UQ10DoYYe0HAI1F-rr495Qj2FyqRnybkH6LVXz02KSuopM_ObknP8R-Uxi06qduKtDPc2o_Aw8_gWVen8HATgxg7D07AgooeNxhVFdTGXxr6EBD7Nljoo9qEX2Dp3cdhtp7ith68zPG12MChwvMTootfke0vLX36Gzzv2Po3v8rmDlGLT6A7bXMck7GB9ch5o9Dy8Bzdi_A_cmqfDD7P_9sNPhLs0ccTr0LNVDploO4nKdm6BeJBI8e37lRbwS30cQ63om-1dvTgJc_I1L1supYC09eLhl-LazkUpwxi5cOlc4FTGzoqDTYjCkKkJJLKBVftFCy1S93yktdmSLvlnx3VwklFvfK5JGXCw1ESvYjabRVv8PRUXQIxIo-2V79Jlw_2MO3Ko9Zx1utUq8FnL8gbDE2dL-JCZLNq-V_o1EDjlSmR5CwoQt_lWpr65LqSCMRhifBMgjVheIzI003PHAS6U=",
+   "price": 12600,
+   "rocket": true
+  },
+  {
+   "id": "cp-9153600173",
+   "kind": "coupang",
+   "title": "2026 한식조리기능사 필기+무료특강: 유튜브 무료특강(이론+모의고사 1회)",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=9153600173&itemId=26956323196&vendorItemId=93973558850&traceid=V0-153-9fdcc00dfca8cfe5&requestid=20261130122754034082598426&token=31850C%7CGM&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/SJJ8cRYlFt4r-16eSJo4I4zK760MGmoPUUnCzLRYBQBpUt8EsWONJr6voXNBXQ2geq9ItQ5tVyZ5DyAlYStqtMeTN33UM8G2mF4eIBSPrkP8EH6zWWcaw_QfkDTIBchCC9bZBuHmUDwNQAEWK2JpDTlBoCC0ZNGq8D3dY0P2-qqHKhMWE6qGey6L6nxb-EXui9zBo3U9OyOM20XJ16apHBKNl4mG9PuRC8tqiT12GcDZcH9o6MfYaG2b-PEyROCogH2aX1qXjdFmyiIPD4JlsPl8G8Ar7HP7RGyP8vSJ7NwMO5p189eYLC_uP7PN2h-GphzyMRI1D0bNwmQ5xlz_iLNLPaMZQ0evwQC-Ip7PMAquFgiev5E7giGj_zQ3axuNOoIVg-E9j5N2fZ4iVft05H0-D7aauYcYm_1Fy7uWpK8KP-3Jawu0HmM6qR9Tof646kXfaNEIo2ACtHxZYC8bwuS5gkSsLsBinz96icS-UpYGzYVtORBIUCYEOGcHjfsTKtTIJoG6jFbpwlrzNZAKDjOfQo_MRX40",
+   "price": 16200,
+   "rocket": true
+  },
+  {
+   "id": "cp-9749083638",
+   "kind": "coupang",
+   "title": "2027 원큐패스 한식조리기능사 필기 NCS반영",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hansikapp&pageKey=9749083638&itemId=29190485695&vendorItemId=96127445619&traceid=V0-153-b811f6aa3ad1857d&requestid=20261130122754034082598426&token=31850C%7CGM&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/LxgLPuW0S_6iQwljL7fzMxTa1Plakiy_Znrmu0G7heOBqKb-N5WM--ZmVs9PIQ_4MYCz9TQ4o2ZgdXRDc269y0B5wmR6DOpEVd9J9U4ol0y97KL0Pp_kgTkDyow2dVwZ_YvZ2ZxBPLCyXZ4rAVdVHQwc2PECDjMaphzWxcmjOYi8uYbj6xGdEMQQOXsHC3h-X_ZAjPYZB08maNQPB7VkYsJivrJGSA6jcgbIe34YJ8EC3Vbus3XqXyqZnbgK0I8l64bdtSb4BBysqri_hqQ9FNSc1ucQigxaGevPyeLeqZuvmelLVQXkkr3WINK5dj83gpeB3cCIdau_z3VK9ZeLnQ7FrbPUo7CBw-0GEGDTsvVaCI13oWx0i53oCmVebcZjfwohfjCa0WZOsqdEZU5QC2YgbdDRcvQ2R4PymtM_SgwimHIksPKQDDgRtaQFqoJoru8DPLG9RaIVv6gnRma679ITu2TRlo8iLk_4Xv408cK11hCPIo2i1fK96LA9clJuuUg45U27e6GVHuzFGutKymWmfa7jcYJ2",
+   "price": 17100,
+   "rocket": true
   }
  ],
  "house": [
