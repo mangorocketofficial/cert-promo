@@ -20,7 +20,8 @@
     "bakery":     { "sub_id": "bakeryapp",    "keywords": ["제과기능사 필기"] },
     "bread":      { "sub_id": "breadapp",     "keywords": ["제빵기능사 필기"] },
     "word":       { "sub_id": "wordapp",      "keywords": ["워드프로세서 필기"] },
-    "fire_elec":  { "sub_id": "fireelecapp",  "keywords": ["소방설비기사 전기 필기"] }
+    "fire_elec":  { "sub_id": "fireelecapp",  "keywords": ["소방설비기사 전기 필기"] },
+    "sabok":      { "sub_id": "sabokapp",     "keywords": ["사회복지사 1급 필기"] }
   },
   "house": [
     {
