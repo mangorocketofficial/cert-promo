@@ -1,61 +1,61 @@
 {
  "version": 1,
- "generated": "2026-12-02T08:46:01+00:00",
- "coupang_updated": "2026-12-02T08:46:01+00:00",
+ "generated": "2026-12-04T04:16:27+00:00",
+ "coupang_updated": "2026-12-04T04:16:27+00:00",
  "coupang": [
+  {
+   "id": "cp-9745093598",
+   "kind": "coupang",
+   "title": "2027 이기적 워드프로세서 필기+2026 실기 기본서 2권 세트 사은품증정, 영진닷컴",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=9745093598&itemId=29172260963&vendorItemId=93484879374&traceid=V0-153-6db6314c899d6373&clickBeacon=7cefa170-ef99-11f1-bef6-40c9d9cd81e8%7E3&requestid=20261204131632965175926667&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/7RgKFzVnsKT0xShh7aM-R1ieSS1yR2qLbDb453pRgRRZ2J2nEvyDxMgXZsxzQwyDOLl1n7I267cQiOpv619YPDmgitNjsd3fbntmTyObGd88i-v1JJ1Qza1b6X5A2yZF2ysBCPWXKdNAlR2ekgAOo7u3xozgny6YOkWNM7Kh4_aIXFPiidkJWo_eBJWF13swrKf5tijBc5iWqaHY9drWNIiZIQAmJXHf8lOXVN11L_rh_PsW1B4Gu5ip_NSx4oL3lXzy1CvOH4ly-E1LPBAoYrtHy5z1Wp7cgBC3OqwVKbvMnlrlceG9ccrHSmnb5z3C5jv9aDbPOlWQMHc5Afdm-GbmwC-GWJxatMurgp95oQtj1aiajBq4JjJkfsWxW2sEhTDqZmN-1z5D6zJmPO9ypWW0QUj5MirVDYvG0yk3QrEN_2wvcp0NmUFa4jiHEGNFISolGx3UL20pviDYhKzWwFKKcr5L3uy_zfMFVm-IqFiIjsr_TBqku-ZsY1C-qQHQ8YLOti9DgjUU1rvtJTKgd3MUTP8_j-PV3wYZP_HyDA==",
+   "price": 35100,
+   "rocket": false
+  },
+  {
+   "id": "cp-8415138491",
+   "kind": "coupang",
+   "title": "2025 이기적 워드프로세서 필기+실기 올인원, 영진닷컴",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=8415138491&itemId=24334438711&vendorItemId=88791272292&traceid=V0-153-3a186503f0da7e90&clickBeacon=7cefc880-ef99-11f1-994a-52bcce56f91c%7E3&requestid=20261204131632965175926667&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/XgBjpfwe1pS3vGN8XmJbmLMGkLmFJKz_eTvzMsGCTQbgidCZv46ZJEt73ktjExgNmyJ7mjQf-v46F7YFqfgTNS1KtHyqVHqJV3nJqVprFwKd8neBR47iajZzGz30UnJ5IAFh3zUnIub6RuctCxA5veYj0KkDvjrMGh52_2tIQ9IqvHnAXNiie_nnJ5kmSlomDhn02dI1OxGOCT3NYbTxTgJ4LtoyJoAmMjyzcpGLSXJN3W6N5uaCbL9KL9RTL4XfcDCiyTyoOuVMMAUhU4LgNgqDTH9fPtzhxvGKOUaFdnQjaQPz2P_J0j7CUsHrqeVIN5vRF5trQw_J8WnvKs9GmQts9dSjbJShQU4Ri8D_Jrjkujfxsfxs4Nvm07B-FkNlnhtsQG6yc1D3-fJhG5tUB9SpvNQkAst4paunAbPhbETX3lYt4jHQVDSSWfuskOjXH8J_2rJQoN1KTPx4TV3Xi5peCVwypJnyGNW8SwEVdTZHBtpDEK3CJmcuJC42TWr5nQMBlqYQ7i6zFBaR9Qb44Tdi9oe4xhME0vHZgQr0",
+   "price": 25200,
+   "rocket": false
+  },
+  {
+   "id": "cp-9708455871",
+   "kind": "coupang",
+   "title": "2027 이기적 워드프로세서 필기+실기 올인원 막판정리 핸드북 수록",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=9708455871&itemId=29046106349&vendorItemId=96352745654&traceid=V0-153-b2f7bb8a7558ab8c&requestid=20261204131632965175926667&token=31850C%7CMIXED&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/PtXq6MEPmgossgH1Poh-ypRpd_8QRzQq8SxmFTfnrfgrM8Y9M4NfejGUdKvuuhDZTmgNSJ0Rw-iE1W51n71mtQMhpgwtzCvkRJnVdbprvml2ao89SfIcigBoBq7dSwod0-6vVHplxCIpxchxWGr5X2lSkJZ0ThWflc54-zAawJ-wD9IdPg-BXveq9uwWCrFAKHH5TzARmi6KgqYVHckpS1Ax0sIBUJmW-ZMvNxCXhGBzv5q-Gb1N7ckqFoUtHa5KNBMU_lmbPdj0rpOjczeMqYPcJ48pGj1bd3NcPgJY-LCQAIFqw0-9nJPZ_TBDETBpwDImdmxUvJnmi0YHFGSKIridM_lm4MzwYYo3tfqGrnXCYVGHLodXeFFDNwpizrS1iq-DlG-00OAvqh8k2Zd-z2Y36IAwsq5YflQf-759BF2gYhw8Nt32_uACLBnOanRvvcw7i_gPP1uf-FU9nqHzAyoXHkyWX3lYCdgzfo2ZWVcVS3zVSoX5NKxkghgJIqLOECn4wG6x05ccFaSD0-E1cUxkJkQH1nTfvTS7cyHwdKiOezDhr1OFZ1s7",
+   "price": 27000,
+   "rocket": true
+  },
   {
    "id": "cp-9786881470",
    "kind": "coupang",
    "title": "2027 한 권으로 끝내는 시나공 워드 필기 + 실기 워드프로세서",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=9786881470&itemId=29302420804&vendorItemId=96222334129&traceid=V0-153-ef552a8f6acbb46a&requestid=20261202174603030172611753&token=31850C%7CGM&pt=0&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/7V7tWmeqXlqTpLzF7Rc99bhhbCHCiRvI1itiifdxarI-FFqUDCqeJcmhuzMCThqTWjagLPH7nKgQ0Plt9_6c0r_a_K7BVaH-0PWqghatMNP9gLggjunSzw_dlqwWbX1nBF3UmwHBmcnl_C2hS1dLG6BChClylUbj288hojrzC2dL1qYHlFlAElX-Pf0jg43ZtHsCu4uurbGeP4pzOSDn4tvkrPpYE7CO4qNktkxSqTwrc0EBM12dx5whqRypDwt3ks4nbKxzJO-P-v2nno2NhfQEljLiWL2FZV57xR-v_l1_cF6X0f7Uu51JEriO6H5lYwtfSfje-5gj4LpK3piJD8Y0fc4CABNgXoH74UjvaI7vq8gm-k3v7SxQd_qbXb2DBOBHZwWooxe5B8CRchfBkZert-xIbf0s6HTElFc9275DLbjsBJp1A0-oJFgYpFZGybXSBFHuQoVkKRE1_EzqY6I4nKDWKFnBLpiZVEcW3JM679_-8oyaYI9K7s4pbF_w-zRj4rYsEPtqs2bOlL_56Tp2WpRUTQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=9786881470&itemId=29302420804&vendorItemId=96222334129&traceid=V0-153-ef552a8f6acbb46a&requestid=20261204131632965175926667&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/ELCOR1Zd2o05vHXFEM6JRJixdDWNPDEAPIuubEHOV1106mYyw2e5DO5S90Ymz384plyhKFn5za-ZgPXY2oN90Yp8FYhw-fEkpKYSVDIlGIF74UoWUppXgD_TqoZARvzNWC20sSRagUPztgp-j20iSJCUti0WenHST3rTOPoSJMavRgIf32kPK5U4_9KLQJ-Mth4VlvVJQSlpst52FE7Pvrf_pMuKA6sjDSdm6G-aCV-ykY4qwt6vjUR2UD_TXFYAfEw0M8NYV-G-wtuBGRwnbuKOT1KIfk9PTcysUkdBCqRr8bB56F11kZuwVnvqwYTQiAoUXYEmgC-WPPISRepfOjB3U3QXp4XuwhcDwo9UiyJCPqb4i77iY-vAsVQTY_bLENmBepJykIjEO-fGhtNt7yoXKT-AVPk3xhl1ssfenvyHSkg7uwm0uxtm7dtMTvLAmJoLwvjF6ER1H8qj1Is8q7TweylZhTPNeuAYHSD5wIPPPern1D3kxnhuAT4yUFQThy_fv8Gwztlm7yEvyEMHam6W30fSsb8Klw==",
    "price": 25200,
+   "rocket": true
+  },
+  {
+   "id": "cp-9711909408",
+   "kind": "coupang",
+   "title": "[책갈피 세트] 2027 이기적 워드프로세서 필기+실기 올인원 영진닷컴 [스프링분철 2권-필기/실기]",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=9711909408&itemId=29058153086&vendorItemId=95995725110&traceid=V0-153-31fecb36aafa9aff&requestid=20261204131632965175926667&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/VQG05d9zfACeaen_VVYYPWV-cdn052IGkPfgzpecypJu21ReYcYetnsaFjRnARRvksIr0IsYhJIxw63nRV5Qptq0GatfnZP8h8h0TOyuvwy9j0R_eIEBA0FknVAWm2v3ddSkOz2szoPmTtvX1C-ocQjswsVsTY1Q560oW8_J20mUOf1vyUopJpCrQn2jHYZxCyki1dtjrbVR38kOezQyeO2Rip5HTtXYVsEtDAbMt3BXkG9-VIm_TyDAOkoZ77krLzGWE5dGOc4pkChQT4M6F4K0L9-nQtJ2Aze-QvVO9hWk9bTrT-NhoNr-VHgYqlBJJJdZ37WKJj6OTum85aSpMfQTKywghA07xhh36wkYFcS1FISAQc5vLsn1cZKygrk3K5B9_cB-hEbxWBo2_I0emAHCnZL__QE08U5PhIXw4oTJtI4jFLlVlFzesCu-DE2ORbMEuTsQdh_QIObfzPKZPDVJCmZYs617buCVKKVGrUB-iT47x2Elr-6jXStVSE38yXd3ibMEHILnqFOxOD8YlHgC7FTu7dgusMtHIH6EWJoaY4af6F-A3I8eGw==",
+   "price": 31000,
    "rocket": true
   },
   {
    "id": "cp-9741971516",
    "kind": "coupang",
    "title": "2027 이기적 워드프로세서 필기 기본서 + 형광펜 [영진닷컴]",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=9741971516&itemId=29159688124&vendorItemId=96081953385&traceid=V0-153-8b8e75e910ce94f4&requestid=20261202174603030172611753&token=31850C%7CGM&pt=0&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/TTApDtkVbQ-mikdNTfH7trdcF2UiXyeNK-y-QNBilwp1veJwEFSL7bXPIOAuzH8-rr4Rq3CUQOYlunn_tkWMwLsuRGLkOzAm2kGLiuaJ787Osvr-zG4h9mIhWON51El4E1WFcseoJnsPe_TOWnZh7U2OSlRwc1nZnj9IKi23m6dkue8oERUtl1-pcxP0z96JOyB7fCxMYyttbuGRsr2NvrTaXlk8xNKQomOoimEfvpO8U4HIqX5_1EDPssXvQ8dPcIYzkxGVhQgGuHBdCX9WCPbG7npzLYTRl-dYkaKM7VmEdH_bW_WQN5dmrYtxTr5_ZOjC8TYosQTJrMpQIBMp48TOI2yQ1LwtXHIVGJdV97Df2xcHDGQt8c4DVqfj_1cVLn_YEzTgIFYBNurfFHKP-Sl0bBHeWiglkvOdxXTFFaScN9POL7Ay7ahH-fh8SQYVUil6Dd5EbFaiQgD0E4SruZKQJRcxvOypubzEFugDTn8gI2yIyXsIelDET_YdURcBWBWwNt0i2KJLNOh0JNQIYv_3mTCzQIzyknyxZVevAJJMmMVdssw=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=9741971516&itemId=29159688124&vendorItemId=96081953385&traceid=V0-153-8b8e75e910ce94f4&requestid=20261204131632965175926667&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/4fWbhFF0Uh4NtDLT4eEtuQ4Z0VmYOwKEQKjP_KXAO4bZXWSOOUUkyikwgC8rw4TMmgOEHJZ1EcpvbbdCjmpKmyGG-LXxaYWBSBo5RWtSWVhFkbpSG8bb0trwv53i4Wt_jnRGdLo2iwUJYQCi-E2CiuBKcO3x-4rmsTtDwqv_8UFMY0dp99vkniR37ajRHFHCYwxhVj_ybc7xSUAumnIOixL_xI-jXj6aKmaapPWyl11e3Er-iw-0VM672tdEgxlioCHr0aS5ZmOvFDKlSplhUzb3-bvYd1oJmkBIbIvgKLVfqAcG_1bKYa9GRxJLvCkUD6ihjpcxJoeh_EwkUorw1wtyMIMO7UBABHmvULnknnmfm5HQUO2qAnrjwAVQpwFcbk1SF73gYmO91tKjXwtA1rSEmvygRXeI59NvON07CCA2BpusfukGpVq-0-2ZioGn3rfILzYsGib9wLf6cwbWaJ2SR5LC4YS3tSx1iOvM1xU50XT5imdy94XBmT9-JgrMAiOQgbcwmGm2IZQjFeBF6KGjYXAbbV5tZBE8ohBG3yQ3O_-2n9ICjAHf",
    "price": 18900,
    "rocket": false
-  },
-  {
-   "id": "cp-9711909408",
-   "kind": "coupang",
-   "title": "[책갈피 세트] 2027 이기적 워드프로세서 필기+실기 올인원 영진닷컴 [스프링분철 2권-필기/실기]",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=9711909408&itemId=29058153086&vendorItemId=95995725110&traceid=V0-153-31fecb36aafa9aff&requestid=20261202174603030172611753&token=31850C%7CGM&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/gVN146dghIMlYzl0gWWGwdzDxhOxs5qn4rMPLlaWacvgyf9uyROzUbA6MtooEWZYNyyydnKcCT42LSYKY9bSKuxaDAI7JutCFb3RmgFvdvurtUeqV-R16uba1NO9qblsvyB9jfQHRMPMQG7i-fZGDVZvxTScYsZj_-MBxi2N7iQSE7RYYfTu91sK5a7zMYmB8NCrG7a4cjFfYFM9TGVGTgASMxK0QJCMEkrVJ13r7vlwWJOuB35gbWbFBiJbXjhpteDxf4WcxG9WkNqqzabi2lnV8oSjOJDfNUjKObe68QEe_83Sli0aOh5mH6nKVS1zv4dMUO_ST8NClzQUfXtkjQIaeJNF_2RHqg230IC9-HpNdZ9p-P3r4P5I6cxU0dfLnbYzw5-oTrpNNswlvvAErSu_jd2WnGXMszm4AJHaLFNGNy9FXJXYxvBRcwjcYdnU4eKSibG7si_DpLqktyfgCIG8cM0pGZJpIZHHg6yPuoIGmqcOmUSaOw1SofHzl_XsTIXbJXpxgroY4oRaKniG8BsplwVJ1pOln7C7emFFiO4mqX2dWnXv",
-   "price": 31000,
-   "rocket": true
-  },
-  {
-   "id": "cp-9787304848",
-   "kind": "coupang",
-   "title": "2027 시나공 워드프로세서 필기 기본서",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=9787304848&itemId=29303796275&vendorItemId=96243177633&traceid=V0-153-18faaeffc7bda029&requestid=20261202174603030172611753&token=31850C%7CGM&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/n5n5d5epMC5w_fvSnwpHOybQXVv7CxIHYGxkYUL2rU3Zi-k5tstu9CoG-g2KkQtOpaRQ8EA6qX5a2m7E90aWsiEsRXwK-1Lvt-Ylkaq91wWq63bJ3oT6Tzi6Up3ZtH-6ccjwZYZL0rZX9Fe64k9LG87fDVLdX5jRNcT1075M6bxhiF7QVoU4flUb2_cwFDX7lOXEfYyThcCwH17zuPxuRDP7Q0tHsj0gBtNgC0t6sm4ReGBMb9hBVBXlPE3fbd0zgUItL066ZYhLK3pQ928kNYfN58ekFrztrwSPw3B_ZsYYm0Z5bWfllN6ZVkxw83nJjuaFTTQod01rHfO7IUuRMqlNnA-J-KgYMizyLxA2kurT5Ft-_7DxmxNnce_w96-Hx1IqC6sQ68WfgVTQQSzOWxpSowZkwmHScn8mz6hyN8obwv3ka3G9wLBsQnT9OYTrQgfB_QxzB5WK6bNNK9WpXTIA1xSRLm9GIBNBRCvHDIZ3vMV3jZzYEj6N7FfjANxKmFq9q0FtmZcV1mlt-qx9QlbtliJUkYPw",
-   "price": 18900,
-   "rocket": true
-  },
-  {
-   "id": "cp-9738520915",
-   "kind": "coupang",
-   "title": "2027 이기적 워드프로세서 필기 기본서",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=9738520915&itemId=29146058939&vendorItemId=96112786423&traceid=V0-153-4c15024eca0cbe53&requestid=20261202174603030172611753&token=31850C%7CGM&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/v3yNSF8Jv2HkhDusv8liB0A56YytEciT5Ij-vopp4sdGkU9D4LA7GC0H3z47obxw0FLR3yBDukfrbNRAXXJ_jF0dDSGv3-r7ba8mf2El05XNOXmmE33s6-o0N7SsEg_dyotfXbWwmU2pu-M-aHMS7Qsi9nME9YdcsPfJdIHKHLAHGebmuF6hzgG8LPfriAA0nc9lAuDuHccU19nhZStW2xuJ-gJBLcsxtTq3cft9cmkttqjk1cVDea-zy3P9QtJjxXxhKfiOJWCaZp7GFT7YzxsNgQ8vzPN3P1mRTIdh3IsCf74c4Ijr7T4A-5__vGkuWKkcLGX8-zZjvO2ZWojcNKl6fe2MEaAw7sIm7BBHZj1QyFXw4TFu0RtQWYDhTpPNIvlphySS3z-90oAZ3a_JgK50RJadw28A_XCWzBXZ8fQ806Bx2Qqmi97r03aYhTTlsjI_bZBuX0e8co9I2rw44zw4NKVEdPIGWASgO2z_dHQRG8a8SY8sSlNG5V44nSknVEeJq7KdNtAQdtlq1uSDb5VPiHrMzw==",
-   "price": 18900,
-   "rocket": true
-  },
-  {
-   "id": "cp-8838197719",
-   "kind": "coupang",
-   "title": "시나공 2026 워드프로세서 필기 기본서",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=wordapp&pageKey=8838197719&itemId=25756909409&vendorItemId=92743831574&traceid=V0-153-92ed45bb289ef2d3&requestid=20261202174603030172611753&token=31850C%7CGM&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/656lwtY2kXAFQvJb66qhfQGU9ZaTCCJLzuC5vnqpOa4KDlfAZ-Ki1znOjK5iU9M-ziq1-Qidnke9CeQI92TPJVPNUwlH2lFKsMFU9WhvEIQoVR2EMrnOPMRh03rUqcx6c402b0CwQNYXmC34P6LTKN2fBmW7pAIVzmSiCd9wJtsftAJfcdEf9gx_v0sXGes0rjmNuL4riHVvMCPbkV1pa3iRrBmKuVVSl822excf7YHUwVte5KvHOeQEXZYgvqskZB40uqtiRls5MqThcWJ-pwT_LG04qymI4bUJJIK4T6FshMj-emFZzH6fvj8Lc48JfUIZsiOkqYTSvzDF182VbF7nCN2i1ihVRU-hAD1cMRNYII0xaK3ZiEMSO-WGR-ypXPg-vYMDv2bFLZr7YA6UiI24loUKAV7ERwQusjFQS1XfJIDVc_c_hzCix-fUvfaD-R1831f-bunxJDZDXP5DgIpK6j4AxPSihrmHF8jurhd4S2bd7vApJYGXRlO_Sq5WKCHb_1CvHy_AgA1MmkNLqcDdO5MhErg=",
-   "price": 18900,
-   "rocket": true
   }
  ],
  "house": [
