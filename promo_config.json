@@ -22,7 +22,8 @@
     "word":       { "sub_id": "wordapp",      "keywords": ["워드프로세서 필기"] },
     "fire_elec":  { "sub_id": "fireelecapp",  "keywords": ["소방설비기사 전기 필기"] },
     "sabok":      { "sub_id": "sabokapp",     "keywords": ["사회복지사 1급 필기"] },
-    "clinical_psychology": { "sub_id": "clinicalpsychologyapp", "keywords": ["임상심리사 2급 필기"] }
+    "clinical_psychology": { "sub_id": "clinicalpsychologyapp", "keywords": ["임상심리사 2급 필기"] },
+    "architecture": { "sub_id": "architectureapp", "keywords": ["건축기사 필기"] }
   },
   "house": [
     {
