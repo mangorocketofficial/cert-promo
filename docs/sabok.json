@@ -1,60 +1,60 @@
 {
  "version": 1,
- "generated": "2026-12-04T23:53:26+00:00",
- "coupang_updated": "2026-12-04T23:53:26+00:00",
+ "generated": "2026-12-05T23:13:34+00:00",
+ "coupang_updated": "2026-12-05T23:13:34+00:00",
  "coupang": [
-  {
-   "id": "cp-9533957548",
-   "kind": "coupang",
-   "title": "2027 해커스 사회복지사 1급 단원별회차별 기출문제집+무료특강 추천도서, 해커스",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9533957548&itemId=28434066206&vendorItemId=95384906806&traceid=V0-153-8ddae176a3838582&clickBeacon=e80159f0-f03d-11f1-a97e-ee6bffe6c4a4%7E3&requestid=20261205085330028174722501&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/CmiYMCeehNpuQaJYCmlNC4QN9XjN31wzwkUqcSzBbIrSl78DzValneJTICjlYoRzGO1eGvLWD8u0lM--dMb00kBJSkz7gY0Vz3qJkFEHOiea_YQ3Z_UpmxGOZhvRXDMh0AfN5Dagv2N9_pZgESIxky_yzslOCzqeJYfbIlAaPSvQawgEEeqX3eoAsXDAq4uabIS3TIj9IG2Mt_sOlrvJagI1fDwa5kceplF8QI47z0gRJiSMc41efD4uMM9JhpdCYZ1amm54w6xAI1zOJv4ANBETML2X0UcJFL3UiYqIe9d9NHsaUgZZ37j_4cCHgJE95rVhoJGxI209-Kc7hhPN-400akgtt4St2rq70CIDAHuZ2AS4x932lGcznRVE21obNTi2XXdb8fqNwCdrHCtya8rt-1K6Ykmrz_6MLghQ6nsfWCQV4xDkyavBgLeokHnb6M6ZhwmOE_tgTCySnCguyZP8jczW43Co03DjFkUFrvRCqpnYlKKWNc2xwQmMHfmha-J5XaoISp-J-U5EN6na17IAjSs23kyk9CySUoOZO08=",
-   "price": 29700,
-   "rocket": false
-  },
-  {
-   "id": "cp-9652818129",
-   "kind": "coupang",
-   "title": "2027 해커스 사회복지사 1급 핵심요약집+무료특강 (8영역 핵심이론+기출 OX) 박정훈, 해커스",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9652818129&itemId=28852563608&vendorItemId=95384929536&traceid=V0-153-bb5a20fe36d72d8c&clickBeacon=e80159f0-f03d-11f1-b419-c387677b0051%7E3&requestid=20261205085330028174722501&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/RAoju5vPfcIgzh7QRPTu4wqieOIWvqaA1kEa9ChQKMvuHsIsjShPBkieT26y3bfd7Mb12Z-cFJf7vp7Hs9pJRrKkTGf64tOero2m5EumTzGNzhOF_CFdA4_MpEoqXH0-b3A7ICxFiDLLAkLXJ0dy9vPHUvzwtkxAtjDqLLIpaDuHzJ9hJljfyTpNT-nNHr0RPI8PZA_nEKMm4HOG1p9RLSWchqwDofzeJSPTmHdO3ctHtgtYmZemufq3G6SEKr6eetksFxCD8O6fO6KdYU0lkhbAelUDquRUrsmHbmQ9BDkEpTBPjaVMBU5uIhqz-whZ0de6VSm59Erb-1Tb2FLrryCffog1hbvBmkzBjMcTXfwSTyvbfoMtGWrgh7XECTrYYlCufeY-uZ473Sl2qhATZkB1eHeQFpBAF0h9UX7oi9kkM5XXEW-n1szugrTWhjaOF0tp1oDm29kBYlSODLGI4kASL4vvtTePC3wtGN3EnQiUPN_7kiArhNQc0z9wjX1QSgUV7U2JhC0dyUQfoHs24fzm2cy9NdZULqaYMXLaIcs=",
-   "price": 29700,
-   "rocket": false
-  },
-  {
-   "id": "cp-1085586792",
-   "kind": "coupang",
-   "title": "NCS근로복지공단 기출유형분석+실전모의고사(2020), 박문각",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=1085586792&itemId=2039567469&vendorItemId=92558315118&traceid=V0-153-51af10e6886aa7c3&clickBeacon=e80159f0-f03d-11f1-af3f-eb4812207751%7E3&requestid=20261205085330028174722501&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/ux0F52BEv5NQ1JpMu3xjBsyGhAE8-75hmpdoyVvF8zEtaE80MEum__xNI2_b9zz4I5SErVhmCscb2w4zDkixqRsJpyDYiVmxL9I1zeX8n51xjvkABqlcOgBiHxrKOh5MpscOJqI64kz2oM4JaqNn9vtpdOgJZztmYFQxcA3DcQQ1rVjHOMFXlsoc0CTx7WTGzCyVhJgHS9mU_dQasL8dnHaGxyIpXM9syXs93Qf5c_iBu5Zp7G7Hm-0uG8yizavDuzve_DMivfXm3agJk5bAkx9zD9SEjzQpG0so4vhzeYceOjDLsbhbBJabwtxBtN-3FI3Ai2BH9F_eVUpMCVA-hq3i0xKHJiNdVNQjoVZP03M4E2LP4oWkSRbB2Y5wWqtbi3WSCz6gjt174yqT-A1lAxJyiJtM0l_Eet7BgYPQrKPCZBc07sm6q03VqmQ97nI0h2D6xwQ2_kpLWPHHZhRkLUjW780CuMIMEBJuQTYrsJ1j9ZmKIfiTATpGuxz6psfbuwqlHCZ44Rw5mIe_b_sYEQAnBUbKHqBKZamZmmqLaQ==",
-   "price": 16200,
-   "rocket": false
-  },
   {
    "id": "cp-1894722886",
    "kind": "coupang",
    "title": "크라운출판사 사회복지사1급 핵심완성",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=1894722886&itemId=3218938437&vendorItemId=71206221376&traceid=V0-153-de69d84703bc5be8&requestid=20261205085330028174722501&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/j3meLnNlutis7ooHj_yj_otfcfVh8jasns7jtS-QPgc2gTPeYWqlr4k5uHcb98W55o-gNqfkR-ExdNfrIDOHvgnXDMpYQjbuYgrj9yjGA496slNDigKFzIuptImQDXp3Dh8Tp8wcwtaklRKwtDDWb9KTo6xLk4ib-ruMx8oERAC_EaRyohaVCHby4mtsIP8QlgShJok4jC6TjIrQuCxdGXDAviEf5SATbBybi6qBfvDRnNAwXQ1E-trocA3jL4kzqtpt1VpLomQ8GJbPcWdbNpN_Y0yACtugEEBLc86MT392AclebEJ8GmV2FXRShbh1k_lyEDshASfri4bicaplW9fycoCSLeMqIQS3ZQCSB3l9uCt5p6FJsr8m-6QdbZXkMlkXgk6hT9pZFD3JyAfCz71e_6fXSEtAia9b0yCPW6ZwIFIDaXpWXbIuJT53IjTVOGsFMerAQWVzCcFx1ECiTfeggLF4LVh5oWeYEHUM50SJlKfbZq4QZxIOtZJzHavRl9BPQ3QsfzEryos2fGQEjuK4hXG9vp9zCVkjonJbbAuMszZXnpL3r4ny",
-   "price": 22500,
-   "rocket": false
-  },
-  {
-   "id": "cp-8728331574",
-   "kind": "coupang",
-   "title": "메인에듀 2026 사회복지사 1급 기본서핵심이론서 4세트시험",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=8728331574&itemId=25358863328&vendorItemId=82228724523&traceid=V0-153-993cf45bff6b966e&requestid=20261205085330028174722501&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/hHWTnRDZwOeP2XiVhLvJO3gV8b4LcbvcC7MkrjdXVP5Oh5DHWzWlFCF0huyaUzJMN77-BsDdow3v_7W1ZZ89_kbxBn6XajhZa_baCmE-72puibe0xaX71ihdeJ5EtoTUm1eeA1-SuqWyiRQ4Qvv1g9Tav_uFzGtRU2y4P0prD_7-rwjsQ5OWjzSMa8Djif7aFj1gOaQIcK5iwmRNTq7US0r4O6U7ek5HwzLM97YuJXpfI2v6V08huTR21NVktS-TKcizFDefUqIKsShmSC_uGuSxfveVB60Ch3Cgpab4WsTSoTXzk7pBHyETNTdLxFojzM29dwoo-kXvAxhFILjhb-6Y9JWtJs2Yv0K05bO5G2KfMYzRKSV8PS_fzlbmjOhjK2AcVNv_axe95wxZqoYoYAJcAJ3BgZuqnnHl_klAKc3TczPzbZUFoM_FiewCRCQulkb4D2Bj2Rusv9B1JfUDPTLtX32NKQUq1Q9pAQvX52zs87HF3KCgtEvfkNYiDJrD5S1E1FFpjJYMi27EYfTqVwXgc0CciwC_x8rLveEGbUp3lycyxNWLlZ6wFw==",
-   "price": 101700.0,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=1894722886&itemId=3218938437&vendorItemId=71206221376&traceid=V0-153-de69d84703bc5be8&requestid=20261206081337894153641273&token=31850C%7CGM&pt=0&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/GFF4mwPqjy-r-hG-GFfYtQutPKuOdPZEJBd-M4hvEbpnHjl3_UtekpdL0F3npReK4bhUUVeZS-zybeVaqsLsdGDJ1ijVCplByRnDB1Gk2HJlep4wNpm6es0MFE0Vtwv3fMD96npciOjeZwhL56Jox-SzdNfgIITNJDCItzGjMnNghmU9SmdRxPm0lXpuRqjFfYdQCZeCOfaDfQZGplX8pQxk2PilEQ4LDxhIgqY5INQbFqHdfNpqQJiuZuNHrtAehrhQ3PtEn-IoBq4r5eSBZmFah6nkijl4L5j4RX5dQOp9txI-SjlHSu4xnWn7WLFS7h4p8xV8eVkKoKRxgx0vKnYpL_DoMucLBzT2Rx9rSoqX3bPIH_mcpXBN9dO81sgM8zCnpSeil709Pvkmwpi4IeVwN1Vpuz30jMSbk9g6xT3_RT3N9m1ymvLIzDDdkPw-D-guUbfpjGJJ2Vr98ZW3tLncMkA1ovZrSrpmJPBk0t6ESDADmIp35TUV4ldPykgjYrno3j0bGbxEFVWpLXXFCQAqmCvxsOQmMnmNWUCtsVkEABr9t6PtUg==",
+   "price": 22500.0,
    "rocket": false
   },
   {
    "id": "cp-9561297056",
    "kind": "coupang",
    "title": "예문사 2027 무료특강 사회복지사1급 핵심요약집 책",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9561297056&itemId=28532922859&vendorItemId=92608474983&traceid=V0-153-d97ec9ab3095cfaa&requestid=20261205085330028174722501&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/hQoJjEZfrq5AZ89ehZui_Mi6QM7JWcWhizgx7QVCug_YYMDwbF6IJppBeoz2mOI_O5Eu-X85y2JozjSVlOvsa1c9BKhZbqdswgN_qKUtgRv40VYsDU-Vb4SktUIsAz5RithYQWTIQrsmqVUH0AnRw6ibJeSKSjMc6KvQxGkzwgoIF8S-tTLTLCFrybmfMNnsUZtbyzkZmAjanVfdppXr_evxVBipWpyNTK376cWsB3r7mcQNAi1xLhxBw1LQXCrISCTe81BM-5lkOjB_5cLoevGCIIcvI7sJbAmRxXxzquzGlLma-BJevLiBol1mT_2yb2LoFyDqgpLN6w7erHi3RYmQI9S4VSOJd-t_yVSeuG_d2H7pAwOSUyIikRWjTXhidNo5yh0ol0Xtmn5lanD5WLhx6CLtf7Emwp9NeIPg0rlbIKTPFgUBSiLgUOpWN3Gg7qbgtpCa4BcmmM-E4vM39BnCJVjaW046bx0t9OrB6GhW3P9s0VdkvEzEp71RaDX1Kn-FZOBlaOivkyyUdkrLCi9tBy2PwF5K_0CY9pKGRXbrdHX4d8ThPyJY",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9561297056&itemId=28532922859&vendorItemId=92608474983&traceid=V0-153-d97ec9ab3095cfaa&requestid=20261206081337894153641273&token=31850C%7CGM&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/yuh6q_LvK4v7eCmPyuwo9pqwgjKfcxPz9JjF8dho8rOD4--fjcx0YBszJ1wZZKvt0GhnRWkbx0VaPdWqkzGtl-hpCZmrSyMnQLuvXUV7LSQcA811R3InUkfkQj9kXGFBAHYf51c6iy3TS_cR-lc9MfwhGBPYX7Jg_xlHhrQvynRN9cHf0AXpKKH8ZX2tzWB8ed0WkRtQqRAJIeTBlwrxsrT6pwzCV6tnVLjLNYZoA0686L_U8pb9IbRj4mpPw-EGDriw33oyfzAennKWPQMTSbAcKbcejjEuniOKIk1rizgbCHEMg9dBKCJn-I_5bVPR7nnZpkalWJA4Xc7j93T4SCS0IxrMwCkVshZZoSuZfwbZPU10xfOsaIhnotc58eXIcwKqWCnputHo_EJ9wWl7iR-0TrijAtT5bpBMfk9xz5oGLy9r2Icft6jci91hZNOCYld7LoQROFRbFz9iI8ljZq2TwjsWqphlEj0HV2ESRANXScZHnv9Y5rmz0XjrxF2R31ev1Nhvg6WNLVaG5DUoB5FdcmVjq1kSAiB0Qdby8Qds-jgHQayI",
    "price": 24300.0,
+   "rocket": false
+  },
+  {
+   "id": "cp-8728331574",
+   "kind": "coupang",
+   "title": "메인에듀 2026 사회복지사 1급 기본서핵심이론서 4세트시험",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=8728331574&itemId=25358863328&vendorItemId=82228724523&traceid=V0-153-993cf45bff6b966e&requestid=20261206081337894153641273&token=31850C%7CGM&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/5Waf2g1FWGyE1S8X5anHzj1-d9PoZ6JRG_7OGQeXzdss-uuyX3LcIYMwEDrqFNM4vUAo3UpI8n8_Ik2v-57uJpPxYh_2k_27iiJHN_Romv6c7ScVfswlLOp6p3xICmOU2R2mmiT1ZMbnWqJBNQLqpOpwI17hW_F6-3lAFNvWdIlyZnIprO2YD0BiWNRVFJfDh4PmkaNiCjDeT8-R9-TE3JxRSGyJdK6cUHSjAp82FtzIzTj2no0Adyktr8nFk-LYtIAeGV5bz1rgcV44x_CmM2IAWk8oI96c93kJxzraknS_DZFIQFRv0xzQJ2E1TDVRsIpjOyJk7kT8P-Z6Gr_oyWbejgxL6Ax17-6IzgYzWUUbooLP1JDFkuG597aHP0CrU0YC7vQOIUwhE202vOoxEBO-MUTLdhvrbnHbtlWsuoDouri7e_x15Jn4_p5jNzkv_O2iUVilXmZPrsr9toEDMCdYofa2QoNGhiauo0BPsZrC6bPgw6p7kd4e8Ym1mZhdQFfB2evD9nPL_c2GnOrxE4LgjXzjwxcb2rSP5ThSrv9hVC5jWrO1",
+   "price": 101700.0,
+   "rocket": false
+  },
+  {
+   "id": "cp-9019279253",
+   "kind": "coupang",
+   "title": "2026 단박 고선생의 사회복지사 1급 필기 이론서 세트 전 3권",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9019279253&itemId=26443752318&vendorItemId=93444570878&traceid=V0-153-668185c3db2be697&requestid=20261206081337894153641273&token=31850C%7CGM&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/AGSdsiVr-7anvyFDAKURqs90jClNwrRghy38R3g4gUjs8ornT1H_ufQx6IlqOR0iyOdGlp74wJ6S2qRf8L94duholybYGM4Yjb4jaMLaIgDm87AIIGmqoEqR1QBLKzcADCx4KuOUeAQA0dNmciXcMwn-4b4Cf7zog7MQQmM9TLQTj2uP-xl_BzKoVXUyLArgeVlE3PVNSMfb8i2WtkRUG50Y6pPyDC8GeliotJxAL6jG2t6ZxvMK7WSHopqt32ImYf2_F4Lxi9fjMNJ_UkiK-Nf_suujCIu4j2in2hes66TXpox2sgAzcNy0uNn0flNCi3WMgFEVMzQSC7n99_arz18BoW6CHDY2isnF_4J2oV6IH5U48GjGSTKq4uNAV4G7X4Hb7d0k3xuHhy4k5YKiyUZs_UeMugJNGmVudbSldboC3__hHzcss4LUDKPDbiLHW4-XzrBblt8tCOjBO-skZpPiaZH-xvlfPXQEOba3hghO186pkcHObreOdIL9tmRsGSa1D41wtXRZIl8aBXavjN747u3Or70iHQ==",
+   "price": 39600.0,
+   "rocket": true
+  },
+  {
+   "id": "cp-9228804988",
+   "kind": "coupang",
+   "title": "2026 단박 고선생! 사회복지사 1급 필기 이론서 세트 - 전3권",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9228804988&itemId=27279112948&vendorItemId=94245799931&traceid=V0-153-b7c947d502919fa6&requestid=20261206081337894153641273&token=31850C%7CGM&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/3xONGJMmdZYvXkgn33AQ_-0E3zGHiNMUDeFxYRiNX2SshxRFoWdYRnib_tuRJ6QqB82jOW0FJD-pcyEJl34mdYLuM9FT61Ui_297jfN1NaoJH2Il4HHHbjUKkjG7V_03hJcyTmekZCZlt8F5yOck15XMfyj-kwqCW-O-AnhpIwcSKz1ZLMJAWiOzld_OwiFMyxhv2fLE45q1BRJbv63sHFDn9Vtz8Gcj6Xx6IsyYdWVUUV_O4bcBD6sE7pIy1TRqaD0EcL0Az3pPspPjRcH6r8RUoSVRWvs_FipFcJL9UAoaZDRDZYxOtTviyagixUMSPtdd1Bff52WvFzwVJGa-AdImhrGxE0_iRd0hB2Hi5806aPpGs8RFaUziKunXDEifvAO7KnXSuFlYYTH_Z3eNPJ15B5ElGGcd9UUGnRAxQvvK3q4EzPgt2HbGiu2rK8UKighCCCieJ4tqRJ_EEV1wC7CY_-taNxdPonWm9yEjc3WBACYRP7JY_UgKicoZWSNHdPwGzd_KemUwXH0IsmAQIL-DXN1MV6-oaA57H6HYH8Y9kehLQQZcpj0=",
+   "price": 39600.0,
+   "rocket": false
+  },
+  {
+   "id": "cp-8658775682",
+   "kind": "coupang",
+   "title": "2026 공감 사회복지사 1급 기본서 세트 전8권 공동체",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=8658775682&itemId=25130979963&vendorItemId=92130090957&traceid=V0-153-318624c13ad6beaa&requestid=20261206081337894153641273&token=31850C%7CGM&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/7q0THQFEdckeFXss7nhEZXv2Nha32fSgqWKTnCLQgbnJWsF4qCPHox4ECQrKlKijrGCOloaksxsSSYhxg_V5gU10rTJoOsBNVAffBLKRqjk0TVejnvTAKK5qgMWOyyYoRILAkRi0iQIpmYvDZLxh1dAe061ujRMIKTDpb5R_b1wBQz4yuIJxrb4v27cstjgEV2IXuzt9s1EBXWrvgIlaFlzR67kKDdbjpundkS37OJAHJqjqEDfilrcr9yyPgTtX4fmRf1pkfXS-KaeijzKymRaTN2AA1SyRyRZfhsWRoeLtSo5z6lXkFl7OxnRSFk19tEz6MpLf8a2mO5HfHu2k501AThC7snp1mdUEx2E3bEn3wwCgiEXu4d_H4uleKzoF8PgR8txe9IpOnLxAKCRaJPDRY-5DASbXlnFdtSu89goeffGQ4L1EZ5BaH9TD4a7O9T1lUiyjnvkhBhr9g9euvdPCOyoeXO6X9rT-GHkRajtGwnz8d83GKnUiIIp5cety4mQAZDg3S8d9EPKk49Q9l7gQFEnTYQlJu9-jUSGn1ZYmF2TN7fOUSIk=",
+   "price": 158400.0,
    "rocket": false
   }
  ],
