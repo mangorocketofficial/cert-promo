@@ -1,61 +1,61 @@
 {
  "version": 1,
- "generated": "2026-12-06T07:45:18+00:00",
- "coupang_updated": "2026-12-06T07:45:18+00:00",
+ "generated": "2026-12-06T21:49:45+00:00",
+ "coupang_updated": "2026-12-06T21:49:45+00:00",
  "coupang": [
   {
-   "id": "cp-9679542110",
+   "id": "cp-9127314529",
    "kind": "coupang",
-   "title": "예문사 2027 무료특강 go來 실내건축기사 필기 시험, 예문사",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9679542110&itemId=28944115101&vendorItemId=87110346946&traceid=V0-153-457b5268e9a48641&clickBeacon=007bdc60-f149-11f1-9ce2-858159ea1c22%7E3&requestid=20261206164526751303078033&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/VnT14T8y1CdULPZ7Vj9BG2veXKmWSZc9FxSU4zuK0xOhK3DHLxb6DUTuaxMor_rU2guF6kqONOKvUmNS73b66a_P_ZPt4AzmhHmQ7PTKR5720_0FqcJSxx8kj5UC7C8uAigTN63UcLCzBS87feQtMc3T-pCuChIhmsynj14ZHewsRsGyiP9KJIwUkAG13q8zVFIE4zLEPMgNLL-Ss9dOPAKfNIJWC4Q3qcrdIucLPx7t9FftaHKKYfhRm28kFoHM7GzAU_B2SCDQZgwSzGy0crM4Dhz-RWTksJWqnOiPLWg1qmufp18mVjkchj80yJmZGOrSlPgVDqjb5BZqkx8ZEHPMJOx-bphvaO7BAhSaYOOFb2Ciow7tHS9KLSc5OJGq8AyIVYuQ0jAGvV_911lxpAZSVEh5XwqODRZQ2yGRoISeGP1SRwKbB0-3PXFmFNee-006tdc979_QFRFu7gEZ67rLRjvtU4Yva4WeJQMbbxwkwJxw9LlLH9oGlfBlGkMs6oiiD5MOe0pvHqwcDqv8X0xjbC-Kklj3cS66fnQsKAkbxumunxq8",
-   "price": 34200,
+   "title": "2026 건축기사 필기 10+2개년 기출문제집+무료특강:구조, 에듀윌",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9127314529&itemId=26853328259&vendorItemId=93831208142&traceid=V0-153-6d031f2aa072f839&clickBeacon=f83fb140-f1be-11f1-9b33-6699d45990c4%7E3&requestid=20261207064953549127024535&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/e7TzL3Q3tTwH6aUAewFHck52BN1OXC-LfQkTCuqGyhY-cneP-EUQmJqrlMjTORTB1K2-L1hDmbJjKXmbnlE8R2F03M0XCAnrxEK2IwFRR4irz6wKKk8bWIqJO4D6RiNj538x07VhzoxbV13zo0k3vcDHcGvc64baC5Sw2d4B7Chul3jUQUGsqtvZb-1037HSB0_2jfId1cBsBgkDGgzktMw8kGoD9z3HtJ-ojiB5osi4TVxTJ6EWOuKoXWY_cq1MFIQV28MhRUEnkVegwpMVTeJjfHIGco5gVYGNTLLzF3OZYMpLTJyq3D7OONxCMpItl5ctYOelYQ1VkRdnDlTWxrvAwARb-Td8NR4V_wRgWB78POu0aeOP5YV13Q3McKzIZr8hngWtLVbKEF-j45L1fT5GZ5LIqVKVZP8XLk8EAy9D4fxxd3FfnJxbwzR-u9N48kiaWINCQiAs1LN-hUbNFb0WUhQmV9vs7DZmZNJZrJixf7QM9rKDnYuy29oLlP6R01RBwfy7E-nRPFQCklT4qBmmX2Sdww==",
+   "price": 35100,
+   "rocket": true
+  },
+  {
+   "id": "cp-9083494557",
+   "kind": "coupang",
+   "title": "2026 건축기사 4주완성 1권 + 2권 + 3권 세트 전 3권, 한솔아카데미",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9083494557&itemId=26649425835&vendorItemId=72751515297&traceid=V0-153-629dda478cdc2784&clickBeacon=f83fb140-f1be-11f1-a772-e2f9d4ed8ea5%7E3&requestid=20261207064953549127024535&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/buQLT1GNBFXd0fQmbv52MD9ot284q-WvCcLzbntVx1YrnlLGqHOwJKeT-dSoOzZCd_ELF1KjHAw5-2AN6Xf4BJIGRBvMiwayOLcKauvu9jPtx2aX3RGVEcVn19kqkFmIvQqVgbwbM0h8lhzcCBWFnZKxNlGY777-_eXe3-EihJRKpc4Pu5dUoARJ9lcjsYgsOSTB7tJ3MogkJirD4fng0_5Iw5myj08FUvwCbfa4Ej1Wcrh3cMTrgCE6qm3C4IN3ZnRiVIVowMGkylgmcw-Ms963Zf5l4qxmdUHDp5z1nB19CxSBgTjBjk0JNtMa5fha9CekR_HhFjK-26OUouqzb8z12820tkfDzCN6NjdDyum1NkFfyFP-OdtELy0oGXG8wRCApY9blrA0oHZhYWyI5IbN3z51bG9iJ0Jxo_9bVNx3UJlzWXK-rvdxneX0Fc893BhWCDsfHzb06fTaIbtcioMiFPrrJgP3psSBPs95KGqJBDVW3hkdJo8Tz2UvEjkm6dPHLO1--MsPnQrPYwfD8sarDaiCXaCkMvpaIaxTupBNYEu1rxss",
+   "price": 42300,
    "rocket": false
   },
   {
-   "id": "cp-9814666261",
+   "id": "cp-9432019505",
    "kind": "coupang",
-   "title": "예문사 2027 무료특강 go來 실내건축산업기사 필기 이론+문제 시험",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9814666261&itemId=29394218233&vendorItemId=91065802305&traceid=V0-153-60f9b669aeb64146&clickBeacon=007bdc60-f149-11f1-a903-10d4eb134e1b%7E3&requestid=20261206164526751303078033&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/g2NYqYbLw8buL6G8gyMSz2DBjIZX-5ne2_mQYHOy89VCO-WC9KWF-CDs4shvHfYhyzQeaTD1KwEnsMAx-SQrYsPrVCGytwxZCDAeTg-SxPqcKugmDb_ThHE7yhlKhHbN-9CEyfQpFoZJIwEcPbWIrn5zxjr5_11hi4kmRq_PApMil0f2HP-dRlZJPtPMFAInCfNbwrX4YmOsnZwMRI_w6kbwkw0tQhCjnMz3VmNaK8OleN42nSwqHdb8HGyaSUT_GVXBD-2isTAszpEqalS6rWdYJsHM3pq14h682gxtRknaJRzmle8Zq__yVkzdW4Mx1L2k2vgaN10Ym3gjYdraAHCw1sSN1hLpFkWRjPADeydc2MXtDDBQAdfnCK9h6FADCQrlWrdt7AR2LAqmGxAQRuz9miO5grqc5e7ELDhvzLXMrhBKku-SS_i-FmtUzOY9Al6AQGyqNkzMwrA3sFFyzqK-qui0mtVQQrnfQdLqqdOqzG-qJiYtFp1VEypN_j2Bi5TeMNkB3qgbEjX-h57_jyIQiceElkMbEdgs8WD1NKuq0rvEPbKu",
-   "price": 27900,
-   "rocket": false
-  },
-  {
-   "id": "cp-9396656589",
-   "kind": "coupang",
-   "title": "한솔아카데미 동영상 실내건축산업기사 필기 실기세트, 한솔아카데미",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9396656589&itemId=27907950280&vendorItemId=94866675694&traceid=V0-153-6ac01d965890656b&clickBeacon=007bdc60-f149-11f1-ad72-b83cf6133b9b%7E3&requestid=20261206164526751303078033&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/CVPzyejelHGBDjncCSLn1fWHaoLzCH-gU5QI7IUK6aq-9QV4ZF-3FZaiJv1kqPu4oP-RuMLaMT50aKezYkbXAQL_y6MIXS56MnyawO6CLixZ-hyuSsq9CjPEQL63lb8Tev_sVIIWbX8wAFz9hn73HTonm_33BKHz5hNSJsyEaIGWmOdrIs2ajPJYjm2uzqVpVOAhDZTQvMhHF5qPUqt4bjnNiu1hv2do5DFYiQvPo_0sZM2-v28WqvcYFjK_nelhMSHj8RkFYrDn-UCqwQWBK1BxdH-GzRGYUknTH-7yQ-nXQxpJORXfWEw2zglU4Q9A_p3KOCC23ZfYosL5eUa2PiJHFEAunx8ZHN0tbpSpv9nW1728B2EZT7ZRdstpE0ZDznI-WEp1WmCdD8mk9hGL-aQozUlsds5uO0yQfSYYqAsPriJkLSIP87ljkkreDq-b_ud8jHB7BCZdXp2dpugCvYo7jLQRVUsgN32muHv1q7gaaleWcYxMnr2vPygEW2gJI9mHwNMJZbo1hqppyzcsKHnkGfkK8Wyn61ybqEG2S7qWWfTVbGuo",
-   "price": 56700,
+   "title": "에듀윌 2027 건축기사 필기 + 2026 건축기사 실기 전2권, 에듀윌",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9432019505&itemId=28044278697&vendorItemId=91978771710&traceid=V0-153-5bee65bf3542db0f&clickBeacon=f83fb140-f1be-11f1-94db-599c1689e46c%7E3&requestid=20261207064953549127024535&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/-zxMHmCSxiZ1qzl5-83LyoSkiiICaLPqhK7RwGm0gbYUE3Tq60S3bQkTtlqwiHxZYbafOcujZV7thJzKMaFB3VuBhTbfI3mlWQ6G8YXb4KPJRDKBbaylnM5q-VVYxzoXzYDGpVyYITfq4ZnEctnZ3AVdppROH8XkqjzNLJ_VfaD-fCFdRdJlFfCxidtINll6zfOG0NEU-u8_64zzM96uGod61bP8xSGYIvCYWLp0FgTyDOeyGKcajnM0B3h5cn8XCRexSVEtUMhGdg8PwfvjjzgFBln5XhDm0X7OZyNuB7bItvNuJNIR4c_E86v4IQ3Zh6Hicvueoyx-GuF5bQcGvZDNZYyNGNZ0tzw-I9FhutwVl5dsDvGdglQlhAB_kNH6RJg2Ce2su3_g53wrGy5UgjRGq-MEyb44VcgGPzfLsVVlfMilGpeZISdu2TRbCK3HhldOehejiRTanSuBykZYSbG0j2ctBprrQSUiWoVZRVf47yk0CutDOUXTf68aI1IKvOpdANV61QxrM-b2NqUM2VHVb1y8rVEB4wVM9ha0kpJpcbtnqKBcIA==",
+   "price": 74700,
    "rocket": false
   },
   {
    "id": "cp-9788908771",
    "kind": "coupang",
    "title": "2027 건축기사 필기 The Bible 세트 전 3권 개정판",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9788908771&itemId=29308316578&vendorItemId=96354953609&traceid=V0-153-ac541a94c9953f21&requestid=20261206164526751303078033&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/bTaevtGeOT-wKl1JbdFyew1NCLqx6X-PirXcuD5obivxEkVscu-KKb-VCQV5n0CGI0s8_mpmGwNGZe1RNBeakYA9bQBeEXxXZhWvG8MKIeOEPcIhGbfcFckj5tD6j28O81Swbj7IHHKD39MVbrwZIQ1C2v8t5balWr8DI-kz7buiVguM6Er1YBtkJJKL5G8mYYhY1oxUiqoqNudMJNud7roZoGqdHAwT6CrZ0pdDTZojSspwONbb4cJJae8X5wHzV2LpR2n4JIKrutGmF78Kq-aPkx7EewAyLOCW5V5MKbtrGgeGsplYAZqCrC1BNwFNG0schZ9Ynekzyl6mnZ-JDjD6XBFRUfaP2ktiva4KYz7CoKTYs4hKuEEsF9fR8WcqEC9OZXh4zY8wEA28LHSDJITLGLsfTRnK1buhI6b4obgjlcffIax-XrNMa-r9OjetZbX58djWKZoRxHNxKeO6DU4G_xKl1J1pwoNX7XLaKS00NA0PtgrMeMDH3Vvh8-xOhaHNg5j4onK9TLOFnjL0lH3Q72M1VUVJawVRShJyFusQUg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9788908771&itemId=29308316578&vendorItemId=96354953609&traceid=V0-153-ac541a94c9953f21&requestid=20261207064953549127024535&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/km06kzIK2V9Z24BDkg7IMXlwAIG4-uXr6husLVuTWH0QCbc6iMs4-wd4vwaT7hp7Re3VfHptzAfiKV1Bzj2J6kUDJO3iRG_rfb9Wmtp2TI4p9viJTtdzHU7WrNPrJC9PdoG2yDcpIWzb3HhKWIRUf8is3GuXKa36NZI9ME-cnAAGaJEy00oJspkZ2ep54iM9EkFU6_fTnhMfPhDM2Fux4LIklyKiCAXwrKZ9hGn30YA3TsNmkhY6R1jWxhK2A3hGEhhTfJXWDoNY5qGZJ4NV5DrNzyZiTr5_uZ6itreLVWzVdt1c0ByFUCHuwv1zTIZh6Gk9GjJHMVZERhD7uvZ6lo1w00GeQbJB0hBY3lqrfcaUC0BtqlaCie-wE4tzUkoDcgmMOQ_GzwTK8GIrUECMIm50ii6GJ8R43a8Ah3hEyIK13yERBPnK8osWreasjvmf3NOtL5OGNgHl7uSu6SlMgl7lmpeboSVNSe4am8yHQHupzfWseggdV4mODfDOcVQtyAUhHNTQaXUIUEV8IFbex6ZEMkES68va-CoK2DhTtwPG",
    "price": 41400,
-   "rocket": true
-  },
-  {
-   "id": "cp-9843223449",
-   "kind": "coupang",
-   "title": "에듀윌 2027 건축기사 필기 한권끝장 + 무료특강 + 자동채점서비스 + 학습플래너",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9843223449&itemId=29484934925&vendorItemId=96302410294&traceid=V0-153-b028fb3626d6948b&requestid=20261206164526751303078033&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/Ca7qZBhtQLkel6aWCT57LJlaKA0MB9CxNVHAjWMKRaU0R5cRTlm9QQcKjh1YxWYjWKlzY-jtUIVguNi1J4G1Dje2-L0tex-0rhUrbLi3Wm87k58LkczgZO7dnMt4m-LT4D5LYejlPwxM-q-nPvz-7pK3u10KskNe6t5eK_3Iu3gMsITyuvYXcQoxarVh-7QhSuK4yLebFoJxL4AlYw4A2_pC14um_xXJnJTQyenBaMnCAM6liDZiknfoYjYXGMQtfHcUE9_06pO4rB-tLOlteTOfHbfXDgiWybSwq3G-c5WvSQtifhn1ITFHuK5LP65oVXQdcis2KhMdtXl4JH63tvFB2RErOkVdLefpQkyaWopqfIvDAI0OrwCxdwdzCko6jFexRPsRx-QkelmnPNwMxZYa-fgvCmXCJP808hjxSI2q0sj9S7J9aQZ4XFRc9A9dcdO6AvJDdWYUXy3LuHboGZttcTPcaROm6W0WgYWuiEKJoumtfnXJFPRIEM0Gm4ivepMw9Qnud2lDW34hMVEaZPBo7FxuKZRDoWmDx09tPlDyScUjOhTTcvnucI7u248djA==",
-   "price": 40500,
    "rocket": true
   },
   {
    "id": "cp-9795305108",
    "kind": "coupang",
    "title": "책갈피 세트 / 2027 더 바이블 건축기사 필기 (전3권) 한솔아카데미 / 스프링분철 3권",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9795305108&itemId=29329071846&vendorItemId=96243051688&traceid=V0-153-1823b63be3925c64&requestid=20261206164526751303078033&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/X0i6MEOXqeR40W0pX0uaQkRy00A-Yel4VhRsavFOLd1BZrjLCoSuqQKbKtdlEPrMtT3S79iCKyKUPrQs2iCo_QncQZjvmeQHrVvT8aGc4JlZLFHlQTVKGFSxkDEKSvVi7T3xOLV09k42MuYGRFxjm8YVOSaoa_M-aYPW6r4Y2QzqxtgqVfQDBJRN6Y0l6VPDT_U9m__-Kl9C-B5eYUqyuVzHiRky2uX-AZFR_W6Uv3ItMZocOnVZGZ6HZ79JitzXGkkY9cJJHrNSXnsgLsxfNxS0sjIA-cFzzKM73wURWKT_gta6Fsxg9F2BPA2dCHjqXYrDKmpU67p0rrjBuJ4C1Gz7bdR4qw8lzr5biiQiMv5Jsom1P7tcMyEOFWDN5bUrbdCz921OZ9aZ1K3OU3a4fqtY-aRUesW0MTfsuqC_ZoRJxMoN7CrJjQ_0czVkolCoMXvgHmBe5viuak4jE8NyLkO5cnE_eNwyUbJe77gTVYyc0WNHNQCi9cp3N4zFDGr_8K789OB_3IUlboETSglyRjEUoECUc4fxYU-855Y0ryEn9QXJsJd-nz_LCZWdqeynpwnN",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9795305108&itemId=29329071846&vendorItemId=96243051688&traceid=V0-153-1823b63be3925c64&requestid=20261207064953549127024535&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/eDaEJ0mxzTgIy_oIeHLo4emV3FAHjn3zDpygqU3eFHW1V-C3XNnkX1dPmqU6Kxc_GGaFQLizU2MdkUCcN-q4vHPAp2FpXReyDL-2cPW8rL6vEwHHN_QowdOWwtOuKr3hWZkQg2FR_gLT2E1LBK3obcyOgw6J516lIeoegzJUeJIIWcJhyArF-yIwkGYNQiogpTFXxkRVJFPqSkfkntTxEHLsm0QyiTjRvAmqh_mxJxruLPejMyTpcV1zZfbHJfUnO9jDtYHJiGvDy2N9oP8n-LInurRo-AloScipexVe4TwfXWQ4TvENfTUst3wrFVotSnB__P_MaNaxBsyPmhbbYVfXpj_5QXIdc4ALAPwf4TjMoOGGuQeF1VhvhTNYD9GcPO5TXvhz8aiyFlYf5rU4Dk7Th1THA15YvVd9jcgOzpkPKPG11M1H_2y_h5u61-_n_pvCNCBufMW0-UnYaSgo76nKOAbcmxg2RRPc3mwkxt7COvwns2P1YeifUBu8YfKOxQaY-8UjYASOp113oynw60IqqbELY-0HTKZbvdVWtPYF-mKGNkSWRqYtBJg5BmB--Q==",
    "price": 47400,
    "rocket": false
+  },
+  {
+   "id": "cp-9843223449",
+   "kind": "coupang",
+   "title": "에듀윌 2027 건축기사 필기 한권끝장 + 무료특강 + 자동채점서비스 + 학습플래너",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=architectureapp&pageKey=9843223449&itemId=29484934925&vendorItemId=96302410294&traceid=V0-153-b028fb3626d6948b&requestid=20261207064953549127024535&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/DNjT48p-8UXEMdeGDKHhRMCgQxOWvgiXFGZbvOILjEJxlV6H3shSkbFD9QUbusmv35Duc_piq7KBNs115FEoO4hysMl00PcZuU-3AjX4U6giex2uNBh_eRfzqO5VYLu8a5k-JJUjF9mXRAFXEDAoPdK55R9cqnw2qgpc7Lf1mJy0neGz6CQo_Q1HTPp-ecGZxeotxwDPMYhiLbRGD1amkmJAJd3bNKWo6DJ6P9JG_FjDzCUOwgJG4ilxtfqwGGjJDTdteOu1n_DK2YqCB98tpSj47xgqP7OqZK30QFgUxYKkvKZYN0U7OX4T2Gh1FwkGQ0b5zx5FXvEOZLH442DtY4f03O8jca5vcAsv0UqGQnsat9225SNPJqvtR4cjPo6jySD7LIkqO81wssGej6OLCTrqzmNKxiBQXCH0XpshnGamyjBKp0JEyqXe1p8dh0XQS4twVtPA767zn7b83M5pfnyUv1mcGqV1QGGh3RtBx6h-1pRIXn5Wr_0bpcmjkl4CY05t_o2BAcqgO9M7XwYUi5vgV6Rm6NXSX1G2MaROZcqovk-8EMQUggLJnDj9Pe7wJQ==",
+   "price": 40500,
+   "rocket": true
   }
  ],
  "house": [

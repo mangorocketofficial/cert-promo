@@ -1,60 +1,60 @@
 {
  "version": 1,
- "generated": "2026-12-06T03:55:53+00:00",
- "coupang_updated": "2026-12-06T03:55:53+00:00",
+ "generated": "2026-12-06T21:49:45+00:00",
+ "coupang_updated": "2026-12-06T21:49:45+00:00",
  "coupang": [
+  {
+   "id": "cp-9795410101",
+   "kind": "coupang",
+   "title": "에듀웨이 기분파 네일미용사 필기 : 네일아트 2027",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9795410101&itemId=29329430588&vendorItemId=96243619744&traceid=V0-153-4b9d7c8bdafcfc0c&requestid=20261207064950427103515985&token=31850C%7CGM&pt=0&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/MNZRKcN6HAgbx2foMGqGX-b2R-A_ixoA9mzzVc7vkYYylJ3LB2xErFvyeV-7dntHA3-U5Hp4OhIjHMCvP08tldnrEvuj-mHjO7Vevb2BY9nVSYfEXzRlFWtIfD2EhpIoJw73ACq8VJqfCVNJ8iKrt0hfnf98nCX60xQpcKSuvpr3oD2U1cWB4WmGjWLCIDL-WuyXHMCu9Ldn14lj2fPgEzVkGHw0Jkr7XAb-sBgqHKGElqeXQZqvW8L2-a9fx-3joSJK2jVzJHOQRIqfpb5-yYDSNXXrtDrfKyzfO4CgocTQAkIdJpwXj0xS18v20kaHN5yFLzU3p4He-3YaC2MloUZttqoJA64Z9haBlXMvbhVgKBXv65L0p-i0RBO8bR-bXKklKCi74r4X3qNDrv43N3xGD2F2nQLxFgoY1nh0su5ehiA2ulZPaI7joLsJ8-zjCSGO541MypiViO2N2EujQlBg46PnAwQm_VCLOLjB0BYXsb54fC7FI_NcDqnNRq-ZdTChUMyzE1ll97L7mW_rmAtJdiWh9HDAKIAqGZXy8T0S8qsowz4=",
+   "price": 20700.0,
+   "rocket": true
+  },
   {
    "id": "cp-9103791650",
    "kind": "coupang",
-   "title": "에듀윌 2026 무료특강 네일 미용사 네일아트 필기 1주끝장 +기출복원문제 cbt 서비스 +첨삭해설, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9103791650&itemId=29140664779&vendorItemId=5526033186&traceid=V0-153-80d1ad6dde71ae15&clickBeacon=f0fcef10-f128-11f1-b6d4-24139160c742%7E3&requestid=20261206125556883107320809&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/kcnn70gOgcM6kn8Pkfd5G8X02cCjhLEmDMPBk5tVPRAhjIgrA9A5Ei27Dt8AbprdD8hjj9To1SISFX4YEwVZpPYEEidxexzaEPXpTgi-UJPl0UNzmTNr3G2EOiv46ZELLOVatbzQc8abZo6nOni_fnu4GLDee-dQkInBvoFk6FAZ4IALEEntcZc62IXadkesK3PtwbHJcSg7sZsknNFD3GfkU8YjMFympI1KlVwxWCgwRt-eMDDraA4R6KTqbyrsBB3lwLRtHoW-YBi4N95H1qhjqGtgH_hXKIUB19xRLhKMg_fUHC7CcKeNz7YAOmzrVSyS7VzXi226WL9YgLa4R15J-MFV3ndVRWlkVx87VA01io_JV-oOhXxnQB6jcAYoKvjUuIysPRbRbQqzUlmnSieO9FraUBFTw8ojtLxt6aD6i7xZeZuwdEilTMV7CJ6rIffjSPTNyt5eVxxZ4ofJ9hPCiGLeu5PaN7Yg81WLdpmjHRA81cRxDPZ-H_-eiPD1YYaJa5PmWsU5_IfyUVFulregXJ1_vP8KsEzvf2UP",
-   "price": 20700,
-   "rocket": false
-  },
-  {
-   "id": "cp-9669234484",
-   "kind": "coupang",
-   "title": "박문각 2026 네일 미용사 필기 8개년 기출문제집(최빈출문제 60) + 유튜브 무료특강 + CBT 모의고사 + 큰글씨요약, 박문각",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9669234484&itemId=28909622147&vendorItemId=94969327334&traceid=V0-153-988e05dca4d0ccac&clickBeacon=f0fcef10-f128-11f1-a807-91f89a67596a%7E3&requestid=20261206125556883107320809&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/ka9jlp77Bs8ImaJWkWNB9oMPteOkMVwiQRIyc31wB2-P2bgQJb4v6CyGs72RQZTp5YWJtXY1NRcO31W8S3nG8zVZ2vxIMA9gfjoy57XoTOYE3c0cyrOADx24eALWgXI5T_c_Zq8Ar8haCEAeqLrQGQfMHzK3_9DQJ5p-OfjFhjJhJOywPeg1ZCxBJkTjd0hceWuINOtMM-7NjK8Km0EAuFk-NwL6KJFtu-eK4bEJXMjLBI0I9yfJ5PJX78TiT_6JvisyRBD2z-N-MLaTToDAZobq2Xv04CEnghxaDT1FN6bPxWfXrL4KJ9d1Ni8Ldm5FbKiK23B8jKxrwhhvqfwyqWfzwrw9YfGOPYtSqWnDDQzbOTDEZbHh22rNbUQx3WFqDnod7N7HG1P2NGT9M5LtyqW9J8UTKF1FfbyjdEkRKBkhyHpsvvI_BaZX_oZTx6xuVp1oPm2SF7WnS8p1bIrj79jDevj443yvJrdCMHFoKgzao_PBEZFzVJbeartQPjyZ6m7xGkkxkRBYUZZOHK-7ess0kstTprtJVVpiBePv",
-   "price": 13500,
-   "rocket": false
-  },
-  {
-   "id": "cp-9054750648",
-   "kind": "coupang",
-   "title": "에듀웨이 2026 기분파 네일미용사필기 네일필기 시험, 에듀웨이",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9054750648&itemId=26578815587&vendorItemId=5123008238&traceid=V0-153-5a00c832aeaa76d4&clickBeacon=f0fcef10-f128-11f1-a0b3-3f79b0d20c58%7E3&requestid=20261206125556883107320809&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/UypdgV-H09tG5AQfU_nKq9NdX9_jUnAk00ajj1KuVxByyabb2aSlEvhoa8Hwx8SOtIVxSLIufZjsJIUlLOqXt_SdkgwoYMNfASNCRBNRtByZL6l7zwqIjqey8c9lDCYvncRsfuk_RljVuhTle3C2ZU8My-2pZrNfYbu2-xT1T9mDktw_iStHgGJd534LvhTWqOyTBRbZCY9ZwDosAA-43OS6f40JJ5XYyVaL6cH42oMt3kuog1Vxl93dMNaPmgbLrJQhN8OsO9Ju-_z7qmvHSIqKxYsH_l35hKcIkbpH2lBmGTpsL-CCSahC5OTok5fiqGmX_eKLBibVYbnueZmTIgs07rhkGzjE-32_uGfXnjQg3Tx51S5i3ZOjYGaL1zgBk5IEpzzeyOoR-txIyf1NbWetvWuwHEcIgz97WOi4CnARbbYs9WiOuNdKkom1WjpncXSLOvclKKkrBl-88jziFE0aYRpm3jIVw5qQMi4cxaHwQEK5EDCEXWw9VtVctHTsBFDqwFOsEM7niO9UDq_yKkglkqeg29-W1DeCX7C-",
-   "price": 20700,
+   "title": "2026 네일미용사(네일아트) 필기 1주끝장 기출복원모의고사 19회분+무료특강:최신 기출복원문제 수록",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9103791650&itemId=26764405479&vendorItemId=5526033186&traceid=V0-153-80d1ad6dde71ae15&requestid=20261207064950427103515985&token=31850C%7CGM&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/UOn1iGFHfYp-J_BjUNDunjvcevPGXHRPNCS3Z2dXS1ZVWq3H5JzTzlHZBJUjWzobSXJqHM2qz_iKnTOFJrUO9tXzpCrcEjg43y4EQaV0yjJhaudibpWt8rg8JQIaTVUt01XV30N75BGn0piDgrHxexMzGVXmTefJOAqFb6pxBx0NuXqIFMsuXdNBE0aSuvpxSNY3vbLG2Rz_VULo5L4j1yvdipe0k7nLXq_nL0KNvvImMBvXqE4mQr_E2P_K_dMAp6HPuIXjgG5KQcmiv9remj-iwlKs6yGh6-vDfNOy_ffSRoy_w8nXH5pEUsxGgY910tMa48vWC3MWYTeAxBCBAQcKBEwfgFQS_2GiADy_Y9CI9F5po0XQYzUsS2-0VfJq_wNA30IOaJMKZl6XB9ZTmQQuZ00k0b6ueGU686v5Ua9DIuwPBTOlfpKUNL54xdPPJOKUvNTzL6frb9gpcyenijA6M5f4mvaNTbgcV0GurY2esTFdnuFnhZhAksKE_jeaJo4Bpi-xdP5im9fhzOCwjeb2VaXHEzI-hQILPhh-IKxyG9eYni_C",
+   "price": 20700.0,
    "rocket": false
   },
   {
    "id": "cp-9046656183",
    "kind": "coupang",
    "title": "2026 기분파 네일미용사 필기 (네일아트 필기)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9046656183&itemId=26550799059&vendorItemId=93607815608&traceid=V0-153-8ba533e96a5bb2cb&requestid=20261206125556883107320809&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/7CSJ3gWM--cnJowS7F6vABM0v2Q1YSZ-rbg0ce8Z95aFuviz6USGxAps5NMZqFyEaLq-nyrk5HnT0jz2kWbROpg-17xw43AtWnFOXeSW92ubR_GMio7lE6xHFOpUnV5kDteFLCsDzW1xputWbV6uNq8Dz9YuXkv4H_mEPt1orvChEGJjNkrlib1teEQXYOHC0ybPynJE34ToAjAWN1QinSnbzeyWyR11C48X3r-Ehh5rlBFdZPtmPaQVq2wWQvTGwUrnJjyLQyPht5Jjp0zveQMvCuNCRY-TGiMLz9ySnhFBVAWl9GzVtTSUUISL2UDllfxyIXbohnk0fX5eHcvxPfXa4RsUugiIYjpQvfK6dl_lAd_2piiFPw0l--DvAacEcm_9nECzLI3-NIi-QoovykFBS4ZSsZfi9-mKm5mEh4aYewSswKN36l7m5wAuiOK-_D324NE0DfyXyFkZdsfOD7hyCOOqa0UjcCRbVXusBeZ4ITMK3hE_weybM6Alc46m7Z-BQUI_SGMh6tbAgngUDl3B_leUGxJMSvxj",
-   "price": 20700.0,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9046656183&itemId=26550799059&vendorItemId=93607815608&traceid=V0-153-8ba533e96a5bb2cb&requestid=20261207064950427103515985&token=31850C%7CGM&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/XTVcNz7AWWaAN_LdXYVdviLCBLuZDmWpqat17ECuUnISNWxKU86mipyXHeUAMBJomo6TshvemNdtIbs_46_iCoymvQAmjRqSI3jeMQn2287WuQCySRY28smvIKyCJhxh_SXks3TG4Dz0OkWFFrDHzgTrCaYnb97_EqsK1bzGEinTz29ZfJFAmHkZNy7AwV-Sr-74gcHIO1P6HjXuAcJcUJVQyNqyTEDCfo4x-VMdxzN4VOtttOBK0ZcdI1Ho7JcAZeyvLQ3wSZlyeE2hQ-3zVZwLJrK-sMjJpbWQA6tXhnKJExd4x--33Y9XBPuLCQU_QeCAQIJdbw3Z9UcxPmYnloCL5asgHYAMlxFpUtbavPJd3LXkWJGMiN-z5CNxLSHz-YcVxXJpM61qPZPe_gNr5ikOE0l-YAcrfjTql2TYgqtH5FCQQSasHV-VX-dKjrM5PBUbqrOMR3uxB1mhuoRA9YicYc_H8U5Trlfembirb6b-m0EGbRiIer2DtVT7zp9I0kWaeu-4gby2bC0xbqeTaoETNhFhAQ==",
+   "price": 20700,
    "rocket": true
   },
   {
    "id": "cp-9778273884",
    "kind": "coupang",
    "title": "에듀웨이 2027 동영상 기분파 네일미용사필기 네일아트 네일필기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9778273884&itemId=29273089042&vendorItemId=96272932232&traceid=V0-153-1955c9c0d12b6472&requestid=20261206125556883107320809&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/4nLRBH1lFbCiS0BN4lwZdOIvuzJPxDq24Nl1A_ogmid6kbuWTrN67VHkfpBpGeIMdJvdvJzEIB7J6O4TZQu-Uc35R8uJKN1CyMPiJExtunW5tKWcEwdnCv5V-k3jhT1GGYLpHOCNhqy_OQhz9DpKb9gOqdcjgYmq_RDyTO5QzkXZN-ltq6u6wTMod5mJ5ch4BdttPBKR4NWiVczMSg2xKeI6vHjO8-bxGe9MAiWvYZB9QJ7mREzKITOphJ4pEq0_7V2JsX2sd-WNSunPbOegwiTXRDSxcwirpdX9Bhgz3J-uO31icbYYl6gspJ6VBmRTTPzmrAOxPsODAEEjguKOniuGwvTpHqu1u9abElwnR2N68CGuxDNiVN3LLmmhUKV1ohoGv3hAqdUUi8oO4ejE094lAJVHmLJxpk9CAu1CwhBvbh_7eQ49gMXeErdy9338xaboZbqqd-vzL5s4i8TIohbh8TIG6Rrufhz_vHNIH_xOSn_qAoGPdpyItze-9IAXKIGl_i3uojxH3ngeYKlX-FKidhR8i2cCZEKT5Wqr9KVB0zoh1vyVm3hx",
-   "price": 20700.0,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9778273884&itemId=29273089042&vendorItemId=96272932232&traceid=V0-153-1955c9c0d12b6472&requestid=20261207064950427103515985&token=31850C%7CGM&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/drR3gI-KyOYOLa2qduEDTIkoBHdGk5vvVvclWusbwgoATWHs58pTExPFgZaNLYJYUjuQnTA34A8NXoeFihZ6rbEEY6V_1e0H0-qF6dLUfySqz8by633XABloF1m05NcPSJgjRzfK_7Tjt_VDyssqDfb1oWLEHEguXb56ASOgrDOBaxZepnIn4ZOcHSLZvuE6HjImeESp_BfwNytqhoWEenXDm9b1U4i3WC_mAQXL45GiV0GxsazkPBk-V0AYdLBn-b5ASjmC6BcuKnXMzb7tS9CfB7OqCLvrJyXAc1lxvPeLFBLFVBXQHiQfC2S8P6fXmgVQENsDc13dkq-mC1UHwcXiA9-NYNJ35m_g_zFNviCyrWkpEu2NKWGC-bHojX4QuMqCbGi1T-mGPBYFu4XJmZya5AbOOT7yhNxuHTzgftbhoq8xBIbZp8ucq8Or8nZPZY_2YGIVtv0kTJUBqtT-qZwy0TKsTQetlaMqHvbL8aZc2Ump4IeVBBnIkhJxp72Gu8YwGjTx8ZW9hT_3OJVfOUPNnHu7L8usLmYA9vj8AdotSgaOpommlA==",
+   "price": 20700,
    "rocket": false
   },
   {
    "id": "cp-9835357568",
    "kind": "coupang",
    "title": "2027 기분파 네일미용사 필기 네일아트 책 (에듀웨이)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9835357568&itemId=29460252567&vendorItemId=96404144974&traceid=V0-153-55aaf15d5e364158&requestid=20261206125556883107320809&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/W3FJXgRV6FOllIHvWzA9gadujXEMkEtg_64zciISyN9VKw_vniJZgIivo0P4kYqWW9l5UgbM5J4FtWPr-UvkX_TO8L2MBLm0x1clLbsJqJgcswoq_2bG3upAdI8PgVkOjD0X6hgehn3yIT6siUe1H-zvY6aZy0Q-f5MlszRziF4wMwCuyp_q3d7KT_WX-4Tu4FKOw262DRmP_yNhG-e3HJjH3mr-LfvUhdt6320BRdOwFWItPf84JeM7NZJfzKbAYVF_yUKZ4NTGkKhcESxmOKjSC9CZywnqkGExdF42b1Pbl0h9_SGOBNlOBGgc7ZPtiTn75wTsUbaFTbLc3yVxRSdIMR42851BYGdHnJDHX_SVIDXMu2XY8NqWV2UBkQjEpoWZs168tookUufPZhPgYPnqUd-nO5fQMUnG1uQAkVctvsp3B9tcjnMhPYK4Mn3p244KXefpEHNCZGeeYcb9u_ojS0lBAYaU_ClglqdNwAzB0rdL8RonHaIkVe6vgxHX7s0wpeIg5yZNImAAv8O7C71Nccs6ac9l-I9fTcTPqI59qogFoaLqvHlp_Q==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9835357568&itemId=29460252567&vendorItemId=96404144974&traceid=V0-153-55aaf15d5e364158&requestid=20261207064950427103515985&token=31850C%7CGM&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/5Umpl6wZ2Xdyyf8B5f-VE5_z4N4LT-ydCiOF9TZmPG_VY7D7a-TkvPNn2Z1wka0DhTN0V66sEcMfgSWQPdaxEqyIHYVwSX99IUwoLOsjmzgaAHGyb2mpNNAtawpTD6uvN1G9twDUVVGfcvfJfpGu1J1YZdM0-0LRB07vkJeTe8SdUmA4VCTWps0DCgP56pyB1VOvE7JkA9XRZ8Qiq3hrFeGvQKxosWg929wv495KrTpRtIIcyus1PaWoGSrsieyzmLYfT94mzYn3gWeN1ljQecsvvkQSC-73DYK0oHAZTWnatrxHAZ6OUTtnZc_2Zzip6dGJzwAkCBMBzs5yMh3dH-lRrnIFB5batbda4M-8cndq8GsdoZZQQV9N2yZmvql0WtSobAniuP04ULujoK6azN2cRPusqpYI447vxVXdUmRhEERe_dEYWeTtjUleEalU3YlGhZ_8w9Q3ME0lBPc3Udg9ncmYD4NnFaM0ikdE21EUXqX0lsjQl5zACnNXDZxWjsZAFI-j4IJu-6vPz7XD1jUqa7tL7TlEkWC6MutBqyVXLH-dzB4=",
    "price": 20700.0,
+   "rocket": false
+  },
+  {
+   "id": "cp-9669234484",
+   "kind": "coupang",
+   "title": "박문각 2026 네일 미용사 필기 8개년 기출문제집(최빈출문제 60) + 유튜브 무료특강 + CBT 모의고사 + 큰글씨요약",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=nailapp&pageKey=9669234484&itemId=28909622147&vendorItemId=94969327334&traceid=V0-153-988e05dca4d0ccac&requestid=20261207064950427103515985&token=31850C%7CGM&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/7Z007EbU6nEgUKiF7SI9j0XZeOl_msDdsGlB7eqx7YJP4o_-Uf4tcLVF8dmI_cYu8OGLtOOyHuJn190toPIKC851WLastXpjxGXg8eXgVB8m5cSZZqw-1han_hkHA_EEwQaf8NESUpP2cmZtlHTjzakyEZ5oohqaVZlH1ownVfHoSA9N9JgEg5XhBdzrB1hw6ivw6HjkGW_N5fqyM6yHKNJKPazx4LU-VHUnp7mhzLofYcGKKn0Y16ovmbTuqMQRCbVV6b5WJaMDzTbSuUHuhVRdGawKro7gGRttT9Zwgsw0w6ZKJC4Ep0CdhPdLfk0f6PqMljQIMp4bfJpWE6ku8z6LzevJts5ReeuEDhAxRdw364x2IpkVSveeKZnTOzfsN4gJxB36N7QKeOOu4FNERmlCYxmhiw6nk08kyq-VZbNanKOn0w4D-xigrQDwB1ab6Pqjqrc2lP_psUZSjFH0RLsvj2btAPQB-Vhwi7XB4Ai2muATyBiWUVrvuDrOMuue_rzKXWEodXMVz99ncitS7bTnEXEtK2TtF4BiKIIInd3HTFSmt70=",
+   "price": 13500.0,
    "rocket": false
   }
  ],
