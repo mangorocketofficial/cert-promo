@@ -27,7 +27,8 @@
     "jogyeong": { "sub_id": "jogyeongapp", "keywords": ["조경기능사 필기"] },
     "hwahe": { "sub_id": "hwaheapp", "keywords": ["화훼장식기능사 필기"] },
     "fire_elec_ind": { "sub_id": "fireelecindapp", "keywords": ["소방설비산업기사 전기 필기"] },
-    "tomok": { "sub_id": "tomokapp", "keywords": ["토목기사 필기"] }
+    "tomok": { "sub_id": "tomokapp", "keywords": ["토목기사 필기"] },
+    "jogyeong_eng": { "sub_id": "jogyeongengapp", "keywords": ["조경기사 필기"] }
   },
   "house": [
     {
