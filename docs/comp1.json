@@ -1,41 +1,41 @@
 {
  "version": 1,
- "generated": "2026-12-09T02:33:30+00:00",
- "coupang_updated": "2026-12-09T02:33:30+00:00",
+ "generated": "2026-12-09T16:31:28+00:00",
+ "coupang_updated": "2026-12-09T16:31:28+00:00",
  "coupang": [
   {
-   "id": "cp-9568441475",
+   "id": "cp-9737526966",
    "kind": "coupang",
-   "title": "에듀윌 컴퓨터활용능력 1급 필기 초단기끝장 + 무료특강 + 필수기능집(NO.33), edupill",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=9568441475&itemId=28557809591&vendorItemId=93475658483&traceid=V0-153-e33963d0674bba86&clickBeacon=ee786a10-f378-11f1-8dda-24e25d49bede%7E3&requestid=20261209113334660275743604&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/P1e_nFegF0hwflcdPxnPqW6wjf1hX-BQFuq2eri_ENRtkfK547hElOsxZK2PtXQXFhpvuBeYzRy3AfP6GyvJ_GRw9trHpJj7yKWXOcc8TM4EURfNLft45WJhcVtraBJjVGRJdEmQI6wGeIsj3FI4L0AoRo9KBbNFnr4cDC819XXvnnK7iCe9ArDjlicRmfD9z-lLneoByzMgHaYRYgQUKTbbI0Oz3szSfVgH6ioFjg9g_c1oOxkLZG51KpGJXySl7FyHZAAdtNQj1H42Lv-Q54zoBz_a63uTWOEW6e0S5yOpZtpeU2FkKDJYZVgtsMOqgiP7StOwEmHa2eY8mUMCGhelwD7zpDowzr-1oeakqyjoCRcQQc7X9tUg6-Dq5m6A-vwnGOB6C5rDCO-Hu6nKcVQQg_qPiSZGf9Al9smNeyc-MdYoa8_vq3Q-FTj_FAwMVJZtNznHQqF_eP1QVta0hyhinyXVKwvRCnv0VXjqvvsLitWnoc7_q8ht7DnOyrctBi5KOjGfsbDcgqc30JE2YD5bKfXudlOpTC7HFIeMQEBF",
+   "title": "2027 에듀윌 컴퓨터활용능력 1급 필기 초단기끝장, 에듀윌",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=9737526966&itemId=29142418080&vendorItemId=96065935174&traceid=V0-153-d279e678d1bc5611&clickBeacon=fff01980-f3ed-11f1-ad25-6556309821b0%7E3&requestid=20261210013135119140407596&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/5YPn6ITgPV-r7Gu85ddyQmBdPBABVgCm4ZGewDFBMfLSJkwCs7ZDY-N8TZZKNBOmL-ECdeoI59KzFEgXR4BFcyJhZfxD7B24Snum8T2GjyN_EWfDmAh8NbU1XmAnIaj16URxTsSOpQrlld8CTyKM5BJtD0XA82xRA46y7-pMxKVn_vkDzly58e4eu1ISuWegoWXl4hw3IqI4ua43QB7f4VITSK8ysFMFWQC9Q4U5bGbcSJRYYvcfttW11oHk5iTt_oWhVmgiRjoIGEYM54Rr93ALpJPn-V9tLxFt8SkpREUbeg71NB5PO-wTr8UmBpYTZY1Jo20c8BNoRclDaHrLLMnVuFduQPkK-XQ053cuEm3XftmU7cc-ZvHG1UCY7pS5QaerNZy6MPruBDyakPtqr74TD1W2TwRhJ-v4Rp_ncihVSTZQZvfh74Wa4fBC80lN2i6LLtxqYpJqOEx9IPVKzOm5m91W_V4Z8jZFM9qmWoqytZfDcmbyioRP2XRbOSt7SOo0cw7kQKrO-vhx2mTO",
    "price": 19800,
    "rocket": true
   },
   {
-   "id": "cp-9814837057",
+   "id": "cp-9816202789",
    "kind": "coupang",
-   "title": "2027 에듀윌 컴퓨터활용능력 1급 필기 기본서, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=9814837057&itemId=29394789336&vendorItemId=96365519396&traceid=V0-153-36e2eac0a9f4401d&clickBeacon=ee786a10-f378-11f1-9029-3908ea7fe86d%7E3&requestid=20261209113334660275743604&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/wSPsKcTYaaJP4RORwQ4m19fwmxglxIl1pN3DyUjL2VsQmfizGj9X6WVLRzBKYcoUkGcjB3Aj605yiYnV-0IVNUtI_2D9q7IsUYCSpqEN8VQ5obeUijizJbYxVTlgN0f2yjTPEL-4IfSMtyD3DaI6ArxL8ELZ1_kJWiqL2IQbhjbysMlz0As0ytc3R7QXuzhfcnqfdEwQkQsrtP69tNPDp2DKY7uR-yAmv0KAKaHMUvGflG9ePLD8RWJHO4F2iUZcJ5v-rY1GlItNTo4AiSM_mw123s0XJNUIVudgF9YexvFZcRBOkUlx3bWNbC6ajtAohQlyCvEuZcdvRrbkaM4TzPeyPWl5SiSZ1A_0Me-uDMDPIriEyc1Kxpi_UzYpuRlEjN7a1w1XUWp0nkmSiqzeGwJKJtUUBOMomXIsMU_4dhkBG8VELUlaM89v0LMwTHwSBWKxXL3OdfTCwskZaU9Tajx9dKU6Xu4VvdvqsjPA8WojbwBYknzivGk6cP84RGIe7DiNpqiT8NKak7mM-tY26DTGFitQLrPZhcb6Vcqedg==",
-   "price": 28800,
+   "title": "책갈피 세트 / 2027 이기적 컴퓨터활용능력 1급 필기 기본서 영진닷컴, 영진",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=9816202789&itemId=29399235763&vendorItemId=96310152135&traceid=V0-153-82ab7bba033365a8&clickBeacon=fff01980-f3ed-11f1-bb0b-5df308688dee%7E3&requestid=20261210013135119140407596&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/3G1HY8WyD1254ZWU3K2o5_LZfMn8wup79pU79T64E_lxdW4t6JwHBmrw_QTdfgHo6wVwuXSb8ysNzJuGPCcZHUBsvjocgv0dwP2BDtfYG322tUSrG6dM5_4mpjuZFgVL6Kqhc0aPKavYcapQB_Netxw86cNRzfy0ptIgGopxIKBZPjFLr1w7wVdg75nMe_gkVsHdwSjS4EuxWWjWZLOk9dvIA6O_EyV8albjPZ_xIny1zrAhVtgC7QsX8O6NEgu1wfkwm5SYytqOdurGp-gS1pzXrxFl8QLEMBuAdH5xJvG3DPLuAogKYeV2c0PFVrQp0jL56jqAuChxNgsSKZ0q6wI8y-t2QgRYZJXxnL7SGztOW2MOa3oQ5U5IyiQlVPFBGgUBztPBP-BSTYeopPNvZcp0KJ2yHd2pRlQK4zW6YpUQpVjSTCAcDmVr5cpS7ufXMRYIAwJ0jXDWhFRCqRykI7VjeN-AfTpxMLt_9erxfavFFMzudFdR6fQJXcKF_dfYbgQs_hIBMD_PNMjsn7ECdOOlZHg6Sqkygrl36D0YEfPB",
+   "price": 27900,
    "rocket": true
   },
   {
-   "id": "cp-8982789010",
+   "id": "cp-9734406675",
    "kind": "coupang",
-   "title": "영진닷컴 2026 이기적 컴퓨터활용능력 1급 필기+실기 올인원, 혼합 구성",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=8982789010&itemId=26301993474&vendorItemId=93299263406&traceid=V0-153-ad3678fbe027f9ac&clickBeacon=ee786a10-f378-11f1-ad6f-895e3ee66b9b%7E3&requestid=20261209113334660275743604&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/F1vgilhYtaGIQhobFzcFfuP_7t9D49KMtO7QpF-Ahp6T2FdZqjO_0gtn-_5Deg40dRvpwL050vo-SVfsGJ3gfCl2zL6e7LRmSziUJ0qqdC45KuNsktt0tiroUP32Cd9rzExWwD476NT0FHnemsHt_PL_jbLu2qbDSrKoCO6cA1_lYAVHd8E0AIbCgLUqokY1Pm2O9P-npGyjmiuuzF0HW_7oPgWEQavp22EqE0XbQAO_WE_tfoItVrvK-nh57IcydSKY4b9TdgDXr2D_8kFPR5rNFdsJ6OZ_4fL9KtJWosqKeeYEwUqS7RoJ1GsQcL_ma8cE3af6xzP13LpHo5YCeE4G_GLhvdFD7IMXpJ9Nt776aERoPQSmJNzVXBlLg9KHGq33lpdAErVlVKb-x8NRAyV6o8pCIGBNb2d6vbOttN2DPH0Rtas0PMFFBMnGZVMldzMENaJDhyeoRR4b7_znWtrHVNAWGUMPRYA8lbewLjBbIDMVpEqlo6hQp_uvmNWGHE_T6nduImVF3_eN-uRg7WPeEl1YgyLlfmSQIKTFsbE=",
-   "price": 36000,
-   "rocket": false
+   "title": "[책갈피 세트] 2027 이기적 컴퓨터활용능력 1급 필기+실기 올인원 영진닷컴 [스프링분철 3권-필기/실기(2권)], 영진닷컴",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=9734406675&itemId=29131387819&vendorItemId=96055421019&traceid=V0-153-1c8dcf4e8acfb9a3&clickBeacon=fff01980-f3ed-11f1-92d2-844860e2bee7%7E3&requestid=20261210013135119140407596&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/XEoyr_GB3ZYqfI9xXMsL0irPQKYhD0ZN2KB5ERVOef2cmYmTQOSTmRQGhaSjwP43JYJZ6Azh7L1amhis-Wji4njxtk2FqVbxevIdw0ypfxDXzJmvD-40Uvx4GH4M7lGfm9K-a1x2VymbNUyCZMvvuXaC8_HFxF2UDDnVYAw1W3eyXllDBFS3DhULLiAKnkKCiyuimMyDGrkYQ9_dpdjucIKrkxoFKjJdz8GE9UDVzlYA0NLZnsIuOz1JT6ZNsTqve2MZ_MvIXjp5kBB3SxPaOgPx3brymHIFha-oQI9T1gIW-4XkWtm4rWCwNM_qbZlUYCRTw4e6gajRG2R7fFjy1EQ0QdqKBhDMmfBebuCr5WmFG8hr2b2fsEQebwUB59eZXIdLUl0aidY31E25K2ursyfz5Re8vk6ZLqisH1l3efkQoODMigP7h2US-Rx1XyPhPU4JxtTllH-5EpoJYp5Mf738TvUqnTM8DxdfXDB4L-IicsdUoM2ffEjJBK5Ep3XvC7ezIaaG3Q5UGRyCkMmxezfPkR-bd-ll91vGRquJWQ==",
+   "price": 42000,
+   "rocket": true
   },
   {
    "id": "cp-9185747081",
    "kind": "coupang",
    "title": "2026 시나공 컴퓨터활용능력 1급 필기 기출문제집",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=9185747081&itemId=27096790314&vendorItemId=94054094652&traceid=V0-153-9f4a5903088b4bae&requestid=20261209113334660275743604&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/-T4uiW87AvQm1-ob-bLqjsg00z_9SKAl6RsHIuTvvvM8Nn-sYTsHqFlxhODOYd6nV4j0zNH9noCnQguK2o7_a3ejjmHSZ-2lVVssLobfU94AeBd3V25kZCB32SiH9PEvvEDwVRCyLTZqV6IxCmL8vXP5Vim09x0aL0lOAUcZU3fXlMtcYIxqPOS0pfZcGcruAmm5E162Cz5Tcj2jsVoKeaynIfM0cL_irJr44_DWK1QvIztm5ghG0Lwz2Vm2lmKiWG9jTDjEdx0pd-96M8hi-W6dsxRvlOj209veGB9EJqSVEbq7hWPKGNc2mfe_zIYSvLXzUFdJELgbNyKnUv_q3sFCvWjpwt21yRkmMtcJICL_8Wg3Uawig0MgdTQCyqRvxQ15Z5UOTZJjFbDjMh-cR9K6kOVBraR1qFCQo4ni4vUGYtJ9aAqVNt4ULL-9lgfVthiHAW_iWTIc_Jgb_rb58d0xHgzqGGWtX1XY8O9YM1XFTTi5CNmn_gMnS4QSTtCkMAdEmJNewfblJHHFePz5rqsK9sqT8fIeZ8U=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=9185747081&itemId=27096790314&vendorItemId=94054094652&traceid=V0-153-9f4a5903088b4bae&requestid=20261210013135119140407596&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/aeZYOpEbNwtGL9k-afz_UzXsrK57ZrnlVMygpzvIpjzscdWiPQQPKT66O0tJR-4xWniyeGdlc1x6Py_WdpAWvj-IbnX-YLDY0el5645ESwWaqtz_c73inF2qoR0Eb6Y_dkGdhReUXYW7ExPRYvdAYu9NNNUO15tth-YyFPIY9J_hlZpvWylXxvFAESJDDqMReFKaIYo-lDrHWbyQPl2blFmWDOM4-Qk5UiyE8O_zEZXtVhMhTpGR642QNGjq339x75dgmMhtbc0vHag_ddVGZDc8WeF3kbndfWLfUlLTVPTb1156E8S6xZnf7ZFZiaMHsuhHbK4sUxTbwN9AkS4Z0Hh6x_ARBE7JN5l73SF53khqOP52X3SdWvez6nhAkGnDiTrUHDtQoMAHtnN15ffK15Sav8gprgblXttmjYlzrUmf1VL46EoWyeZwOtDT0HtPeaZlJIOZG6j1ESVFEHXpT88cvgjV_VhtjzzSsJmx1O2-SbapoARaRaz4re4CeaS3rPgIaxNNcZFFYzWAxdmee82TNTfPbyi8UbRrlQ==",
    "price": 15300,
    "rocket": true
   },
@@ -43,18 +43,18 @@
    "id": "cp-9749196660",
    "kind": "coupang",
    "title": "2027 한 권으로 끝내는 시나공 컴활 1급 필기 + 실기(컴퓨터활용능력1급)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=9749196660&itemId=29191044379&vendorItemId=96111937064&traceid=V0-153-7ee229091056d02b&requestid=20261209113334660275743604&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/ohhwRTI7GypDRVjvomJWF-VbKw9BfpBewx1EsFqj5KDDMwRy3icblkS4keHZdNQfl32hZNReRwGPCLo6l-aezq0R8ZlGm2vsADdS-gJxdYaXy4wLPi5Z7N6OB7A4CfwrD5ZMzVO8ozS5fX6Lh7aB6ksrvrfvEmWsMGoQDPeDtb1Twtz3JpL8oAkEBwkLpqsrgy_3JIEhTdpuONnayyfABdo93hyJG-QUpR6C0IaY5KldNql6oK8Z4tHJf-X-S8BHZ9VI9I_hbIBsxHMK2_NFgkvlmcVFKdvinSjIakXaZuTOwN3ZSip0eFVbo-KXpOTEhh9SbHyeykg3i90srYE2HAaBoJ0lWTh1F2fiIt7_5eKdzzsVm5zHAH5i5MgRZYFPR3BXS73wnncd84eN3urpRzuCknEHOt2xr3I5zrrC7xLeOL55LfXxf17POwDndQuvhdltqb5ObjaHvb9fP1-klqPozJXj-ENY0O33NZ0IxUE0aHbt7mXbFA8IMJ0HL-wAeSuSW3oQOzEo1Trj0qPTMSa09oqKke9GMeAOlg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=9749196660&itemId=29191044379&vendorItemId=96111937064&traceid=V0-153-7ee229091056d02b&requestid=20261210013135119140407596&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/LtzNB1qrHpi5avnBLnBgFmKEYdSIkqkFlx0PPQwXFEjODdraq9ZCSXK3F9_TDAzitJfEbGgHDztjQXvF2LL2v7YWAz8XPKtUxkrydhx26E-wA-2VlIBLyhHoyvfXchKB1sPA4BRx2Ou_7pYQxf5ccVIe8YQx1oj85zNMtqnb1djmDkrM8JCV2T884W_v8LESgSaxAn-ounyDWap15a_ImZElkypIyS17kWZcxqC0eLuTs_crlo6l64zV0auiiyHKyKUz7RVugNv4SBAebWP6nEZWqXqaCfEHbKV7emoQ05i2ej-p5tGS33-UrdHxIE4nXn3Ss9MLAJVTg2jToSdjrJwkPwv2pq3eDFhumhCSJc-bbF5iMOno9Q3B73UdVowvWZTCdU7Oo75CU52rVT-pzqNPMC7-SBnGj7HCJRAqxB6FoZ3ceFBQbhum6dm1_LQm7wDPFtS542Wty34sm1mMyp7VHxo2P2jrVuLUpTEWm8YnAODoDozoD29OnB_xfm-2Fe1_vN8ljbyn1pDZkrxM5dxJ6mVylU_ULxkyyA==",
    "price": 36000,
    "rocket": true
   },
   {
-   "id": "cp-9787304830",
+   "id": "cp-8941537445",
    "kind": "coupang",
-   "title": "2027 시나공 컴퓨터활용능력 1급 필기 기본서",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=9787304830&itemId=29303796234&vendorItemId=96243177666&traceid=V0-153-7835620943291486&requestid=20261209113334660275743604&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/3zxDEOEUkHKdDnPx3zYpPaG0UMysmUG1fB0e6NUJurp4nZbBfGv-vct7vUsTXS_nH0io3KE-R7O_nNvyKhWv2LbDG142tdR2rVL8dIVruGLcuq44labZMKevV9KCQEGu6cZCVzW4V4IYc1PK3IxaGGhPFIgjNDAK76dIoPu9s0HdWD501GGXOoCe3s5UBZ42EJYD6CvwvD5hQtDMKNwL3cxrAMVgvtbD3B5Btk1jDJ8sIjkaOlaUn-CUhCcHo5idy0OqIXH8rBvuGvZIAjs_00fxcIad6pzTU8RtBzNTSSa4rkrQ8MmFhBBorbe4WaSO3qHvJEEJ6tLjowwNHSiCfp1jGlCMT2bzSwHKS9A-5ATP4iIdj20fOMSgpItnaXQc-3dajH1kZXpnE0At-zfjXf5G72NDm_F78h70cKBdHOaFbRQAdEo2hZCZc3qH7Ayt6TnN4aK4bENuZVp3aIM5Vwj0HL4nP0W3Yo0l_yzn08GfKQd-cV0mQI0_q3jfOehxxcVos_B4bB3yC0B-T14h6OWOqYNQyeR3tOY9Hg==",
-   "price": 28800,
+   "title": "2026 시나공 컴퓨터활용능력 1급 필기 총정리",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=comp1app&pageKey=8941537445&itemId=26148608964&vendorItemId=93137641971&traceid=V0-153-d98b87ab8cc4d4dc&requestid=20261210013135119140407596&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/vEpHvbxoJYNv5wipvBbyuQvsNiOjvfA37pfhHjSCXrOcCjThW15PC25yBAa2DIuB22S6su-x4KCAWn_SNmvYoF20abPLDLuLQtk3h6dLbOc_jlGQWgDH8h6PbnAarF21TVaz0BxQnuLj8DM3yAe5UmI-wqinac0qTXai_bVEOXwgYq9lXJEVn1ZsxzSIqTnva_ZZ2kk-xeApJh65-3rQRWlxFR7-ygJ8ySsioONJHYWUu_fnijb518-C7zuql6EBL5EMylwxZOLKHhdiNYMs5Ll4g0qty47jZ4J_10SAXmhWq14wjszB-GDiWfj-SRfbMEZXtp-p2OHpL3GA_q2Z83o8Sn9YWsQpFe7B60sFj6NNOGDSmFezKmW3zyMfYKOzq-QM3NavigFtYGXrUXumntvQtxlCdQDyDDHqhho768cjbT3vBiujbqZXRLCDxCkJV41BRXz8LxSFGtxa4u7Cj0k3hSJ_iRF30XTXPU6ypFWFFpmtmNzgsjXxW7inByNypkdwZMu0QMeN9dT5QuXTl0IZFXw1_999JXt6",
+   "price": 19800,
    "rocket": true
   }
  ],
