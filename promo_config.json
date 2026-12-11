@@ -31,6 +31,7 @@
     "jogyeong_eng": { "sub_id": "jogyeongengapp", "keywords": ["조경기사 필기"] },
     "welding": { "sub_id": "weldingapp", "keywords": ["용접기능사 필기"] },
     "hygiene": { "sub_id": "hygieneapp", "keywords": ["산업위생관리기사 필기"] },
+    "elevator": { "sub_id": "elevatorapp", "keywords": ["승강기기능사 필기"] },
     "energy": { "sub_id": "energyapp", "keywords": ["에너지관리기능사 필기"] },
     "fire_intro": {"sub_id": "fireintroapp", "keywords": ["소방공무원 소방학개론 소방관계법규 기본서"]},
     "graphics": {"sub_id": "graphicsapp", "keywords": ["컴퓨터그래픽기능사 필기"]}
