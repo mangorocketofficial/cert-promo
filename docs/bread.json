@@ -1,41 +1,50 @@
 {
  "version": 1,
- "generated": "2026-12-10T03:35:07+00:00",
- "coupang_updated": "2026-12-10T03:35:07+00:00",
+ "generated": "2026-12-11T04:16:11+00:00",
+ "coupang_updated": "2026-12-11T04:16:11+00:00",
  "coupang": [
-  {
-   "id": "cp-9291120954",
-   "kind": "coupang",
-   "title": "EBS 제과제빵기능사 필기 단기합격, 신지원",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9291120954&itemId=27517004133&vendorItemId=94649694895&traceid=V0-153-b5a80edb7097277d&clickBeacon=b567c4f0-f44a-11f1-9ca0-862082daa9ce%7E3&requestid=20261210123513282312554608&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/WZEX80vaKN4y3MScWdWl1KOwJZ06_2Ogg9e0LaJyurZfyS2ezs8huxwSA_LcDSdGxiRIa91_oHa6UKI0WpGvUh_4I1jQ79sF0NPIH9FrzkqyS8494GnV0dhDbg6Ux76yMLBVMSINvfHuuw5n9Zj3gaD52kqZupHtGfXoddc90Q8KIGhzYfJq-u7vjBDXL0bkP0O3WWsZfyN0vadiyaoe7XjroUa5OjcN6FFeMYSKq_YofrZ9tGXexEPOPGnl8QvXVGzsO0OC-4DNjyRHkWOKfBRDQVispc19I19439sgzV1clNKjdZVKIj5rZL_3UtkJ2fS7yq8tGAmMXspnAg6LyEfqUJIoaAx7DqhQ5vcyDtYHF0UkRP-LE9pE2KQJZ8Sv9p3nKi59zNEOVcjzZ6ZtXjqkGtWNk9sNulxrijTofSN28DD3YQcT6kLe4H1Pt6MxYgNb0-9lXFstrAzfyAXdhg4FDE5b9OiFl-2BzQRSyoVa7sVTKyaUPMMEZgkueRTzANrkP2GLAMLJZOWu8_Paqw==",
-   "price": 19800,
-   "rocket": true
-  },
   {
    "id": "cp-9574447399",
    "kind": "coupang",
    "title": "2026 최신판 에듀윌 제과·제빵기능사 필기 한권끝장 + 실기 세트, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9574447399&itemId=28578596271&vendorItemId=92101359702&traceid=V0-153-f2d9c747275a4280&clickBeacon=b567c4f0-f44a-11f1-8438-e2b389a66042%7E3&requestid=20261210123513282312554608&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/ZLKQzAqeIk5pn5gmZI--NgoBapXcuOsugGdKMZ9y0CPiprZQPlgCNIpO_Qib4-Nn0O2yReVgMI_HW6IehIU7vmCNsR5YAsPPoaCYhy1GfRuQB2Dg040UBT_wMrkAEqS7Oq5o1QETGD4tgzjdlsftWs4leLoZxeZ30sKG4UObhIFczVUPesWWVAS-VAmmgTzePnKnW8OG7a5mi8MedvMuabKggvTaiPNgLYA2DA3RK3-XNBGCy3Y7h2t5xpubNm_4wVE1-8d-dj8AfEu_CZIezjNf7S4KGNiiX3JeFCK9dz_2s-bdIkP6EanXZvVIgbLHuHDtsOMF6kMD9klObus6uFnYEquQn_wyZ3RkB3d1mRJY_3ehWXusOX5eRC07wJftmIWW7XjyBzvYYLbK2XMAwj7bR5Cw1n2PZ84yzO1XtnDtGonTJvcCJmL3_Ql_Kxtba1IQLwoiT7s4PvWOT3TG-KxOitzOAsLx7dzDJBPtqd3JRM4aQo4uI70PLj4R42G2l_e0eTI5XrP3KAxWpeljC_Qy0QBj252S5lSxTR5QHw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9574447399&itemId=28578596271&vendorItemId=92101359702&traceid=V0-153-f2d9c747275a4280&clickBeacon=9e65df60-f519-11f1-8742-247367f7156a%7E3&requestid=20261211131620511072247495&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/9mcTCOLZENw8CG9a9pD7ebGROMQSeyV7e9_wjXWS6P47S0YND6ZjyCODRViNF1bCqRRARn8cWzcQgiz2qYI4SjPbzCynwgFJbaaQh7z9vBeig8iTiI2ZKMlJZQfhPUFSbjlViLGGkZ2bfLIHA8bJUcaz66UL8ftcrwhWI6JxxtmjR0sgnYs1SmKHXCxHp_R8_hfkMkvsNC4HqauG3nKOI17spzi-tmRjMw6FHfCemES0YnHfcOffv-6Ua-WdQ_B9iGMLUJT8RujDk2Ah20_rxglS2ONe91Vniq6weXZr8pGCVeYTNfcOOvZeWv9R3v1hsnDG_tz0TnofGrevEn4rB3yoQ_ZNU5ZQm1dTX5kU4wqc8-3oJ1iQZdbKRyCvDkFZq7vkqfKCJZEnfWepQ0FdleLj93oyo7Jd9ppTVbG-Mlq-iSOxPN2sK59n0iRrfZaYIyx8gXQSa6JwgILttyHX_V4kVYtrTFBbi6QjC07hoceVXUhlHKi3MsDXD8bApd8ur2wJsOMsSXm4tnsbSYx4X-5SqeAjD2NiqGL_P72zF6Q=",
    "price": 41400,
    "rocket": false
   },
   {
-   "id": "cp-9735069772",
+   "id": "cp-9291120954",
    "kind": "coupang",
-   "title": "에듀윌 제과 제빵기능사 실기 + 제과 제빵 기능사 필기 한권끝장 세트 (전 2권) 최신판 자격증 시험 대비 교재 수험서, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9735069772&itemId=29133563030&vendorItemId=96070381061&traceid=V0-153-23e89a7bbad7c78c&clickBeacon=b567c4f0-f44a-11f1-bc41-37b8d6ac29f9%7E3&requestid=20261210123513282312554608&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/rgDarM3AHpLFR15frjCy36r3J1kdrtQpMmduH328NZhnNKsW74AY3PKZTpr_m4d_yMZFqtwePkOZU3tyUfFa5WqvI9TundzToTsp17VZJCufVOH-QvqlmR2uM4-5LH5gA2ZYtDMy8usWaY2T_Cz7Gj0-vFMYodK8L5LdHykf7AOcsxXV58q_UCEtCpIE-mF_fz1X8OZcR1XOlbSIKHLaMUW4kUhv6nOrMUIHk2zN2q53BifhjYX-ZHgvpGwmHA4rv8iWOHBdHrQ_R47mdGg0Qk_tM35ot6Tdt2Moz4IEgHf1tOtVlDO9MDtugsU5agr14o3dGX-2mZjn75wswzcem1yL8pI2wMztd_t8gQFUuzRzJiyW0eyhqTp8MjkJRUlDQM06HCUROWwxpALike6JxByL6ppjOMKJTo-71nZrzcHv7esfmmLJfBgjdJOnSccutNd4S5mGdNQ1XYTV0JrRm6hMj8yK5HrWpE2IWNMYx9--Zja8s-szN6GGhq-IG3Qt55dTVLpaYZbHdeuhZxEHm3SV4Zoa10Xq4w6Clf-DRw==",
-   "price": 41400,
+   "title": "EBS 제과제빵기능사 필기 단기합격, 신지원",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9291120954&itemId=27517004133&vendorItemId=94649694895&traceid=V0-153-b5a80edb7097277d&clickBeacon=9e65df60-f519-11f1-9a77-e1f6591d52c9%7E3&requestid=20261211131620511072247495&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/7kXpfhVUVMGKpx9Q7lgsuSmXp_UxVzIa6XP0ddtNHGA2sg3KHNkr1zKmU2bEXvHQDFxyBvGa6X_7ZGsNN1tQzFbYy6WOjFNsI62GUaKzYRBtpMhLNPDlAQF8Qh7qqX3O1JXxCmJXAu8BZUK4JV5DBcbfl8sussCzd1mJG9NuxniHkmOAPR3PgHF95zIg1puG2vRmIa-d_uc2yljcPFW3kuf9-864f2OrFsp-nMhUHcD9qD3a4Qi6XsDoDa_2yi4fvPPXDN6eIieMSysQAJqHGYl9l0E2s0d2k0qM1jgsLUVGUdt9woMXxqz2OrgQtKHj-vbYwzsX4Jt12zGsy8MH6mXLXPwua_5uUFkghz56QyAPhCBEo07Y9KHSjVwd0CgNro7iS-3uCpBZV1wIR78UfEuLBxDpJmlC0S_J_yLaeuKwnyGIvB9whdiD8aLZ86dB3M4i0eRBhZFmE0VxapH-7szGHNLLVeZkj8BRzCjobKyuKFmJub4fqMEzJxOTzptr09dtNKqkKMZez3Nt2xTtTJ8=",
+   "price": 19800,
    "rocket": true
+  },
+  {
+   "id": "cp-9743924057",
+   "kind": "coupang",
+   "title": "책과상상 2027 제과제빵기능사 필기 시험, 책과상상 제과제빵기능사 필기 오늘출발 사은품 랜덤 선착",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9743924057&itemId=29167550482&vendorItemId=70107221319&traceid=V0-153-941fe0f21ad47fb8&clickBeacon=9e65df60-f519-11f1-8021-cb82c7c5e47d%7E3&requestid=20261211131620511072247495&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/2HmnCCsiLx-czkv_2JXSH6Q5YCVsU3G0__hazHYy8-_4uAgUXp1YJ-SXIO7mgDvLsnHwRJ5zWmTWjtFpf8iAMdGpSY-ohMna1jseF4FRMIfYSZlWCCSdGdYR5eRn3o9wNUMsqmr2UJolz46lO9U6b6ECmWbEflvHa9xkShYsCvjk5chn1ifxeTib0uknRWll3dNjFsipdthuq8Gic641OYfa4PhuV6_ZDlLYtYS-KL5j5cbshuUs0250WziP18mlarzdm0MTJxlLfsepOpH8CVE2apDG6vgVsBqbsuUuD2Mq_qqUNXeJ46aHEGJFHAvKKZ1embEcMlxY6NUqfZUNHWOt8_79MfJqOZcgS5zjNuowsdL0liIG_9L6842QM2ONWUDH-HXPaVrvuJW7hvQfW4PGrcvQgXTq1u7VDCIvgxkWr8ytQO3DYjY9WyyiqWSzog17DcjP-bLlERcdra409FL1MkxEqNpt62OEuPLXKnboBJSpkwR_eF6u24C0rEu85Szx-dptiNBLw-xaIivJiiNAOq4SuIMnRzqokk8mRcE=",
+   "price": 16200,
+   "rocket": false
   },
   {
    "id": "cp-9747072613",
    "kind": "coupang",
    "title": "에듀윌 2027 제과제빵기능사 필기끝장 + 무료특강 + 개념퀵노트 + 합격키워드OX + 모의고사 + 산업기사(PACK)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9747072613&itemId=29181250468&vendorItemId=96102465668&traceid=V0-153-ab5054c09cc15973&requestid=20261210123513282312554608&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/OqkqWCnlgxOkRogLOmJ6Ld7qBQ6ycPiBAJuZKZ_kwzjgk8VGOvcMH2Aln5oMzwHWPK4dTUBI6QtfbEd03RpPqQE86s-Jog9O7exRMWQzT8nTkwiEUGBEg9j731GTOfTVqOWaqGT5xBn8UGSu4kqg1QLhgBoPRYG29Pwtii401Y158YJt8zSzMq2sJ62SCaPXSB3jJGVA00Vz94ELC9mEYF_xWaYDqvscqxZzL85z5-sKZAMepfEGnkUrJiW33FjstoXG9E2uTj64SuftvTElf1g5e3mncaIT6zzGtNXUtVbZonX7QDJA9UyV4uccNGVAEh-yXUFoQHBPwcK2l9ZiYPrZqu72gJtt0mpgsEB5Vitd8jwVSiMvsnqAccy_WzUwGy94_zlJQ8t5eGKz7ol64M2JdOxoPwoxYZJzfHAbfogve9VJ6vNeCJGvV3sojGVvVxzczgNKWWGIYw5RP5sa36YrkP6xEkN-bXrABOiJZTH15ybvx84bSO5TvrXrZYGe5Mj_ffq9-SkoZl7VsvX_PzHc6Pd6NUKKsbhE56v5xKksHbdwfj86t3yi6w8=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9747072613&itemId=29181250468&vendorItemId=96102465668&traceid=V0-153-ab5054c09cc15973&requestid=20261211131620511072247495&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/lWK_V0HeGiQXDdgFlafz9ovcjwH5HOIpdha_bQnain9jU3i1uhlM5YSMSXiZxuo6nwr_elhEpF2M3RAQYj4NUjCNEr2qLZ1lLNMClRhR5-nw_3NCJx6uOdrApvxD-NZOIuTtEik5FJu2RmdTfPZ-9Pws98v6WAt4XcBpIGS-v2e6cv3hhq0x2ZVmTK6e7pll9wnfeF4Ekcu98vikni4R2rH3q5Th-WP9EqLJoyzG18WQI9FV_vS-lPbcwaK_RC2N4fUAjdpLk8Ud5fL86E8edqTXeBXgbC8u-F_0i7j5SOsQfqU6eNRHPMkfIS0FlsjmnZr8m0VGs42LzRUmLfb8PPWJQN5-d9vdsg7CZZmiPmh7bqv5fT2lrUWLHs6ke_LLeMfqPVo6tm4DMkZjlaQ42-0pWSBYL-B7Srq58zzxCR1z16k6KS8YUoK_6pNPw1-3tnVFDAnzOyK4OMPPp1ohyLgDjbLLr0N59P25rSghTv_4_68eeXsvTnWqOQbN7d1AAuJ57u8XMAr2Dw0RU343f2IwY7HgrP0KFFS6Qc4QTdqb8cjJR38FnuV_JNE=",
+   "price": 18000,
+   "rocket": true
+  },
+  {
+   "id": "cp-9738404538",
+   "kind": "coupang",
+   "title": "2027 에듀윌 제과제빵기능사 필기 제빵사책 (책속부록 필수개념 퀵노트)",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9738404538&itemId=29145597420&vendorItemId=96353932080&traceid=V0-153-b2fc7620255e4ec7&requestid=20261211131620511072247495&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/xpyvBwuPr7krpifOxqANF_Baf9Tt17k-urvWlEPS8FHxwpdDKOhiTa8ds5QwiVByEO771YC1960u9xgfGEHK9Jpz9xSWxQ0l-1WfNWbwJhaSzo8xRKWPytDrf7u8UPPlhgEX3ZLjGWj5dKs0c0jK5QvpeMD1gf4VdNNWFg4LK78Zkga-Q76Sw_KPM9UBgLUcdeXTg8jiMmrPfHATcIqIwcDjhA2DCap-jeXOnwNtx8mUxp5eBr_ADChF3Zzd4xLuMh3fnkUQXjpco-Y-5sjuRxMVxIH24IsteY8gvtsGeNr7J9Do1ujTK-3BYFaT9VgOaYQ1rVF3VHPieWZavc8D-JWi7ZNDaJksWZKz54WDnoKz0G-nuA1w4hdYFaocF2xn1eKwywJNdKS0GCG8YoNe2Tee85kQMBA-uJULjK44lOdkYHAYjcZbZsegAgavYeeyz1z8fr631aWEqZBg8YBTNnCXDmtK6Y8eu5vnW1wULstmXw5JPSYBLwVzzafrk4g9SCGUUqMZhbXQvrNTCjQClF9G_zkTkNDlFkOBKSoS0Du8vwSveu_0BCJ1bQ==",
    "price": 18000,
    "rocket": true
   },
@@ -43,18 +52,9 @@
    "id": "cp-9775570671",
    "kind": "coupang",
    "title": "2027 제과제빵기능사 & 산업기사 필기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9775570671&itemId=29263205316&vendorItemId=96242773608&traceid=V0-153-e835ce826a8af107&requestid=20261210123513282312554608&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/H3oRMBim5HMDbGWzHy8r7nEf6B43581T_e2xy0EWXpz990ACBhfJPUN2D78N3H9IGPdTAty_VdYbInSW_-LnhnoNfSEdhgv5kAr5cTfCbzVc1RN6wnE-8rFJUBieaqJB5Gsh_bJWR3vsVORlNmifI-4vMCEsILm4TckdUfUyzbb0V-0Hh3Zd3EVe6z4S1tP09zYPk3x3Lm6VA1POfu-dA2inZFGokf040myc75WdJEAQrdh0_yqIGM8CPuyhlr9JeQUkyeFjF_sy0JiW8xp0P9hsPIwg5wz4YEfQibn8uDyRrzcvACl4B4zSox38jRfnXrgPYcDwmrEEysJbituTkEO39CXAug11tyZyO12BH0cUT9xl-rfL6bIYcMRH76EDDs1rbGVKz3YNZ6UdQ4iAPIQPWUtHcdIuN9buCGKZGi6fssz_wuk5A2QYnfAVa4xt_fjQT9650MAIjTJL79BjGyWhURuwyk44bzaWpmQ__xSXVQDgov0iIKNK3vrw512Ll1BfhEO3a0GQUlFM0CRM7VHW8m7b9q2B5Xw=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9775570671&itemId=29263205316&vendorItemId=96242773608&traceid=V0-153-e835ce826a8af107&requestid=20261211131620511072247495&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/UzoCgFpJWaMXOvvZU_w29_VS9dqE0eKVlX7Yv6CBbgZH7F4Lc7SKqGoTuNPfz1sF7Jx1Rnbfx3pbyTiEkgG_KHF-CisaOv2drUHb4ce77thDYgObM-534HvBih3jDw7Bv49_s97TfSq_dIb7G8NcierXjxtjfJnegAU0W99dK5yqzel5yzOYa_QOIN7SN-5ym_XAt03_uTdfiPjK6tZq2Ubw6Y1x1CP4IX1ajD8VH-MgtEttXDTas_EVoqmIdb2W3mIgm8KoJD46SFGjGjM6J9els2ubvAdG7yM3qb7mfqncdYCOUMCLCjcwOCO68KlR3GpjTgpXxerQPt6uXPWHOJWgdfaa-IBA3j15I976GSquKgtLG9s5fLrB2CAbi6zPKkoWk131aFWiU0iB9Y8XLRdLOwTY6NqzY80klpAY0en_HxRpAumEN3arEOFfmnmRjy0KBBlZJUzHANeGlL2n3xOYjz-eHZ_Fsyhz4qv-egtxp5p3Pyd-hKrg60n4TfiNJG7lVQzUZjXivNtVyNBPWmSrRX9yzml-xZ7z_w==",
    "price": 22500,
-   "rocket": true
-  },
-  {
-   "id": "cp-9738404538",
-   "kind": "coupang",
-   "title": "2027 에듀윌 제과제빵기능사 필기 제빵사책 (책속부록 필수개념 퀵노트)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=breadapp&pageKey=9738404538&itemId=29145597420&vendorItemId=96353932080&traceid=V0-153-b2fc7620255e4ec7&requestid=20261210123513282312554608&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/uN_maLlsbZADDFC5uKZN3cgWMnL1omgviyVQiFDwstZMawUbblPp3AuyZrnLCh3YooCg2-xNHzAog0bOAVJhN0OIjUgwWmuhYLJI6M5cHeY4ilqHcfomdK0gBInVXZ_H8T0Y81hmw3RsfFRwGAovS9LbalP26upoAYOAEJzUX5RofRaPBvAu5sl_LqRsOgmikBr8-kTvOOWAhnje3Cn7W-w7uJgMONf3yVj1A5cUQc_6RLu1Ehp7ujwZO6NdkN-fBHHycndPiXqhQPw_EmkWF5aTdS-y_dZqMHF-V6xgnBlf1hE_OLTElyEIWgjxb7NVA4WTh34Hg8NJmYky9O70GawYwV7G5cXQiElrreUwYQLkb5N76BQJ5ZTzGG02U03kfBFw_d0HrLwAW8IWYop9w43p5I5nYx8t0o9qPWQDQSjpvTeKtoOzouDyIXM2a7EwscV3GpRblLjq7mWn4hEmRTv6krKVams8FmCXvWIvaYBUKCVdJhpwrYcTInA0eNc7zRunutYl_Ha34PvcDcz-xFhYN8jQg3A2wL2kQh37WRMrfcUiVrfczCWQCQ==",
-   "price": 18000,
    "rocket": true
   }
  ],
