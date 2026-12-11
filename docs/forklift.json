@@ -1,61 +1,61 @@
 {
  "version": 1,
- "generated": "2026-12-09T09:38:20+00:00",
- "coupang_updated": "2026-12-09T09:38:20+00:00",
+ "generated": "2026-12-11T00:03:07+00:00",
+ "coupang_updated": "2026-12-11T00:03:07+00:00",
  "coupang": [
+  {
+   "id": "cp-9793248855",
+   "kind": "coupang",
+   "title": "골든벨 2027 무료특강 패스 지게차운전기능사 필기, 골든벨",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9793248855&itemId=29321701164&vendorItemId=96237958210&traceid=V0-153-ed86bb333dd22578&clickBeacon=43997a60-f4f6-11f1-b709-6dbe1ae0f508%7E3&requestid=20261211090315783272724459&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/rI3CaLMuCnbOC7YcrERAPPeqXGPq5AjGumDq5yUK0DTMHUlzKOzel7WcZYUMcqm_wVSQ0tluhOVC9xIa6566i4HvQsDJwshrcs24n9eTtdIGxFJ6fr8q1bwywjz5n_YhvLJ5Shg0Dapi6Armg57teSvJHC8qdOSXhpY5qaGN8xIi64hEhN6hz8QlYatpnd3NAAwpdlu5rr-ma0MCyIk7UNtiFDRAAwG6eaKo14B4ZLQ7JHMLCj8JEUgjYAotY_35uWqRMCoPyNYBsrUyfjdNaTlirRuJGpUz7L0f2aQjeWsb_OiNSFZC6hSjrnca1HbMGxbHXBWDHn3vDSfRDZhRf9FbvtukeVxf22qYS-DCe67VD0ibCeSg6YBKI2fHgmWgr-eyVrkEx0vJ-bhCZm2PGPlVvZe-jURW86ySfFbQBC-ymiIhdE07XTIVnJ5gUX61gz5KY_ZqlvhaYAU4_m9o-dwH8cjw5w6sKgweE7VCuEegI16I3oHra6Rfgi4k1agsG2lmLzL9QAVeHXxjww5HkxlrOPqPENC7TqMXPLO7cE81340=",
+   "price": 13500,
+   "rocket": false
+  },
+  {
+   "id": "cp-9750886954",
+   "kind": "coupang",
+   "title": "에듀윌 2027 지게차운전기능사 필기 기출문제집 책 교재, 에듀윌",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9750886954&itemId=29197273022&vendorItemId=95838244410&traceid=V0-153-6529e66256f47c68&clickBeacon=43997a60-f4f6-11f1-9030-5fc2393eab90%7E3&requestid=20261211090315783272724459&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/VMWjgokzjQ0KLE58VAN5pbaf0h9Ss3jGS2V4cUblpp5ZvTgVxwDoElGlhf0O2pw8OAUxZHtBF-gNj7tuxGtSzavIEoiG-a0xjeglYtha1BB10GlkDEREZZCrbrDp9Ktyi_oSOpQMldOckkgiVZ19M1D0bBejh-08L5w08eLQMyEyZ_on-MNYSB81D6FItZzf7swNFajS6xBCTPYOJMrbxfBAh7ePRDYi4E2HY8XZHbepOmV_Zbuu20bBHpe2P6wbQCWNmVV0jtAeVgYh78O5bHNUiai1wLeHSJdDsuYX22DQ0R6_IKdwjoa_e9M9SCPMWaMTYn6SOYFzZ9pUlZOovnobunC7eKXPuFe_qQbJ9YVY2oTPMNvBPWf-TYo4LEj11UaRrsvQpZxkI3VUB_9FXyYXwTDkVSlze1as4bdYPVWZH0R6aGAFtyV-LfC1Fe8i5KobVF600xrJR0YgAw_y9xuqhdQWrQiD6SvyPOYQWvbCtxhJUKqOSqRt4I84n57ut6qwzOd_Hc7ZbLGWrs_3oE2hWXR0HpdyyxijHaACCsTOQufO",
+   "price": 12600,
+   "rocket": false
+  },
+  {
+   "id": "cp-9664541550",
+   "kind": "coupang",
+   "title": "2027 에듀윌 굴착기운전기능사 독학으로 필기끝장 + 9개년 기출문제, 에듀윌",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9664541550&itemId=29141037832&vendorItemId=95841944007&traceid=V0-153-e659ac49abd40a9c&clickBeacon=43997a60-f4f6-11f1-bf21-973efe2e1ff9%7E3&requestid=20261211090315783272724459&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/6MlrSBI3dOxZhKEv6IFu5UgiVWLCNxGiA9HCiWAzSjmsHsZRF-cjQV5M4Fig8xHvn2U_oTrfaiZKAWbC-6-vB5Vb1-vpZXtkIrT1K4lq0zknW_yMd6sWMTsIUUZyDpdP0kaaRehRbf7g8obvKh283GunXegzwpBRVS8aMkK_60I4vwm61k4CmFlGF2NVRIKz37NX8L9oSF3EIHdtd93v7y8H9VbW4WA-kwwHr3yBk2-0Te39I5BlHZbdCz_Bz13OSk3A9eKqG-VPadJ8UsY7Jpa3CdHhGGWFLbp-C502nl2hv4LAISoGD14W33l5aYPWmoeEowxhtFLbY4zmQcng6vFV8EoWCvGxKliGkG3JNKnKw2_k9ekuqseqg9TdjtQSXqF13YAdM2kD8q59gBU0VuxyiiMd1zJ6u6nm1lPQ0iBOr63zeAeSvbDI3FjdaaZZLiaAGoWzjPb8VUOR7zMdkyfDuM_CNTXCdm-8PsNbhisJl2yQQGrHzRFp_-Ced6DH_oDah40hTFAlpxCO7DjLX77DOtKEDweGYzy4_IOBNMjtZA==",
+   "price": 12600,
+   "rocket": false
+  },
   {
    "id": "cp-9754994695",
    "kind": "coupang",
    "title": "에듀윌 2027 지게차운전기능사 독학으로 필기끝장 + 무료특강 + 모의고사 + AI출제예상",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9754994695&itemId=29208007595&vendorItemId=70073993047&traceid=V0-153-99541e4eb11cecda&requestid=20261209183832028045438140&token=31850C%7CGM&pt=0&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/wRkHREyfC_U11oGkwZzCrzGRG9V_GigxcCL-Bkwu9YvD7lrKIgRm7XUypR4UhdeLUsEYLGU-D3j2TweLSDin2H5UxQNxS25oDCEH0vW7FxrJ1QgrfOV8Pb3TDHDrP4Tz5b174Iaw0jiQkTxkE8cAWlNbinfTJoOcbpRVlQWFPyB_gDg5lykh6etqTuVJY3DupxkqUPcgqlyKY1E2SK3RDKLGlj2hWHKxK5OnJdNH8yAZG2gwv1wolcGXfyxZ6qd14Acphus2YwA3m0jpDH3aih3GqUrEUxGE5dX0_LCMWt2m6tOJL24QXmm0GvMXa7S06at8SIqXJQPRRnNcOvAcOQQucfzZQGvCifjlUV5CUmQfupLgBOUKnlZwqfcP-_C1CMGIdXeY2GRlPDe9SVFOjvpKQVKVY0lteA9vqs0vkMS69SdXbhj6VnrynBd5ERoMResgc2wRSTQYuQB8rrM3Q7vHj_6zRVuYbP1GGDLCARP_wLKxFYuWUHq7_cRkK-4AhVkymPthmY0hESMvmEKb7sUFzkKMZSI1X9oadBEB4-hJXijaL8iArIc5upo=",
-   "price": 12600.0,
-   "rocket": false
-  },
-  {
-   "id": "cp-9715667060",
-   "kind": "coupang",
-   "title": "2027 에듀윌 지게차운전기능사 독학으로 필기끝장 + 9개년 기출문제",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9715667060&itemId=29071858342&vendorItemId=95815966209&traceid=V0-153-79740294cb917ac5&requestid=20261209183832028045438140&token=31850C%7CGM&pt=0&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/92aay7MrGR_AEUzv91vUvWdkS5zvgejzj7RBUz7-JSelYixv_tQkkdiuH41GwfaQCNAJomljgzOkrl2n6Bxwde74mqxZxYJBB_wdlI5Ws4SEV4OuxVWLqa2aEOJZITc-oOKhMUQ0C83oHU2dvCslilgAkXqNwbJhJLA1QlG96xwcD7nEY75K7ShodXC5xJZdEYZ_rWcpaB35jzdJGJmKptdHdZX0Pn1W9AuTv4yKpaBGlU6sXloTS3za3jaLlx7Tk9IavYz1gmcl1l7046z4m1g5wo-3GqGTjANdBJXgcH0hd30gTKl1X1g6u4mT4zofranp6ILN8uuMrGiQmKdUWDP7Qi4NjSZhmnKph8mSx_s_2O8VXPeGju9shPLAv3ENpLgVPcR5kI890qFpRq1w4Zxx3ZY0GBF1byDS6S4MuIO0xff8NjzOwWyFIlnLWPri9S_RQIVgpQjVpQpvInBKdWhyBqcYA7pJO80ljhQ38QSssWl_GG8P26NwpMFLfdchm6k88oPGnxhYq5lPVfg4rso7P8pPWJJOQjcZ",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9754994695&itemId=29208007595&vendorItemId=70073993047&traceid=V0-153-99541e4eb11cecda&requestid=20261211090315783272724459&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/2mQTU8XVC32Ue0eB2rtYYkfHzahvE8X5he5W1TayclkwxcZMw-nXBKET_HA3xIW5JUmYoq7Ukd5_9FhbztEb_OkHhEcYYOmH71olmpicBgIkT-0_oZbevJF1ll1BuUYRHHxRc4n1n271MtRSgmbNgjXhj3UkQeqaYIwohahqVj2ITxxQfT64TQyjVlFlSoEQcL6Hx9Lhccmd9Bm28OpOVVNk2epzmyAHnUVqGZ631N-wLuDy7xF2hmL4VVvZLh0YkWalQBS3xf-TdY_eKs9SU6Ei6tVYRGgOH8J1am8VGC6QaR-kAx-CPKgjsvVregmgdQEyTOJc1CEnPZ-VRtpfF4I_LxUmrQ_PD2GAS60MQaqG9zooHLygKQA62irm3-8OpcB8zfQdZNnlJxOuf7xNHDoSMc_3Cbt2fijpsddYBWD4ZthC_PDxDKOi4styeSeGT6yQP7-Arxgr2WiKg-sGUmUEvxLRu0pGsDQBj66yhG5jhsUYeL9FPjs4PLUQLsnBsmCQQoalOkcafF4R-EeI4fzu-dOLOsjP6y037Idyj3jqyMUBgJ7dYq0YUmEx",
    "price": 12600,
-   "rocket": true
+   "rocket": false
   },
   {
    "id": "cp-9541194324",
    "kind": "coupang",
    "title": "2027 박문각 지게차운전기능사 필기 8개년 기출문제집 + 무료특강",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9541194324&itemId=28460614979&vendorItemId=95385382678&traceid=V0-153-23a81a2e0de0856b&requestid=20261209183832028045438140&token=31850C%7CGM&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/e-TpxMWiatnK-uvneyC-jRmUUjDuIH88JQmk9DTeeOFbQmTIZd7lS4fqLMxoZf7UNLkhLWIqjycv761Fq3WLM2RsHje4YnOFuBxIBFVO_K9b-GDFu0Ewi-hz_zGW0pSF8InvtF0Y9noM7VCG4I0AhXPTkOlqgUIgLER3yjQZyciXOZDAS2zAqAV_ah-f0QfZqXAaEGnyp5B3Z2ClPb7LHmQWcYDhp7JRM6WPx38mpSRJpKfqbpOA09Do98hn93dcJH_mMOheUJcysMsaYTfD3iGbHE1Qp0_eI9nMDlChDU5qklGd1RZhBYg3rb_LHE3OgIV9upsYdpk2NDGgfUc2yY0I2X41xYqfmh5QYV8aqQtb-D2OYNg-wWdUdB5Uj5UQ6OAvgbIH3zGQd2298_laDol88IOhlvQ_8wvYQTSP387g2NzyfHlMHvC4uhdmnzeSVOOZuhB3ZO1hJqviAqwxw-fVP_6bZeRWl-6Trq7mgG86KwCO08Z3B_ibK4h6vhDVn2IozPZo-w2hTJF1eaJZkUqhKHYLlHHlPh4=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9541194324&itemId=28460614979&vendorItemId=95385382678&traceid=V0-153-23a81a2e0de0856b&requestid=20261211090315783272724459&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/gwHYeXcRv_1KM4qNg9qJz10TmRSLpB-7SLfdpfuwZowkGOaY41c7u0VDK6i6vi53dITzfidHNw-ySk6raKNxo9OOYHsEllQpVkKMfqCa1QWU-S-Z1BwcRvwPGld63kkSnf2K7GLo44SJjVrqBACj9XVRGqSYKL6UWJMrrIoELqHPKdFHj_x6FeAk8j3jEq05Zpg440csYKGxnhmIMUxpSuxXpliSCR7sspoVeTflBmRDdRkJyyAI-QWKizzq15Opwks60GYrN0xE-3hkG72k4XgAScJp9OrvT_knqA5lanr4u6F8aiSVxwSq66pln4UP_Edi9qgU9j-q3RWerekIqH7OC9KLzkMdyOmo5Kezy51dE_gRWPovC_6VU8rTo7llsocTEmHtEwRf0w6bNozXrJJFpG-2pt6jw_kvX5VKdr6-sgk8wsH_n3bxbJ9hbb1c4wrTUclOaBFeg22kOElGQ-vPyggFcUxCzQkrQMDkzToA-bVxS2SLJkw1MiNgsGCKPdqWSNufD4bHr0iXzoMijvupF-3Rg364YFvLw620WQ==",
    "price": 10800,
    "rocket": true
   },
   {
-   "id": "cp-9222538772",
+   "id": "cp-9715667060",
    "kind": "coupang",
-   "title": "2026 1일 완전합격 지게차운전기능사 필기시험문제",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9222538772&itemId=27254323495&vendorItemId=96202175001&traceid=V0-153-ef4390583ea81108&requestid=20261209183832028045438140&token=31850C%7CGM&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/HZBcS1fsFAecwMXTHSj3zoseKz5nk0OG0la2zlW45ybhqAkvbTRB3b0jNy8WmACIKgMwzWLhbhPzfUs1g-x-8JoD46FvhDiVocPIt1Hr02eWE6RidZVY5xnEiSMILb7errzKvYHcWZXRK1dbke30mTXcj_mfF0oKEB5lft4jh5aNcihjMnjaxeKrHzbdbjACSrC68vkE5aI3SsRbNQrw1c17mIBylfxH_AkF2_Plyf3e8wsJJc3l8RNSBqnF7-dOBqn35s4HX2A8OtK230uURgIujs_iwOJu3THMmETB5QazQlVQyvqhltUQFlhiQEOx5PyDsXIM7mbGpyPngYHaOrqLv5R3qt7dCeKme0cxjrpDj8BJPRAyUOSShAG69fjJQrFwL8eFPHIDmn5FOk_iqw2KMb6bknizI6DI7EajDM_VNCTeZgyjgLHEjKxeDj31Apqf7Mk0LNKCrwKjwZX0COctaj9I5JrvUkBFQ9ShccXMLObQ8nUBqIbhWhNqa6FwoQ1vyYtr0VG3ByJKWyznQjVIM9oHPLnqTiJu43lowbs_PxT4kPxPvGwTNYk=",
-   "price": 12600,
-   "rocket": false
-  },
-  {
-   "id": "cp-9671393648",
-   "kind": "coupang",
-   "title": "2027 쩐 기능장의 3일끝! 지게차운전기능사 필기 이론 + 기출 100% 무료강의 개정판",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9671393648&itemId=28916938564&vendorItemId=96195043638&traceid=V0-153-33ee28e808371d92&requestid=20261209183832028045438140&token=31850C%7CGM&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/KjYzwXXfIZOKszkEKpD-lrj52GCJFxcmuZb5uSNGjd3HbSMNuY3Bj9b-Mp4_iX7pTYKqBwZQZYvYu9Cle3czDCDAK2FXb6kvtpELHuBez9UX67NB8IEHDOGiacGwIUPjQXLbjG-Ntb_yA4Y16CuR_D3b1wbzvotvVbQKR7fZ3Frckqxgf2h-l6xRlNz9p6vufLg8zjCcHGXoeAYx_BQW5UdXF6M5VBVkxUXpKZB3JoHOOEH99BPy-lGyzNbDtxbgOERE-zgq0QQG6ddwAFfTXBG_Vm_3FBmmdRt2t23UBVzLmZk6gVFCJiX8yDDk9XIEjfG4Eplt1xMUs3t2Ia1DaRLl6ZHkLi7eRTBlUOZTEW0H6WcdklIdeyyzEDG8bzZ6S4k4O0Zgdz6HRcPYtvQh5DWJ6_GyiZlStrj1mftF1BKtKF2E8YBsJ0UBDIymXPa2LC66pblp-IGK_5a295H5u5fuMQc_HyqrUxJbmLmPz2BpqD2iJXsQAIFPr6RoDE2i3I_mH2WC3kBakyWFBjz7_KbFv-SaDqL4Yak_",
+   "title": "2027 에듀윌 지게차운전기능사 독학으로 필기끝장 + 9개년 기출문제",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9715667060&itemId=29071858342&vendorItemId=95815966209&traceid=V0-153-79740294cb917ac5&requestid=20261211090315783272724459&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/1Qg6OEt6UUJMYJZ41YFApMvtNTD78DPeBM2t6nDP7MNQNcp2VgaXm2bz3nHU22yQcj6JRnOPVec5BwxBSDrSJwn_VIC7qkp3Tkd-GPnhn9P8Gr6kb8aILblXxR04ESiKBbeq7r2NxgiAq_cI9Eqk20G4boIlKBteWfsjucsHuXyWjdtiT51n17I-yNA6k_7fc8Hq_yvM2tjk95kQ2jnB1nyLhYdN5vZEJ44ymtAI3qx4kHUYvpTfN1l_ASBSCTMP8e_jZAMgfnCkzBzW7TFsVcJOT_mWXNEz4teOnn8oXhmlN8Gi4hjSRLXdavRxXyjFTMYOMdv2Xa7K361EzBK0IBjV8OTXRPL0fYrbTDq-pJhbFdb1aocgZJ_q2DLnJlvd5LKlnfPSvF8OulVfbR4QgqnbnchdTRLO9HNjzTiLnBIs391str40ZJquhF0J-o853SMIurlj_XjB-9WUl6ENGm85pmFD4rv56AaeyG9_VGjRJuX-rYPPGYBNkuTPObJT9Gw1E2qzQJvRFkpoHmlvNjmZycR6Vvjaw8O76nL1",
    "price": 12600,
    "rocket": true
-  },
-  {
-   "id": "cp-9697384166",
-   "kind": "coupang",
-   "title": "에듀웨이 2027 무료특강 기분파 지게차운전기능사 필기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=forkliftapp&pageKey=9697384166&itemId=29006977159&vendorItemId=88145399045&traceid=V0-153-f5e34832bf74ae87&requestid=20261209183832028045438140&token=31850C%7CGM&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/d2IFgw-nGd4IN8z_d7D7tg4oK5ZJ82QNoj3BJIrJbFcHAXlA2wonxyD7NmQuSdcApQvA3FrdQqoEdXNVm3LQWdZP76UMkYZ1XHySUtNBgja5IkFnzHr_-_0YwocyHpWkTzSBei7G2LfPJ6eS0crw1gkqRrEEvQ3dGrVrMIr23pHDrScAWd0JY2uqotGZDqpbrD-DFUuyz-yCXxf4oLDOP5KqyX6G_sMGtG1bCsiS-DhDYWgaOnMWzUcRDOYvGwsGW2WUOKdxormw8-S3w0Vh97gTMJ1Cwf-79wBA2OvMRpL1u8c8lYFfFkJHzHhjIXvUxxRUC0m_IdG_O_YpTVIgOO-1vVlg-hpceD8QDWrMjkaMPw2c3Ic4DCIMg-irMfxj2LSXz-pPyiz_e-0darwjnU71NJgEiQifONhPj_ty2IAxHXTWs-fZTzUEmsdb-AjSOixid4VfPj_32_xxHMgdeI7_GhEjsM63BugEG-FbJoMY30G0yovLKP6GD0U292pkI5rIzCaMyihVhJHHp8D0Gjw9tFL3sB4K_9L29IiiUW-Sq1h8on-VvEbg",
-   "price": 12600.0,
-   "rocket": false
   }
  ],
  "house": [
