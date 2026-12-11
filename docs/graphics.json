@@ -1,41 +1,32 @@
 {
  "version": 1,
- "generated": "2026-12-10T06:23:40+00:00",
- "coupang_updated": "2026-12-10T06:23:40+00:00",
+ "generated": "2026-12-11T14:58:11+00:00",
+ "coupang_updated": "2026-12-11T14:58:11+00:00",
  "coupang": [
   {
-   "id": "cp-9866820435",
+   "id": "cp-9803155383",
    "kind": "coupang",
-   "title": "책과상상 2027 컴퓨터그래픽기능사필기 기출문제",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=9866820435&itemId=29555502806&vendorItemId=93867231933&traceid=V0-153-e678fe9e3836ef92&clickBeacon=3e00acc0-f462-11f1-8491-51b077239edc%7E3&requestid=20261210152340880214369196&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/QX4i20XDx-K8DzkMQfAcGCGPkDhMry1569NiRFKHkDEq6stua-FbmuqqbfEKfbQhg93v8Kl6s1vbGIZG0Yd9HVDVJdjgGYAUP93exoRe3isoG4TlYhmjRiiuauFaMl_Ww5MMEpBVRmDwOlwXJ__LuvW327WdpvoOwULqUgUDrTjM9aS6nuy75dpk4pzxHMtZTrQbpj-Wpr-aawd_n096ibRe7QyInMjdUM_D8DCmbJfqVZR9DrEbUrGgu0jt6Z959JWmIoVzPzjp6oQotiwnZZUIpcgaF8UqSpUX5OOpK14zMx2e3exwZKYwwVhtYWPUnaY2MR1TZYiS91ZZoo63tOPkKAG0NX5VYJzzMDEryzXrE2FCXUi4eiTXd5UbfdThQjP15FX6c4I8CX-QIy5AhnfqZdIeuHU3tHH536UeQ0Y77IClGTnktt2RnT7ZaNsPz0xav89sa9C9uaydtoRZR_IF5n9uPBQYXB9IkF-PwyXc_LYmiaSA7h5iWQ_bT9FTT_QQfpLWfR5yBDzSQ9wKXqQXYNl7454kfMEXpb-zYV-Fqsn7",
-   "price": 14400,
+   "title": "2027 이기적 컴퓨터그래픽기능사 필기 초단기합격",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=9803155383&itemId=29355442019&vendorItemId=96269005507&traceid=V0-153-078fb5fa2b01ccb9&requestid=20261211235815722229742669&token=31850C%7CGM&pt=0&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/gNm36mmqTCr4Zq6QgOkdHNPSby2HVL29cqb7j6RKprD16qh7hD0wFFzH-RuRzlyKNHI3cstoBRpEg-L1DbqFRjUfjRntVfv2TdoykU58UuZyi_JMsKpDO7P6Rg_9KBwa3FDB-0MlOa5SnboNO-pAAq4Ns99B0ia9wL83Xs4H3SfUQ2ujcvghIbYTyLdo0ywBfMXpVHy5Ns2EXvDGpJmJ7EJbkQR8DD3fKqfQwl9WuxycxKb1Zm3x_qW6uKSRotMh3uym1A1i5Kac5ISBT4o9HrJvE0XLVQcqSYHcUloVoo-0uYH0JXXR9I_lMErmLnJ6GL0AItsuDoOxPE9QK6fWoWOlG8zvNh6MZXba7Jllg1gL8aH9afan16oleepxUurwbcyB9vV_xpWNvj1qjt332PsxgkZ4FOsMu6zYm9YqSGt0IOnFUS5_hCEgHmv4JDc-gd--tMMnfDNSA-HH7e4p9uNSjPizeHX-xDmsGsZF_HPBYfYms8SJVAQ1Hy0XdzoPLyrEzEdXNrjWj3Wl53essZ2eQwpbWxFB9AN7kYbTXW56O5-Ban9XG2V3PgI=",
+   "price": 16200.0,
    "rocket": false
   },
   {
    "id": "cp-9806640866",
    "kind": "coupang",
    "title": "NSB9788931483024-새책-스테이책터 [2027 이기적 컴퓨터그래픽기능사 필기 초단기합격]---영진 com(영진닷컴)-김부치 2026-11-23 392쪽",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=9806640866&itemId=29425746430&vendorItemId=96340176520&traceid=V0-153-b69a9bf01578267a&requestid=20261210152340880214369196&token=31850C%7CMIXED&pt=0&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/D9Qnz3_5dxEV9UWtD8DoeQae1e-NoKlQeRD8Uxl8P0zg0SyxQnWlRKmeF8EMWMp7SANlphtNzUPqfkARmPgR4f1ZjAcKDEq2tC8Jp6PSNnxB27tdLOPR9fovZWiBAH4AnfCuj1gpCLyXfGMfph9e1qzlt7nG53TYNTCgKPUWyW71BFbgrg2KBQwEDM9NkETkYOCMzPbOSC6MBNpGVRdusNj8q8FCEVzn_SePNOksMCq9bnUNdNwbqs_1DedZmrPmtKbL-SkNz3GPi4HHSwM9Q3uUAL5fL6PACNi9X5CodpgNAwRxzhnuLLOnlsGthjKXsI3tSQGeCkAOaLRdPEmwbSm-NWdI3eW41d4XHeQSJ7Sp5fW5FK8diwKIoU9-9hFN2msv6rZCp0eOkDFPdqKDQtwlzuJexmbijHN4Yp12dHydkHa0XMeaYkoIA9aAR_Zilxpxwkptk-7mr7nRQ6y1dR-Kn4LA6Fp3cjXXQjcTM2uF4Gx_pxQtOV7LfXc-bT4cQZP8YOAgmelPceU75B0aAX_4K8-4gxuBpzlq3f4edYP5oYDNyFClBWCCr_Kf",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=9806640866&itemId=29425746430&vendorItemId=96340176520&traceid=V0-153-b69a9bf01578267a&requestid=20261211235815722229742669&token=31850C%7CGM&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/Ib8NogAc98YEXz0OIYTz5C2cp4uW0os0QELDME4kuc1zQuheNd2hh9_Dr2rBQIUpH7IQjM0K0rpTY779mw4udzXIKGG7rKZGvs2F9J81a_68Ghkzgn9eE07NVLWaeTTH8pkwRMSSp6iB42W_O5f0791NuSyDZxrN_fVPIU48_ROwNlewczFF23VVsZm0_UEbO3VNaeGmLEYvA6muNWZ3bEal6fAjS4g8NKmZA5FEyJC9DWCmN1HgTEAIHJenX06LIsE8OJDPQJMiJdh4SG-Mu_-ubHRb_xyorfWN7FNnze3F8o7T9mMOlBbIqRF_q8D9BEz7V3-kAYvQ1GoSTWpLMr73vmcVCuWkjfoWvAuEnVX4CxOfnJ2k3ObDmsz7TE67QO95CHAVpb8ue6ueluH87D-wnSxTZyFBJhw1PiajHy8_uaZkERvEkqPVKggG2CVDYquX4V_QmJuIdyIYpD4Svs_Pg-6U9AeYLmDwDNH7M4c8Yqc6wGjWm6eEMbdb2mJhg1C6RUyZDRcwgb4WwasA4ajUuZ2PVtzusGMB6ZLMoQuDGQ97BjmQGibt",
    "price": 18000,
-   "rocket": false
-  },
-  {
-   "id": "cp-9803155383",
-   "kind": "coupang",
-   "title": "2027 이기적 컴퓨터그래픽기능사 필기 초단기합격",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=9803155383&itemId=29355442019&vendorItemId=96269005507&traceid=V0-153-078fb5fa2b01ccb9&requestid=20261210152340880214369196&token=31850C%7CMIXED&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/U-waH0DLTbpdJ03uU17XQiPxMiiaalZMG5-2lNliWeiS06bwupiu7An97S_PxqOooc6jIQUgWV6ZGDPlyR6tkBW9AryVs3Rrycz1Q5iXrgcXo8oZ2qUgs4uRzE9t2dNqflzvdPR7XUWp4XBxhdDZPFa2M5zdcU6bwvZA3M6dhGUUeKHV16r-82zYiVvoIhXJBgbiQYO3UZTnYhzzLG5N9_GANZMTA4VhlpcrMjVvON8OpOX7bYfHH4yLn4sm9Vplz_eE_WFJBrJG0c__LbGFbcRYEnHMaki1eM5mDM_Z8KktpN-OJRgilcfNe1dnTnjI6ESEn3RZxuUh_al4M_wLuXGlsZjQFl7tAr7hd8_S0rQaCtLNbIgHnhGLdTIZA8zyifCuP74RPLkWY6h-qb6E98z4X5t-pyJrq10MYeh8nb-m9dkE0xFzjdLyWPMgMr6Zo6UYLWlU5rXwmdU-c9LcoQxHLj8qPzPUfbFvGvWXCtpXsBE1OXC8bz0qJK7vLGr3MzU1NLeeHvsA_aqMeYVGXmxYBaGBDg3F0cEyeuR4rT6HNLGTa2rX56h69yln2uo=",
-   "price": 16200.0,
    "rocket": false
   },
   {
    "id": "cp-9698937792",
    "kind": "coupang",
    "title": "2027 이기적 컴퓨터그래픽기능사 필기 기본서 1~2권 세트 전 2권",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=9698937792&itemId=29012482359&vendorItemId=95940563406&traceid=V0-153-06edabab71fe259d&requestid=20261210152340880214369196&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/7p9coD1g3o1uDGXN7pu4l5deo7-sNZoEffNHGwzRR_aK4V-2wNWk277a3U_NF74CxJFXzDf2HceKnIf9IEQ8eWNa6lHiZjpqTeVz8489GnxUkZpQvmsAkqb0C2y_x6P33TTkPJYwdc3OAxiDg_6Udiy7L66uxzSGFOBvcGWnCKeKxc9jVzdb4BZyoZmOAqKLnQY0ejN21GkeK4PpndNXWTnO0Tv20t-cG71RykJLNF4SFVTVhNIX9Y6Yiq3h9k_6X-FaFf6MhjSU2yXFYQq0MUt04VyYJ2PObu242QiXMvf06uPntgl1MCuDAnJ2tn9KunIOjAcXmGGyOLSFHNoQP1YeV7WJWy5pPLGGqedQVba2Gh5FUL5HMinjjZdYaF0bursEeUcdiLi8oI-iMkFscw01A3DJCCPR0GWRF0Dow3ty__VYDG0u6njLwHBUE9DeW-MAxxZR80tIY3hkG9rOUQ5fTRi30uVp6LzSP2_bWXqv4TBCHF8Olpim8xJ-95H-fdnhZMuHeAvTLM6beUEPacibEteoE5tp0j71oqw=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=9698937792&itemId=29012482359&vendorItemId=95940563406&traceid=V0-153-06edabab71fe259d&requestid=20261211235815722229742669&token=31850C%7CGM&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/_urPrzdXJ40S4Fwz_gPvda3DYSg_3YupeqSph-69_ZFyMrcCC1zGprIgha14Y1qWNXve1XZLDVZ71ZhtS3oQlgJ8-LGg5hyzn1wEjEAYoys1txobq69mws7wl9krqQiIybJSct3qTqocFGwFlcBX9-QlNPFdZPk1TTwT3q3cxaU6SvpauSzU8DYrT1PLLMCTL29V6lUe5lL_hBlrAiVZRGL4fz6Wp_5zbIpkfte2otcfD6sIdvPZUN-NGwySV9u_TFT-YRBYOIUZHRZ0kKG7aWounJRr3OqNY3uikSEj1bjJgstB_D1tCdNr9h9gk-C3rwVR8AEVrHklBZenZuYLyDHZtOdp0nzuNtd1JIadCvyHJzCUlG7EoGMrq0UlHoVUfggkxVZY-tzfX1CUdKJvhUe0DAn2UbRK4yRu1p4-jCHR6rNvHqIa1iDtTMGiCxRnYUpquL6VDkvRZnb3Hmhl2HV2sONV4y0C9rOo_Vl8n1DVn9rE9eKlldnJ07KrcOjcOe_eekI1AzEjY2au1-LBf-tGoduKRkJKlro=",
    "price": 22500.0,
    "rocket": true
   },
@@ -43,18 +34,27 @@
    "id": "cp-8990280723",
    "kind": "coupang",
    "title": "2026 이기적 컴퓨터그래픽기능사 필기 기본서",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=8990280723&itemId=26334009337&vendorItemId=93311203112&traceid=V0-153-af5a6a112f8e21d1&requestid=20261210152340880214369196&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/WtAAf9qyvd9PWIIQWlEYtjnffDVtohLIkAa6A897SrAUv2SWIQUeEFlfYoel4Fqkk-r4mFIFC45edjuJKMF3tXRD3Secb9KIvHLDiWj0Oylq9pvJE5r4NVFBqFC3DtNZwnSS6QguKHx42JJD935kylOkZ_Lgu9sr2YkSMnrBa8DVglvTeyDS_RqZlyTzDIHCsBHMjwFUfVwhabn-Kb9DbR-JyTKSlU_bc1P5-JzOo-wgcY3kWYdqGr61UwqGnU605dIE8HFZ0tRmaJaaPDxisr_DKYouC9VjLdSykMIjoU0sAklJz3HfVSb_iKIdgWtFxmUbi5k4AgFIF26E1hSqUtduikFuK4Mn1CRqJySWRcoe-iTPwc_jqsY-OHwkzDWMNb3JSpemG5ERXY2QD7v6VtBjRHCKHBU3zm2E6UBFhz0ivjRzYbtcopIQF234qfgxYMRsWUTytTy21YfHjvGjpU_Q45knt1DAdiChYqTaS91UCDup1U5CyT2PVn_B7Nh55ZKq3VTEqvjIxgLLFnGXg0FW13eqZc7_EfYQ2MfR",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=8990280723&itemId=26334009337&vendorItemId=93311203112&traceid=V0-153-af5a6a112f8e21d1&requestid=20261211235815722229742669&token=31850C%7CGM&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/peEHpkxot7XDy7OJpRbH3SBb7nP76Wvm3_GWVmKdLasWHEUy4dF54qCXplhp_IC93w_whix3hr7EOfwYGCzeRRkgNqFFrlfb5mazaJvm3gMejxxGRnIpvrfguqoM8buNFHy8Z8Qm6_k_8OvKhmcFnKHsS3SMw7zHhhkqh4o-uqH0E_-VBXV8gUEDKoPZYlJd615SKqtYX2xNS7D9GhGpN5NNKVUB_aQQrH6_wFzBy-5VIEjKSD62Xm5V2UpNgrBhiOxOCkLVpf0DOn0vAjGnelZjpofmo_pa3JpaB57ZO7WBlhr-iYdco3KbUkxkNvKNO5hfbjwo13xDelpt8DPyRWOzHz9v1cNnrnTXbRP11Ra1XwnZr0be5agGH0TLjZNOBZlUVXoKvyzhuKceIx38uNDZwwfaRLnyeG_vyNlstPtSs1EYYrXFDlU9Oh-BT9HMynbM2NhDwmEx1yfF_tl8fNgnYrUnHK_KPbQzzfO-ddinmxWRXuHISA7x5IGmvmwBe7FzENlTLlnKNgnyEogKfSTmfGysXUHt5zPl",
    "price": 21600.0,
    "rocket": true
   },
   {
-   "id": "cp-9837574460",
+   "id": "cp-9740779129",
    "kind": "coupang",
-   "title": "[책갈피 세트] 2027 이기적 컴퓨터그래픽기능사 필기 기본서 영진닷컴",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=9837574460&itemId=29467283558&vendorItemId=95973168304&traceid=V0-153-0bd64b05d4bd6a50&requestid=20261210152340880214369196&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/AlA9k1_-1QH0G38jAl85o_qSunQ2TeaNIRW6Ig9rEG5eqqI5KSxHK2DiBUxhR4_mi4vHr-qK3CfX51Cej1gq3yPfNcosawekbn_eYJ_BZ9KLmoPbzCTI6X3i1sE0w25sWYtRAyuOIFCETHL9vNg0ndqFF9zqZblyryF2doufVtM8DRyj2VqpVzTcWygHy4xMATFhr30fga7AssFHceMUHhr1Fr2l7jWUkRWyU6utSRIqDMJ3dCYUrdWJqFpQeemSBdLTsgSEyhF7EieaMhcxhjW0AYo-2czGITyAeXUlh8B0aIaTewtIx5H-97Fxvyrbb7_aXve3I-TEhM8WEYirNo3lECH_0vQbn99IagEmkhwJMHohkq8gft42ku62fxEh2nACFL1Z349KaB7-rh32dd03H_2D0RqHf2X5Fo1Rln9Kn5elPviec6deftfZ42fyO-vSyW8mDLibUVkC-8_ppoOQJu_H2dknLRa-4_6Xe925ooWSq0AvBCv-Rr7qQgL682jGNvQYIX0RiV4KjMV3bVIheg8zas0nLQ9LlUEgAfCBmhhqP2qD5aAgxvsBMA==",
-   "price": 22500.0,
+   "title": "2027 이기적 컴퓨터그래픽기능사 필기 기본서:최신 출제기준 반영+CBT 온라인 문제집+동영상 강의 무료 제공",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=9740779129&itemId=29022797470&vendorItemId=91293631958&traceid=V0-153-f886bd6e9175517d&requestid=20261211235815722229742669&token=31850C%7CGM&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/zU4jWYBpzjkeftZOzQyivHs_7nPtWEmAoAjAfSEi1EnN4DSdNzVm55Cvmv1OGxoK1PxY5FOnenxgeoor2BbgvLiXbiH7a3MttCKGz4J1EL5hbFLqXseYq5bORBtDKpSMk-Hu9ugUg4P3FO4Wx5v5JmO3paN4Bm3iUWNLOVNBWMTpq4MvSP8O4PA95ygwLw5FmlnSlduZm0XHsO8VkBPNqopg7LSbdWm3mUaEBhkudfu9-PykEH0dIJyKg-0TDjroeqmthxqfUKhVBAJbT8HaISm5K6f92DeFVXE8XK9lq0sSy7NmLA1b7SZBBLSF2-_fSPEXfxDL2WXvHb0f5Ml-63te9xi1QFZKyumWLwfoKxRhNRTOllhIu37LvKbs86VyDXXRBKXP4kpfJaWlhlMGC-kf-hBJ_CNFgK5UFB4zp-Q5VkdLaDLMF33p39KR8eXCeG4rMBihd9XxkEa585m9UYbevO3CsoXkjG3zTFkzpolQtdh-TW-y-j3Ob4CJxT3iwr8g196Or82sF1KfjSVUn-tfCpnyf4IgkAKC49NB6bBkh6lEfE-oShJn",
+   "price": 21600.0,
+   "rocket": false
+  },
+  {
+   "id": "cp-9708489832",
+   "kind": "coupang",
+   "title": "[책갈피 세트] 2027 이기적 컴퓨터그래픽기능사 필기 기본서 영진닷컴 [스프링분철 3권-파트1/3/기출]",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=graphicsapp&pageKey=9708489832&itemId=29046214725&vendorItemId=95973190460&traceid=V0-153-692f49e92a5f8b89&requestid=20261211235815722229742669&token=31850C%7CGM&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/z6guG5ikSwZvJvdZzzsvjvDpVmSFdCxJjDGelzVpkGzlm9XGExt5MCDE3azRqFxZRPNIlS8R5lM1-htE7V7Cotm97tFtOmucq8vBzAXpTArZ-aymY8D_0HvDObnQfw5V-cZPxd0TaJ_PQKGgdXUXwMx76xcyx5-MtVrgJr-Zlevon6g-SgzxBe-XI4vnuPRC90975x0cFg_P2el49fg746fKS4tc-nN5NTibY8niBDk2HDR6ZXBnPc3THuwujn6Eb9w-hcvX8Ev6urQq2VIrsONcFgTo6czLWqlZ22s0KeG6TaYbCq5du4iGOVvZSxiXsPZm1qYdqFOSG9jQr7fBf6B_yejRAxd8mlS9-zaG4YQaABp_sI0oxVb1ZGLepy9kpMVo_8sJiViG0QABPKtu0XwNxP1IJtPtAd-K2NTUCGJ-CWPYAxsG1QCt8jvDI9EszC6X6i5UA8ZOWOaQCJlCLto7h5K8OQJoWDF2Jwm7GX9G-4BlxDrINpHGrPdZyFMNohh3X7qpG5x8y1oIPxKmO95Qf4l1Zn5cEpHknMjGWCPVKNlhTE6cXiE_vQ==",
+   "price": 28500.0,
    "rocket": true
   }
  ],
