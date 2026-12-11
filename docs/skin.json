@@ -1,60 +1,60 @@
 {
  "version": 1,
- "generated": "2026-12-10T03:35:07+00:00",
- "coupang_updated": "2026-12-10T03:35:07+00:00",
+ "generated": "2026-12-11T07:01:02+00:00",
+ "coupang_updated": "2026-12-11T07:01:02+00:00",
  "coupang": [
-  {
-   "id": "cp-8920716720",
-   "kind": "coupang",
-   "title": "크라운출판사 2026 피부미용사 필기 한권으로 합격하기, 상세 설명 참조",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=8920716720&itemId=26067768162&vendorItemId=4866412014&traceid=V0-153-195ac15a501f0503&clickBeacon=b3a1f910-f44a-11f1-b980-19970131f0e0%7E3&requestid=20261210123510289241218546&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/nMvE_MUEXh56AtCVnB9emRLuGaoRBVQa2DIgVBbWELKDJ5aQOGqbkZRxy5WqfyTc4lPvWysMe4Avr--RvWTyRLEykJ-5oQ67oVQ-g9E_l4maqQXZgjrvltgc7ECKyk_IAtSwSh3fc-LvGn68LUIE7L-AxBiB_WiUAudZX_0Ppm6sw6FgTSMUNqqbo8Ij2yI6RknYNQ-5cecq334b0ayqC_7LdwMd0Y0yVCuM6RnbNk-EnmBlZlM1DmBEWnuxqA-CXl67uz4PSbaDcpBieI3PBTdgfEm22NXAuKrjk657nFlQ16OxPuskpH4VWfo2SEyOwfY4Vp8S9GA2zKQIMSot4x3Uru5XyqN2NFjQZTPUDHsaBIHL3P92iPw456mF5gs8_bHxLb5cuR1GzkD1ArNnv7C2rGYdZrh3vkFHPuLU1P2ZnTbM84zvCGep67uQkQuzN1CkK8kv_3hCP4J1rj6qdX55O2ANdFwIFHjP-ERQ3Xz7ZIF3szVlFlOIwDhrZ30dE54XOH6MMR-91XCyoOE7WNLBXokoy86JfcJ215U9",
-   "price": 28800,
-   "rocket": false
-  },
-  {
-   "id": "cp-9703516963",
-   "kind": "coupang",
-   "title": "크라운출판사 2027 1주일완성 피부미용사필기총정리문제 책, 크라운출판사",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=9703516963&itemId=29028664837&vendorItemId=95956188267&traceid=V0-153-6a824b2b232695b6&clickBeacon=b3a22020-f44a-11f1-bb93-b0f51f3b17ad%7E3&requestid=20261210123510289241218546&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/GQzNWfbC7KZ9clgaGa7-ioKJthsv08obecIFfnlOQWbRHf80Q3dhiFPUe2SRSmu2TC1Lq_LpaGJOxT5E5BE6OHqClhu9bPX683vYN9a0q4tBSs4obEpGzKyEfwIINV-L6M2ZuzKwI76QGkyfB_LRlAh2gpSsUo9KtdVq-KDyoEqKggYhgOWXauPGyqaoKIvARKAqNfuknjSN0Y2v2fCNuN5idx_0-6z04OEXPSyuBJQLGKcpnG_qHBWxrmDorJ6cjouSE6YD9DJg_BCTfZd_MOOjTBh9XNufjvF2KZMmf7Fx3NlTMH-iG4FvS4ae3FmNZKH4naCl1Eqro2fHn6o-ENKni-rGQ77phe-r4XbOHxz69yhH4xqDMVBdGdq91fbICsnNDTti0ZF8ggOof7YamxFiykehuqEhlyhaQR_t4LEzmEnKi9wWeJkYydCN0Vr0jWv6n2H8Tyafmcr1InujEQF7Su5k7zlqlgEfu8nrIxEF2F_E-n-ZJ6dWRBRD1N-LrwTPW7UkVhZcYC6G_LiHiko1EzsaHz0sWP-bN9Dx",
-   "price": 18000,
-   "rocket": false
-  },
-  {
-   "id": "cp-9811334097",
-   "kind": "coupang",
-   "title": "책과상상 2027 피부미용사 필기 시험",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=9811334097&itemId=29382946420&vendorItemId=70012931049&traceid=V0-153-c08d2be3ff66e7b5&clickBeacon=b3a22020-f44a-11f1-941d-c92ae4da20c9%7E3&requestid=20261210123510289241218546&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/QrvrD11TL0Jri803QgFJ8FsU525V81diI3V7wcskCg48DNp9g8p4GEPVkQMwy8d1Mf2Md_JX2QM7dMjxFFN49JUgFcvXoasGN_zePc03RtiRSuRchibcTHOklIyd86VuyjhYELAUXak5fuVM3EVt6rab0HuRIQ1oZResgJDZ2gmwtgbCD58LaPbs8gNV0IV4vERKafQZZW8eExNZnAdZK7j5-fhXodHLz080kkcPxRuU9NPzh6JCUpD-etOSUINEAWE8bj4-qlYHsesxkj5LvEJK641YhGsNOtqr0ehAGfU9w9fOz6Sdbe9dwPoFQlJ82HI6PVpOAh7HNzmjwBXic0ToxhOVRrGlViVKAGz1pD5WkYmv02qN-Xk2Xw3hr09bhZzbJFdIOY1kcDl8HCGk6vQ4Ps_o5J1DCr1sYxAoPWgSA98pMilKQN-LI7sSxeF2jgvNekVhtUlYA-1f0z5BGxsvEV-0I7OFuAtIcnSavyaatC1b_lRlULnj9LE7rAnJgJJDvJ00bX3XIqDMkc9fWs_NXqgx0QJvnBwDUy_rAw==",
-   "price": 16200,
-   "rocket": false
-  },
-  {
-   "id": "cp-9818773551",
-   "kind": "coupang",
-   "title": "기분파 피부미용사 필기 2027",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=9818773551&itemId=29407103377&vendorItemId=96317525361&traceid=V0-153-8ae9d9824d54f633&requestid=20261210123510289241218546&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/Fdl5E5O3qmjwv0MbFSZVesPKgRiBrq9HtOEQ97jmHGc_tm8CuSIZYdrAt2qvrdzVQcJ6gCYFqGzNHd5kU600rVEMNpgikCr5mgFP_aYs02mR9PlKiTw5CirYFQ18SpgLDhDoPJhQBLMaSE0RMFxLeZVYusDakzjplCzCFiYlL-8OpQbmuXEfQvrObfvkcQd60YantR_QqAjZkwh6Alyk3PyVZkfVw4ffmM7r7UJcuXfiS8eFfXVA4XjbMMi5i79WijduJSrBKx-ZS9uxADJjo2VSzOq-Ff8FAol4I2QBg8B7rEYO0g-uFyRcmnujGItO4Veuhb906Q9C5yeLCaTeDTj-YUQZhyRJ5NkZ24TyvdoUrxyaPTJ4tO_TCxaMX17zzzTiMoIqhsXhL8LIfjeQz7fsKc_atUCO2dbO5wEViQRBUSekxoU957YfecR-yATrO4xO1RYDeVU8awdYHaxmpg6QhZZ6zQe31YZ8BsEC6iQtu4o_8pumznn1cdAi4dBQiNQ6Z6t4s4dyQPn0k9257ULFH8xoOeIzFzYchrAkfMYra_wzDMbdBFU=",
-   "price": 22500,
-   "rocket": true
-  },
   {
    "id": "cp-9086822249",
    "kind": "coupang",
    "title": "2026 기분파 피부미용사 필기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=9086822249&itemId=26699607563&vendorItemId=94795753816&traceid=V0-153-5ff3597f02c57411&requestid=20261210123510289241218546&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/FdOL0nfsBXmeqYQhFWD_gvFZyVjdFQtHyzB2IO3ywaIpvatzckoyO4QWhs5UQBtZWHJEIGh1uVMr-TxLoznv-TmXcx0lGBBd4VmPRF8zxskYa2qhfAQXEUISp6TsI35VeNF3q1Iiw-wevj5fgvzfbXcZWF1-5-HO5udczY8ZBPrV42elLDYAClhvG2bUCFGJjy_Yj6uQ-f-DlODtbNgMU6YdH-CwyZWAtoOMIdmGKio-7wuEkQK_lUpZYQgREzlYvwENAsT5sF2FS9tuggjXaKnwhwcK_fwP87pFlo5zWD7SGaiVr_pJ_oVWFYnMrES9bGhYypbmPKQOpbQuN5aVux0YRlwK4VPrnks0oploBZCb8v9o23th_YpLF5GqS39NlJTPP5kH5n9eix776cwUL1IOykzOmo-P74IbP_SjRaUEk7a8_wdTch_hXnIPsEiWqnvWLSe2j_phhOEawPQIG2FAbgMoKbGmS1p8aJtkt3fjG-wQyqxC1cRGPCw6IcSNwvNuhTo8DnZQbcsW7OU3l8GmUvNLAGAiOxNKMeerKUIJoAt1NTcYhrLe",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=9086822249&itemId=26699607563&vendorItemId=94795753816&traceid=V0-153-5ff3597f02c57411&requestid=20261211160110396111488545&token=31850C%7CGM&pt=0&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/WFfS-Sw4hXd7zAzjWLVI7m28mV2MDoSkfBshvCc9xQlSuMg6T3SVAWqSORqxeDEZj2lIZZoH5vjC9YgRl4EEH7lAyOs6yTSlTulmcFolawkPp6X9vsr0y0cylN0d0ginGKQVt8hfQRrhgJ17z3MC9ClTmK7JgzXNfuxQfw1NCFy3aGoIbShZC8tNqjDMhDHQHqERBhJGnD3u1G-ddIl0WUVSuWntQJ94EWORCAa036tHbTbDJ64kZVubdU6YoeELZEKrIioMNjq2ocufV7OIvdNnaFbIg_E98lAzsQlBuNqrYOEd0LnacaPTovrs4fyvH2zu6rI3jmFGRBO-DwBQ5_4AfYRNuv-tyjSlOn0MW7RS-RI0U0IUXc6s3OAxjj5mhaWfZUzf7wJbaf3s23Bmd3Vr6lXR0EO67mbdRFyIZ44PcjQleznUG0OUzeKNNAdbzD-KJZEiAqj4YJfpAIX2gkxT6NwivNJgFtmjx8p8sdJd0veK_POpL_BhX7qfNuyW3cZwY-8E669mpL7-aAIwypXdzgMjYmxubsDVPs3qXzZCjV-jNNT0",
    "price": 22500.0,
    "rocket": false
   },
   {
-   "id": "cp-9823547691",
+   "id": "cp-9819250182",
    "kind": "coupang",
    "title": "2027 기분파 피부미용사 필기:최신경향핵심빈출문제+쪽집게핵심요약집",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=9823547691&itemId=29422577806&vendorItemId=96332625436&traceid=V0-153-d5f0caaf880d91aa&requestid=20261210123510289241218546&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/OJcZ6AR8viwU6NAXOIlht3ABh80aAdEmvdeYg3lTiXs4LWzM1UIW-i3jaAg6Zqfev7o1HciAnMjWMg9Q3-uxFloF82vjJKeNMt74tlQmh8-GQfAFCNGUufwDdKX2YsAbJpUimXjvwpWRrgoFcvzb2YBzWvtwnQcQriTKLm_WNqpyvLMXG9Q9iuNycmTyekRe1KRap-mLKFCKmN7eGnBIfxOl-JkY5BYme3bppXesd_GZFKNKFg92oquOGjBuA9pA2DNQwstJCYGRu0U8QhPvlB6S5cqIJXubddY3ervySENUuGEBvz9ED0vAOZGEsfOilAfMJe8NfKtn-FRNvmf8vvvBTrKomNiWR_pfwnq7c3REk1vVwsMaw_12vOzoody23NTGpybbx1988j-RT5w2ctq4TnZXVXRJaMfhoV7iw_AIHEh8y2XBSX1fVxF-dWKheht3bNGXMmWaEDJ4cjx2EhMTPmeu3k2UXamtmc4TQTaYWdBls24aDMzT_6zsyx99SVwTodSAdZh24WyNBUSA73nKehJlys6GHTVv6IpJkh4OC0gDKm7h8P67",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=9819250182&itemId=29408737920&vendorItemId=96332625436&traceid=V0-153-a1dab9f2ed621d21&requestid=20261211160110396111488545&token=31850C%7CGM&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/hfMRjwi8Bs-84LvuhQ8Xm4l8v9zEox5w3gnEF0ca9S5-4qYVVU4pM1KYxfDJzw96d0Kxy2yOrXnk-9eQluljkJFLFKAMFd28IBodCF4-8Lfcn_pCo7Fy8aII7u5wKEL8THmHvbtdBGP5daL2v70MBBKC2IJO-zc5GrmeXAyvoIj6nqEJLw7k2rQDnrIrM1OC_0tJbL4sEiioUaaQ4VmO_KwcBQ-36IOyZqmK9P5WNbhXAKqp8_0NGPeNY6jb6mZ9taGhacEVTW1BwGGoU66dpMYdsHkfe44ztAIgrFizcICcyU1H1mFX1NPtJscWFIaACJ0hYC2zXqpQMpRIRzX2Cmv7sMRKOItzrkSwhwu0xDU5Os1hmi_o2kYJYeN-ZM2skYcRJpexsL1X2aI8AlwBs4q1MklaYO9qCfh0ssb5OiNzsuv_BKNyQr-338MSdfN6z1qzwWX0P67WWKkiI-Zm3tWnLlHXaOinloWliTPE7exdxZlvjRNjjyRbGvqDkrOezWftHStLnO8HzvEKGhAb7vzCU3A_hfsdM_H5TWX1_virRK1wckU=",
    "price": 22500,
+   "rocket": false
+  },
+  {
+   "id": "cp-9833548624",
+   "kind": "coupang",
+   "title": "에듀웨이 2027 무료특강 기분파 피부미용사 필기 시험",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=9833548624&itemId=29454078322&vendorItemId=91196459219&traceid=V0-153-565dbda2dd2150b4&requestid=20261211160110396111488545&token=31850C%7CGM&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/pVVu-y3QmD0G8l5epbKMRIIAtXmsSWtwgcJoUs4yDn4XgMNdI7_vEBCsapjp22pgQdWgwbVKgPb5vRQ4gfCmsVjVbHxNi8a4ZsqxjK27X3Ig3WzxretwNYcSm_B6oJqak19lDUs66_YZiNmN2uMKUC_psmdv9ZUFl8_SplBLsfALRMLi22DybDot2jnXSW8SeTpA8452AdiMARUwuvvhuX9QcJNXozpONH-mjXG_0BYNR3sGf_NCBKsVjHo8yw3AgjqT-ni8wsNZ1unkKn5Hoh99ReIUo9k_RqQ0NEh199ONAGuy7cbZdBFmhxXnI7_xRhb3XUpRFV-XYWWbPbqjQQUsVgDnEAU9Y0ugW51YYC7suyYwf8QCnvwIPE4gBsJRWmGWknhVqCBDvghqWPCOR2gOz3dheI2MyJWPU7ZdB-kDm61ahCBqAjtpLQsYn4xDn0kvhKWVe7uEQC4t_UgYS1Nw-Lcdul6oh5bVCKZEZDJHXMS_MJpqIGA3E5tJj0auisluOojyTxffmJlD4XBOwAWWgWDGzA-gXMhqyn7RJT9k5k3qnrw=",
+   "price": 22500.0,
+   "rocket": false
+  },
+  {
+   "id": "cp-9697836168",
+   "kind": "coupang",
+   "title": "2027 1주일 완성 피부미용사 필기시험 총정리문제",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=9697836168&itemId=29008600048&vendorItemId=95952128301&traceid=V0-153-a8f07dc77ecd3a23&requestid=20261211160110396111488545&token=31850C%7CGM&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/X0qS4m_wOs0fd9tYXyH66qtr7wiM8LP8qqTN1ZhER8TnBVu8CDpU8JJkXIkvxVmdUDqVUvLhSc2Ev4aRxQJOU0EnG9FPj7Q0qqr0oa63Z3_NLNB2My7Qj3KwN05TomFc2mBWpfleSWFNJ3SJg3Hk64n49nfJa34OtvRXdAEt0sp3ps-MGHuLDC8WQQloZ3vS-r_FeQ6pTbAUXoE_t98Cn06mQ5ifX2ZFzuBeMrEUx9AOiUka9-64GecnVTcB8zKyaB9mv_G397goNxzYYpASZZkhd8CfiU5GL1KvhQ_X3-gzoewydtxcGol5lGibLwfSkAZkbt1ZPzXSy18GRHpgXXELjYn6zNpsJ78xKEJexg9N2blYKArwTK4QwrBfMpTs2NrN3eXM9C2mUDtw9Zsl_yY49k_Ba1c1QvbhKA60uJ-7E5Kq2Ju85hhfo2H1Bgdh9R0gzJjKm42afwD5BzCrhN2hO30gfAWKfz0fLUt_Wqv-0ovl3bZr0Xyr2f6s1xJmOiaQqKyLKmHUf1UBpaAQlRprgAGqPhs=",
+   "price": 18000.0,
+   "rocket": true
+  },
+  {
+   "id": "cp-9871652113",
+   "kind": "coupang",
+   "title": "박문각 2027 피부미용사 필기 10개년 기출문제집 + 유튜브 무료특강 + 최빈출 60제",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=9871652113&itemId=29572434161&vendorItemId=96273617414&traceid=V0-153-f98cb369e40328cc&requestid=20261211160110396111488545&token=31850C%7CGM&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/6478uYsFbcJA4jnl67vQEDQgzd8uHP04jo21NkPualVuJdHRuHthCk5ZZ-iF8JWjxnokV7XK4eD3JRb1jN9oLOZgCYFwzixdvXFDVsXzeurokAQD7a5oJQt2RJ3otB0_jmCfNMeyxGlbFvRUtN-qeJXPK3eAinITHD-TKC6pozsS0uMeQsE4QKZ4Ax2m9e3xkrwB9uYbxM3zYl_rhdK9MKEKUTG9ZiYBv0sYeItQmyVEvngY4ub_t3JE_GHhCqO2GVf-NDu5w2sUepN690vnz8XveRt6vRUKtBAEdkqhQ9ufjMuzvsCZriRWVHeWsTK46qdK9HyCN3bqvFMsv6FX5cytYNKPaglJnbM1xay0dFtfWLH-QeU0CHJK-M4dvpUjtHxFf5Ee33y-LHW5MCtBdXZY75JNB-nlu7BQEI0R9TkGi7CCN6U1Lam8T4aMYj1569OV-cmPEgQHj3CyKNIZr2uehys2K4Vtj9W_eXoYm2dGSzTXSPYyojRzSBHVdIoMy-t-9fvxnXnMbCj_vLMS4J5qjPxvVGdKQGow9TQbiQpfH0Beqro=",
+   "price": 16200.0,
+   "rocket": true
+  },
+  {
+   "id": "cp-9826297095",
+   "kind": "coupang",
+   "title": "2027 에듀윌 피부미용사 필기 한권합격+핵심이론 무료특강 - 본책 1권 스프링 제본",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=skinapp&pageKey=9826297095&itemId=29431162846&vendorItemId=96340950640&traceid=V0-153-687e10aee36d8f10&requestid=20261211160110396111488545&token=31850C%7CGM&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/pRqDoN5tjNKeeC_IpeJkneN5bB6jGC38J_Bine1OOkHKkqmkKt_JEUrmuMCVAO5Sm8H-ZMINPs8khJztDuhsrv-K_LKJz5ml7oM51H6TL__vd79H2aR4rFSnN0NVIZeDzQdJZPbfCJI9ok1WET7olDr6B47_z7d8qSxAK4vGjTtxOCdh-Qxl4HpfhqFF02sk_lCwQ8m691PFnfv0NaxTuR5tHwWCwFz-vUPnvE49AmgacROSFNQcHmTEGXf2Lz3sZbU-eSdwf2aCrZM3ISL91OQpF4K76eQAvQ1TLDsLyO8hRGoPQixJVsJkIlaUkLRLQqlWJmD9H1pDvBKNCs6kpIouvUERXLb5yQHMRIMoE6IcC55d1Lj9pIaqkaTATMk0xMU0iUoNwiQQaEuBT3f6KELIyO--yTIsBus9jg-L1TL7oDk-pSyuA8uliWNNAzLBYOlL_cUuBAqSQjY8-RfSejig-d-2g0lb6OtL_XrBYQWrJ9gLypvdVGFi6mJrPovT2jrKjBH0XYcDNeGOganfoR4UaQe_IkwvA9Z7kKo5mx40p8DfVVrFDg==",
+   "price": 24900.0,
    "rocket": false
   }
  ],
