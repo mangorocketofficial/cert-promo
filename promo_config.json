@@ -2,6 +2,7 @@
   "_comment": "종목별 쿠팡 검색어와 채널(subId), 공통·종목별 자체 배너. build_promo.py가 읽는다.",
   "coupang_limit": 6,
   "certs": {
+    "barber":     { "sub_id": "barberapp", "keywords": ["이용사 필기"] },
     "forklift":   { "sub_id": "forkliftapp",  "keywords": ["지게차운전기능사 필기"] },
     "excavator":  { "sub_id": "excavatorapp", "keywords": ["굴착기운전기능사 필기"] },
     "nail":       { "sub_id": "nailapp",      "keywords": ["미용사 네일 필기"] },
