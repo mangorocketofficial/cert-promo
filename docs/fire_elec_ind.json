@@ -1,41 +1,32 @@
 {
  "version": 1,
- "generated": "2026-12-11T07:01:02+00:00",
- "coupang_updated": "2026-12-11T07:01:02+00:00",
+ "generated": "2026-12-13T08:35:01+00:00",
+ "coupang_updated": "2026-12-13T08:35:01+00:00",
  "coupang": [
-  {
-   "id": "cp-9827746855",
-   "kind": "coupang",
-   "title": "2027 본문 + 10개년 기출문제 소방설비산업기사 필기 전기3",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9827746855&itemId=29435880517&vendorItemId=96333083325&traceid=V0-153-ebce8f60760cf0c6&requestid=20261211160105949070481454&token=31850C%7CGM&pt=0&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/xZXQKmgBRUj9LvGDxe7ETEtF7lD1We_AcfTMW4r6-vppQCzeJmh7cr8PxvfWFUCOyfWpUXO1mAt7RPtEpUkdPzOqL6nFNSRq95uNqxf1aKSDVVb8SmWYTp-62mMUmpyQo5ofO9cnL56UvHSZ8Nu6EaKibSfuUkIOa3RVhPWBOn2--IULk9RDRYMcw1wux39Qk7l3IGQ04pGKvPpGKLhvXTPMHip_C3HwXMtbZv6ujrC8lkfhu1M8l0PQy3adsw8XngD1nYQxeckX50lG_nAq_oyR_eji4GI1pnwRykxA-zdTUwibrsY8WVNCqEHfV4A06vfmDnQ9qSxiRydD8FlLcCEAzzeeMrsCiTGEyOr7SEw4i9f2P5OKdg0edNWHYUMAa26b91Emz4i_tt0Wz4FxB85CN-AC-7VO2nBbhsPuUzFQzI_XVZXbgzlWUERb82dBZ_boKXjzZ9rjkhAYwWj7QupCerxZoLWp3op6gzToilWzB45DR8lHN_BZZi-pJNEGdUVsacAR5IrK3CS9N32rmEZsx_gsChE6aBRN1qoBAC2AOB7laSHBdInRo940",
-   "price": 41400,
-   "rocket": false
-  },
-  {
-   "id": "cp-9828011814",
-   "kind": "coupang",
-   "title": "2027 찐 소방설비산업기사 전기 3-7 필기 성안당 [스프링분철 3권-기억법/과년도(2권)]",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9828011814&itemId=29436726986&vendorItemId=94274185144&traceid=V0-153-36755fb0d8083f9e&requestid=20261211160105949070481454&token=31850C%7CGM&pt=0&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/oZ2ScGW8KX8v216toez6oNnpoXTZZxKNnrJiBvlXqDJJMZOSJFHtAreK17X-Cpn6__JP3lAHc_iv7L4a68l7_GcH7S4Ht8hfrx529AtDX5gdFr1GRznOn_9_AM4FTpidN9Qh3DXkcRwZb1y8hdusGpIPpL_r-N-6jxCNUNNpv0WN8zMBtP9zNW41lbogsyfevv1duVJKKYuT1gynrvF3yeDwl2tUHf1jbqa_vSbJ_XscnVUVNwR-ykEfoYdLzzAK6-Xq1k7n5qmZ43iaUxrsg_MGQTzggSKeAZLMCoflQa3d8Lvr6JY0pLmMw290mOQGK4XONSEO2A817lDeOL4H0Y4nA5-wzaNeqFu0aJrdodMIn-FjtDz6QhdJoJ3U5p7mw4Kqk5UoHaBtrXH9Iw4hXuiNy_B5PO_l4Tps-xYsH-d8-b4anJQhgpklfPNsDoL1bNwHQZygxSdpdHka0lp55PSWnOfWM7BqAgJAg2bzQ31bPm39L-wiHfnGaTNu4UFg0mrtBtvsD2vvhyIxTYKexAu4ub9fljs1ol37Ex6kQk42WQR0-mCXCPx4KDeFnw==",
-   "price": 35050,
-   "rocket": false
-  },
   {
    "id": "cp-9830696840",
    "kind": "coupang",
    "title": "2027 7개년 기출문제 연도별 소방설비산업기사 필기 전기3-7",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9830696840&itemId=29444957076&vendorItemId=96354354364&traceid=V0-153-8ba39f236d90451f&requestid=20261211160105949070481454&token=31850C%7CGM&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/BrSlcLMFOMxYRplfBqPgOkwmqVKX0C5H6qQx_bAUMVmBl1btEJyZh6ks3P-Bp8EcyeCzewsFboLttYn9YgjUUKUQ7ifbQiTaLVdL9nNbbmpbbYmb_NQphLFfhLUP79NFWfd_xNdL0sf-uCeRcK7g0giXErm3-6BqNXKpdcUw_qT6xg-UPgmsFMjBZD3WndZu1qKuvuNeuyGt0i3hFTiR6U96xsC0o0uyV_fiQ2c81Z9CAmO4-p5vhNDH6_dGww6VPALy5LwJ8AtF8sbIDV8_HgCQtNBf3NxGyHnGeqMnra20uauvtdwQyQd1Q5wsodZGqxZhu0tZWjkL3BOmeY0KhDp8W3keaLzTUPfwgGyPYxBlN0fkqWFhNWxGqSsITKfjMjnP7dhyOrxsoqvr_AAryx2xfYs4pdKns8BJxrHni0qSYdxL3SuauKPDzsTRSFuxbBxJstIW4QuZwYNyWL9h-Fpw6vSTUhwgda5cxaL1vdrHgkoiDMpVqeFOXiF8J5Cgvs275YvNw37MADYJyz0mHcRLMq6TGqpbJfBUHSA=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9830696840&itemId=29444957076&vendorItemId=96354354364&traceid=V0-153-8ba39f236d90451f&requestid=20261213173506803088561519&token=31850C%7CGM&pt=0&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/2Rg0UZVdobJ2FLuJ2WPe4YFRg4YAkBY3sweVlCBDEd4UOjkG2Gne-WvWdZQj1Mkoo-DQPlkSupYYeyVPPcAkPzXsgccF8KduopR6DSKjX_Q5QVzfuXYqg5ZW9JwgM-geqNU5IO_1IOzHIK_i_tvlOX0uItffnr8FkcVxDd1vckgUTqHDf1LBtFTSUVT_bvDlhHijFd_ldzt49g8uw-lYuzrq7ypPtrGyluUw_0z-7Ed25P9XbueYyPcW_Y0LxymRmWyibIhsS5qmdDYzjAKzf0sYQl7RlMl1z7Pr8Ab6sL0ogGRC17R5iw8tOUjmaohrNpQJ2T3shKKHSx3KQWZ-Lynz4baIDEltZaupfkWXFfNrkpvex9STeoCqKbOkAw1dOr4mFzvK4kpVpCrDTsrF4uvBtQkaVanyb6nCRwn0oP8LdQBqzRqytxhuy-tIX03UgWe3ckGxrHZx3ffh3VcyB-mAfh0Y9nrhBH7fdsFiU--cncl4-WU2QAqY0DI4XYjo0TtWh0qz0VvRBLPubXtBaYVNT3EDNEuxfyXGhnFv",
    "price": 29500,
    "rocket": true
+  },
+  {
+   "id": "cp-9827746855",
+   "kind": "coupang",
+   "title": "2027 본문 + 10개년 기출문제 소방설비산업기사 필기 전기3",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9827746855&itemId=29435880517&vendorItemId=96333083325&traceid=V0-153-ebce8f60760cf0c6&requestid=20261213173506803088561519&token=31850C%7CGM&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/pDQTTXEqIjR_GBKJpKCRjk0VNug1GLSJm4yD-M9f0O5h1mHqLMaWmvOyz1As7CteXFufK9g2sBnJmkJttn2c6DABR4dqFqQP0KPRTpDtGzjPMWJooDsEI05m_7rgJVKq5sg01Wmcza-XHUnNJ3MFf4-YOcZNlbt0SXqRCbvTl0uyGr4NPEa5tTVm4pLZpiEerstbc__B4ipb3maQF1UTNq6CmEQ7K43DSWFrunFScvPvyibxdcA1lYvOCBI9PvGQy14RXxR9xSpQhhW5rin6l3QDYNZLNGgxFYYPKFjOAuNqCX0OvHMHHG4bG_glogmQbmynuEKcEl7K33dUzxP6l_NXOC9J-ZkOkFMLkyGq93EpUCkyFi9VxjLg4UcFn6Goss8DUII-aiknUHZZU2pK_1xdKH3RkJaKoJZGKzzLQoCsaNI2fBH6cFykPZDUo3Uk9GqB4iAX9V-2Jj05piYuZykB2KDBNz9mL4WEe-TjeBBBI43e4znJ2O__-iSfAu1vLPh-aahywIsPpKOsOIMmxru4JOb5nf2WEp6tpZpHbuF6JaDzSBmTCAX98pBsIw==",
+   "price": 41400,
+   "rocket": false
   },
   {
    "id": "cp-9825765586",
    "kind": "coupang",
    "title": "2027 7개년 기출문제 연도별 소방설비산업기사 필기 전기3-7:초스피드 기억법+7개년 과년도",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9825765586&itemId=29429479396&vendorItemId=96341194331&traceid=V0-153-d22d99db024b4f74&requestid=20261211160105949070481454&token=31850C%7CGM&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/QlGysI5xytmU7xi3Qumele1o8UulsUo6AGzNjLz6JcNZjcd-cYwtzivXLLzTqbvroz5nS0Cy0zIsbZ2gyUNm-Q9s7qv-b_D-eaI29C0QR_Z8vYFBGgl650dRgCcbw1N15sayAXIz0uudu_LktXbyzjCopqhQ4M9a2Se36afa8u41MpBjorcAst6TRqrrY4s0RK1IxrQEV6_QyiHztvS0oYe9NMs2I4hvlxifab0bvBGOj8m05iXvGb2jhiWTmniBEAJMlWf3EGlFefNGdJ3sDJcdL9jxxn0FmaD_tAvJvN1wvT6wyTZHD-k_JMLXlWXOezdT6fR1L1qV6VXUkCGGW3hebPYzpa3sZVNXbWH9vYKvM8aj4RjJEIfnMXGqTEs51O2Ul6xlr4cGZlFQs7k2HnDEIr4v2rAEtRpHjF1uPs4Pw9HJo3tTbEVqsSy8CRgAp9MltzSwzMbTuqI1SlxBg1AElgGb1DoVRsDGzUb9QMP1MnddaMI2_ZsyJF9TKnLk4ugkFEorJMm8o3oKzrcyfTYie2QBNXsBJHPiwVWRquQePJU0rvD8dDd9DFGu",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9825765586&itemId=29429479396&vendorItemId=96341194331&traceid=V0-153-d22d99db024b4f74&requestid=20261213173506803088561519&token=31850C%7CGM&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/TKzpDgeOOQZHTRGdTM9EsAXeoDfsJebTmtkdbPUBeH5aAMzzM07T0eNKfRmTJ714fXG6aSJ9TseAd4LyibUWeBqd-xEc5BYacU-hM79OO5_N-0KIta5ew9f1hibaiH-FGsFsoVcABagVwuv7ZVralobCsdS-cCQ09ke3To-33H6AQd8e7vX8-OTbwbm3riA3Py9wvw_VeP9Gi7b595SrS5vOYv52EcL9K8kzMIu7YAtOAFLJ-Tq7rhgyS8r74q0gepDT2_Wje_hHGRWYncCx4MUd_8_iuYANaFDD2ggoM7mjCwdhjAHEV-fdh3RL8O3I7sBw1Nap7zkSS6DHVjkqxW0k52WQIwnAVtpbmkelYbZOv1q4BMzdY7re0rxg-OOqkSVbJTDHARoknWg8zQsEzfDZmEYW-_iQnhhiRSRO0In6NV1BA69NrJnYGqKI6dcMbZzsNacwVAn9cx9K2hw3D3V8yJ0kutuyGHM9HqQDVVtWw7uYLninTbjMI8eWMLj-O_HHgM7hi9Vgz16r87MuOtaWpTNW-YrkfFRA_fx_Va734qmCrIGXfBbLgAy40g==",
    "price": 26550,
    "rocket": false
   },
@@ -43,8 +34,8 @@
    "id": "cp-9223662101",
    "kind": "coupang",
    "title": "2026 소방설비산업기사 필기 전기 3",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9223662101&itemId=27258869755&vendorItemId=94252594246&traceid=V0-153-80256817c5719cae&requestid=20261211160105949070481454&token=31850C%7CGM&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/sJyFy2tjcJ7nlkJbsNxonex_geJPEGtJguwWvUMzmHsz7nwkKIY9hj51phI5-ek-mjyVaTj3cdO1MeXZ4-qckVBXCWFiVmCmoiufOhtdKfZzY8UvZ_FEjLm2UGIf9qWqULOgn6p1YglM5WZNCa_8uzcPFvvEcZ56TJlR0THOciW83bwA2JsYJ86N42ovKtuQApaZp0ExfqN02AQxKQkiV_F9ceitXeIgzrYInYy9bVU2Nj3hvFgnj3pj5rbnGo2lhi-lSYSdrInbNwnwR6Rd4w_EURQpeILTQK_JVjogP9u01N6eOQ8tdqNDcLWSP-LDF1jc7zI0I320-t8tHJWHqhx-hXmXcYc_lLKPNv9_bm72szmthR9GNVfoCwm2wo8F8cD2umD_DfOxhtA0tr0rUZC4SUCPm8Xu03DZMcDWwbfLq5dyfHLTQs-dtyxAIcKi6Fnyy0_WJ2BWH68_SBUCk2BQ4cql88shHip36EqhwU41UJNYedOYbkkv-8jAoPJAlTm1YjD2Wc-lkHMDmLNevaxRUA6ZhJiKo1N18-s=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9223662101&itemId=27258869755&vendorItemId=94252594246&traceid=V0-153-80256817c5719cae&requestid=20261213173506803088561519&token=31850C%7CGM&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/AOb-1PLtZ3XjJa5MAG6FmrD7xILLNpJTmic6giE0pxCfdC1PgpYZ5k_h0nEeE9uU70Ys6OfSzxpZyeX53ePY9QG-2Dbk7GzwmdI4vIF4WqxPKnwjANcEY5xoiRsIfUyrshBY_lo3pX3tBEAx9za3sX79iVpLkVFsV5RQoHfgeTebubvim30NyRL3fwJ8V1aaU2sQhl3-jGPEysDH-wMdbRdXWDNsceDi2QcHtOliVIDjzT4i4-jrlaE9WZ5Zi2lcjJPHkjr3-EhBscxfqprpn68frnltyJNXDvx7ileeMV9ddvhS0vrIZmxdHGk_oTGxHsHHRko5EF2yQKQsRQUGmaLjsvq36hUixyI3wxyxS8H7aORgGkgfcwNKkc_p1ISIIkl6DPDe-aMbKkh8nVleGmpWzk_8rbq8b65H1USn9gNAwdjm_rOrENKYynh5bbjeTI6cwPYoKo-bJNezOAsObgx5ZviePh7Rrs3MCuxmyspK2ftbJV8dZc5egIrqbg1jz5FxSxiH8tK0DPpEbo3xuQWgTL--sEjbVgm6io1b",
    "price": 41400,
    "rocket": true
   },
@@ -52,9 +43,18 @@
    "id": "cp-9221762593",
    "kind": "coupang",
    "title": "2026 7개년 과년도 소방설비산업기사 필기 전기3-7",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9221762593&itemId=27251066208&vendorItemId=96362171536&traceid=V0-153-de1593ee1130f8df&requestid=20261211160105949070481454&token=31850C%7CGM&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/0JG35hJMJ-llp0PN0Kxz9KJtrwlCJdRBce2BqvMXKY5YlSpF5A_Bipbq6LkP8wECgDxnDdRIqZ21ug2Ax9STY3Q--b5n2tenGFDYwl6ZzRyeLvWHnIcxpQJaaM6saE9cCDqCDAMkdNT5Co0UoV9hhmvmhm_AW4afmKnAfuZVFkLjA8FaP0jjF5qL9eKaVqOL6bwc9hxypKN3Blo1Byhr-gLd6HW5dX3qS5-xjzdLzidB6U7zsSpK8a8-5asorti4hk8v5JO8T-eJyfNg4ShgH55LMTZnfozmJzRD4vL3FYGxFwg392bq1aEUlBcdKAsRrfi-617CQde599sY_OG3LWEzDbyiZsEzLlGW02j8U6awwo96NP9Ox9W66ZGXzNX4lou__jm12buus5AgamquLN7RPElNMwWPGcTELR9gFyLTSRkdcEMvMcbQCkKjWSOVVZP2WMucvWpbcY20BLDLRdr-pjm_NKg7tfWz3aZlrs_k7fPfzy9tC5rM8E64I3OxB-MWo3G-U-0zvuuFM-hmvpc0spSFgXVQIPTWfsDjbSnWR5RfqHtWU-SefOpSCgY=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9221762593&itemId=27251066208&vendorItemId=96362171536&traceid=V0-153-de1593ee1130f8df&requestid=20261213173506803088561519&token=31850C%7CGM&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/wAMk1JwBC6LIgLBcwOob1k-nilYGvAQXnW0So58EwUFxUWoHxmp6gANBilCNDlax9FGUdAI873Xp0ifJkw6O6-pYBTxznXGffq0PwEsWDoYMxBTqmUNIYbIbDXJbxCKHxMs_iEC22Gb1g1_bO-YTNFbJAB6BatM68h2kZxY2txaGcHwc-XCAbQpb819QdC_qiAtBO9zvR5bNeIMEbv2tew4xZ6-DW9OcETSqUyOGX2eLq7rq-fp8yuYnSSmXzJ2ljMl-cZPQdPunuX6z4b_MNZ1cXmJJUZgxRtOOpEo3OnUHDfYlish9KHOtYDmKrNPG4DoDgT4jCbxy1bbA_mDAWjz7N9-Cl01VvVUgk2YYVW2OWGDYtrNO9jbdB8M5M8WYpLs4tQIqOHLTgR8BDs-Zje2G7shtxsMEE0ux5FZeDw3ZrmbwDoMpGuugvXWPgpmbkj5Gv54sczMSBzyf5CnGUKtipfluQio8dd3B80Czf3NYkSNzeL97uBwNQune-jkrxbI5SmJxuwgENL0WyPCUWJ9ngwYYTJ1lmgHi27qKZQ-NU7K7127yhl_jCuLeyA==",
    "price": 36800,
+   "rocket": false
+  },
+  {
+   "id": "cp-9828011814",
+   "kind": "coupang",
+   "title": "2027 찐 소방설비산업기사 전기 3-7 필기 성안당 [스프링분철 3권-기억법/과년도(2권)]",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireelecindapp&pageKey=9828011814&itemId=29436726986&vendorItemId=94274185144&traceid=V0-153-36755fb0d8083f9e&requestid=20261213173506803088561519&token=31850C%7CGM&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/oDI_g8oECnHtkzsIoK76_-fZSXaEyd8cJn0COanxaO7al_zFn_CddXQP43-pP3gmztu1IgVUvCBO8_2NLlcDJVbfJJUS08hny8wHqKoWUYV_V4qVBZ-ZI7Eo1md0pNXCKHjATryTuUOVQErWyoJyHTlmRmvwxBl6Rn1nj1AnIwSZliS7yiMLWdXXXUg02Aorvwk_BYDNtI8bosOrYuPIV1h627FIdIkfnrvROYq6WfN2kuDRt1hRNR3hX7AjRYXTB2u72sGMP4SbCKu_Te2szg7dorkzXJ9vsSgrHI3cE_-rEyDlg70Cf26Jo7aArxZJfTkL5S5i5nIGDjFLfFOKbZPLETEBnIgZiW6fmErc3A8-0jd9vldR2XuRBO0WMSLmjquMJfk4F5kF98utUlljOCwKFzqN242PYm2dBsb-mM3l1NHuYNvoh24gciUjeuUlov4pvSsHlZtHadi7FWOjig_tpZ82oTcX0iit7j1mfDLxDaFeQYIYq9DDmDttMmU37gwsIbE4mrE543Nd5JNARbB3cPD1MWuIXYX1mty9-nPpWA7PO1RB6qQruxzsZLw=",
+   "price": 35050,
    "rocket": false
   }
  ],
