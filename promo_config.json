@@ -35,7 +35,8 @@
     "elevator": { "sub_id": "elevatorapp", "keywords": ["승강기기능사 필기"] },
     "energy": { "sub_id": "energyapp", "keywords": ["에너지관리기능사 필기"] },
     "fire_intro": {"sub_id": "fireintroapp", "keywords": ["소방공무원 소방학개론 소방관계법규 기본서"]},
-    "graphics": {"sub_id": "graphicsapp", "keywords": ["컴퓨터그래픽기능사 필기"]}
+    "graphics": {"sub_id": "graphicsapp", "keywords": ["컴퓨터그래픽기능사 필기"]},
+    "fire_mgr": {"sub_id": "firemgrapp", "keywords": ["소방시설관리사 1차"]}
   },
   "house": [
     {
