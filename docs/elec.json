@@ -1,59 +1,59 @@
 {
  "version": 1,
- "generated": "2026-12-15T16:45:17+00:00",
- "coupang_updated": "2026-12-15T16:45:17+00:00",
+ "generated": "2026-12-17T07:13:56+00:00",
+ "coupang_updated": "2026-12-17T07:13:56+00:00",
  "coupang": [
   {
-   "id": "cp-9802923304",
+   "id": "cp-9513822607",
    "kind": "coupang",
-   "title": "2027 에듀윌 전기기능사 필기 한권끝장 핵심이론+8개년 기출, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9802923304&itemId=29354650136&vendorItemId=96269507704&traceid=V0-153-cff5795fe528de49&clickBeacon=ebb45680-f8a6-11f1-b566-f62a260d28f9%7E3&requestid=20261216014522712323620108&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/NIjiKyU0PVMdUbw5NN17LjWUrTAkIDm7Ou2VEb1eAmhfOLWfhSlp-K7biQ-1fxkkN5y_Cls-0usnl7cTzKhw6Pf8eX25z3klSVLfTf6I5X9EekIxyyGno7oSahBxt1JTDGfYhueDejrxbiJON7srd9xzy250KA_CnAnHa0Nawgss9cciqL3LXTKadMwxQmG98EopdmJqf9zOuS-2eUokwi9OvNhq2Q15xdJbVMsG4mNozH9ZxjU_8UMqIBYEDKFzhOpCDGxZFqUXsR13x9qagzKihPDNiyyF9wTHtQFqiBo-mdM_AsvfIdxWBzUlTecucBwAYaOmSvg7T7LBrHOiT5fjnHNr53Vxur2tgR3KcGIY9SEzjQ-OtLG5mfFUl14LhZhyiw7L6AWulvDgVGmAP4OvHLdUNav3WGmae1FsujL5TYeZhufTZXWsA8Qt5eYWTu_9CJs11X3I5lpiO5eMqlPunyu29AwN9nEu9cf_t4SSEQIFx4tjX8qRKr_17l2nCwabTu3eEUfAUVsxjtQ=",
-   "price": 25200,
-   "rocket": true
-  },
-  {
-   "id": "cp-9850964778",
-   "kind": "coupang",
-   "title": "시대고시기획 2027 무료특강 현직교사 전기기능사 필기 실기한권합격",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9850964778&itemId=29507409220&vendorItemId=92057926123&traceid=V0-153-8cd74c017d9c0f0c&clickBeacon=ebb45680-f8a6-11f1-9ac9-1d8e88ed6041%7E3&requestid=20261216014522712323620108&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/5fMJsrf3ps2NB60C5fEUeKUllGOfSqjC-oCaSXTETHsHJewYqPmJXC9NXZZD6yO2s-fnlx0wFNMEjO8Amht_yIM8u2-ZcRG41F1C1fPxgaRbshQNUq7reDId6QKnJlITrXM3cxKNDocG4Ns0X2Foq2rwlF2W1sx4HBn6zzixn91rVEV2qYyBg-5sF7vwDm-hNX3h3aFgza1JHUOa6-7dUpduCnm_yFEovBZF_YeTWk9CsqV0BAv4PMll3xJIbOcypl2TD0RKGM_f-9XeBsfxau73Uf_9vtB2v2mnZck6UPtaEFk77V2thykdOP2mIWH7Apq5Ki7guK47VHwxjxapOw3zcTnAXmU32ef-CMuA-qsQv8tYOFf47YMbYpgqNgxU0lCCi72DbUqT6pxIQCcsf4rVGdnJCEP-jLGkYffHpGhKDwIjw4kDq84vB0Rxvq8HQkxlHvYM9hj01kd29KMj5n35n36yH8EYffU9Ay7iAOpJ-TiAmcvyZsNUNoTxRzIfI7ik420qV0CDi9Tlebr8ychgrx-7UomTrms-5xy-",
+   "title": "2026 이기적 전기기능사 필기 + 실기 올인원 세트, 영진닷컴",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9513822607&itemId=29035217479&vendorItemId=95320948078&traceid=V0-153-c697ed0e2b85778e&clickBeacon=6edf9a40-f9e9-11f1-a903-371bf62f8bde%7E3&requestid=20261217161400757110562429&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/GAkODsCjzYaGkRUPGChDHpaKmZ_V6UDyBov_AokgAULDe03H6GB8BmlMxrtHLNDLFfyPmQnigYxkW68xQ2hheANV_fFGbuVbmc_a9r2CGJxabb3iJ4g6Qxl90SnRLmEqFoZYo8XK6BvCekcY7msbYggyMMUH8RkYmJXqHLLBjFz3vBPlOV-VvOTwjeex-NNdT7lNuetTUwYr7N-X4O0owXNnSPHEJ5kCxe_oMTgM73sRt13IQTwiqTcQWOaAVYtlkgY1Oj8bH_7me265ab8Vx0djkElIUU-Lda2aWW-F40ig93IV6iJSNJlYNbo2nqoBgz0FdyOJ6hlqrBhrwC9viIL-pgUG-7jw4vDIfkjPvitC_Slit6PXRNz9zxbc9stCQ-1Wc3teUQ5um_TFJTMjedjsgMQrLhL7LGpCPG98ZIpxqlhzj6B3l6LCMlgRm9oJLQgbhwCnuMLJkBaqqrExJPj6LG5HsBmLQa4wUA3b5arJsoLMQreJ9LFBC2zx-evjRQUKgk9T0SnE2WoYsizDk3mxdbvnraSoWZWUdZI0O8M=",
    "price": 25200,
    "rocket": false
   },
   {
-   "id": "cp-9692205312",
+   "id": "cp-9876678344",
    "kind": "coupang",
-   "title": "2027 에듀윌 전기기능사 실기 한권끝장 + 무료특강, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9692205312&itemId=28988498173&vendorItemId=95917552499&traceid=V0-153-d69935abfc96e69b&clickBeacon=ebb45680-f8a6-11f1-98cc-9b39a29906ff%7E3&requestid=20261216014522712323620108&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/iYTlLbWqUYCUHusTib2PJbv4SoIobFNM6KYP6rdO4IA8Ww_XJg1oKrbIapjq2PKhhSf4SMLR2P0-cWN9YThzgldDPOmK10OXh07myFBLvsO9EYr1-kG039cYRtbWA3Byg-2KtncAkznb5I4NFxz8XcvJYwBU2UMaUn-YRqQvcyAZfkE6uGwUHISv86JMZFr3HfxAvMSQ9Y4Z0B-19Bj9JXrWY1rcYVlDY-PQ5gjtwQPsHsV6BkkEerADHPxvwehFx6cIDZD5GBH9UrdV-XYba454eu_IMGo314-3CpzQ4KAmVXRYQQbtgt93H_nbf9j8i4febn4pfXb4Mg1m3yNQpTOjHMMlO2fT8tWrJDm3_UwATLwe6WlzMzMRMzYZJmF_59e9TQJ2j9GnAe-DI2to7w2mwPElQCvI7HRmy_Ad0AHq5lhYtKtzYhyxhI1MLyok8H_l9VGcaeiEXXCygBv0IFjmeX1Z3MCcz9d_SXpExjk_oFz1Cm8vOwf3buKFdnkDzWuvBxh96NT16FypZbko",
-   "price": 28800,
-   "rocket": true
+   "title": "시대고시기획 2027 무료특강 유선배 전기기능사 필기 합격노트책",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9876678344&itemId=29590488459&vendorItemId=95220644910&traceid=V0-153-1be958e2ce6321d9&clickBeacon=6edf9a40-f9e9-11f1-9670-dc81941270f0%7E3&requestid=20261217161400757110562429&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/GsBuv_6VTKppk4RFGrX8a0xUFicuugCeK_Z5N2JD5E2nfSAiTYlRJ1BZQvzIDO3cCzbvFSEM_kfApIDinFeUZ9ciELLHMAq5KwWUDd0vZpN2RVZhl2K_SmL-PGf8LHV348CUr49S4tb7Mbw-wcf345qzxT_HFFnyysbw5lEP8MWj6mlUmOCemDqK1bIXSzdyJgc5uDLaFl_YC4T40pk5FhZIeGEcrnRDznXDrOkJyz9QANTnMp_iM7eVZrLoSwDVmTXF8GE3rnR31_LYOwGsVxbJBAqtHU5HaN6QufhTewbkWGpJVzseCebbSuYLOCh5mJI9CEn9DQ9FydMettEP-5zYzfIsJNbFr2uClIkQGIz4mxXQbqjA2MzNiu0InUKjSOVSdGzhoKV3R5LafVXSOQN6ewfs4Bw5PPW4GqQBITOI3XqPBModMJfRF4GP7hIR9Vs01sQCjU-7cc8lZCiHH8WKjmlWdFVi6gJeVKQb25s_SofRyrAk1VdUrkVsAt1rMChEElH0coEpldsNK8SveU44UlBeEDVcodu5OXxcM5Y=",
+   "price": 27000,
+   "rocket": false
   },
   {
-   "id": "cp-9814948248",
+   "id": "cp-9801026840",
    "kind": "coupang",
-   "title": "에듀윌 2027 전기기능사 필기 한권끝장(초보수학 빈출포인트) + 모의고사 + 선행학습노트",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9814948248&itemId=29395187493&vendorItemId=96279295559&traceid=V0-153-0f39a10afea4a253&requestid=20261216014522712323620108&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/Sy2t9wzofVAXYmOcS1mLrPUDaBbY3qDBW8dHE4C8zC_DCU3Cyjpj02VMjkvX2wgzjk24aN9mEQXom62QuwwIgKDtZ4SL_jgKQ6dg6cV5DxyhNDLdWunmictq2vLUXaBK36GGttBmQq-B2D0v3JkzUx_BCO-QbgGQDBGeMQs8FvZLzd8r5bjgGdJ517czSYODz0xxIDarA1sXPHl-lDZRvLTIJKMCGMHbDwX0oq1CBirsJHIyH2eRB1PtcAQ4YW7lYRLvpiC3j2hJzO0lxjyzVRyIMdKze-luv_mohuqrYVMuZUm1cQ2rhBCF8-GUdY6uCt8LgbF0gtTNyd-0j8wPITD0IIZFSaKiVVXSDrHHefQmKM-7cA6FKV9XTt74JZrtry_f4vrdPQcwExDKrjhzCH3uShxQW81l-KLljQ13DUP1GOlrbfjVdML39xSiK4QPMF3dvE3wq8jyqqrzubA_Vk77ECvr1cOAPYQWAhGNf4sMtKMFP007SyR6ODeuJBSMShnqtbUSBsaBjrkIhr4A-lcTNkDFBh5eevCTE6tdHhjPflPXxKTL8Un_Rg==",
+   "title": "대광서림 2027 전기기능사 필기 핵심이론 기출문제 책",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9801026840&itemId=29348388522&vendorItemId=95479377609&traceid=V0-153-890f52cb3b9932f1&clickBeacon=6edfc150-f9e9-11f1-871d-f17d985d15b2%7E3&requestid=20261217161400757110562429&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/GUtMZttlC_p5tBfkGf9qUfUo9GKnPibDhClVqFLI1NZwhqeHoX9-n0Od5eliKYD2mhOEJsU09xoEfCHoxUiQMdvdCk4EA6-Wfigjiz_mopQDApTkh528YxWL7iVdwU1Vz725EpSmWirAIWXbj3sftOECMwD_a8ds8C863zxYChb7BMZECNXs7Qb60uxWx4yZwxw4Kp5feMgSGcLFZsAThJ1ngV4DCRcdTA-sa6BBt9Gi65on4DilBY0Ggl7yHUJfiquEnuHYkCoHZpSFi1dv0aM70Fq1sXhfQE2wKbSmn989eJuEpBMGS6eagRPekdJ9gNrquXzexdqSjU28jl6nUcjpR814MMoIWpD39FkSCfSqe94dC4ZdbroKIL4o3vlEmuJzZXHwQmy2kuqKDWqn3sF_VvxxonOIC7ld4Z-t2M7EI6drpA12r7bxrd-CluqsrIGR2KdnNJJflSI6_0UvWOEz6JrsVIOCWr1J0DLi1eFbnHwN_HgY63H_AnMI2gJRsQxmL7JeH5W05gY8SZTEyL2hkF46ec6ab_ESmXOo",
    "price": 25200,
-   "rocket": true
+   "rocket": false
   },
   {
    "id": "cp-9797719075",
    "kind": "coupang",
    "title": "2027 속전속결 전기기능사 필기 이론",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9797719075&itemId=29337490380&vendorItemId=96251078559&traceid=V0-153-7019141c66732f01&requestid=20261216014522712323620108&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/hSWjkwU2LaKTTlKTha___GAffxUa3QslR_PkMjkOC7ad29HMQlqpvAkitGBO542G512urn6kkQCPsEVW_M0nmdqMmukrQmw88qSStKhzhSD4mT1oWlk5IwOwKJIDrd-B6kEpc69q-nSsKqpZ7oGRvpw9NY3rk6mLs1hXUXMR1ZSHCjVEWZ8ZknlRxejzi7S1d81aoOnVFxYbsZt3DkeUk-AuWzI2Cw16IxLIYqMX6DWRO5HsPg3qwOX7bACY-JQCjfFopDZSs2DLgWFQ2SJVEZUVlGCt3UWtQsBfrnTNeupsn5SQsPi5NoI-I8quyRPXBOLNYeOUc_Y-WZrQ3hcUW_lT2GAWdtI3X-OzeMh6yR3dIlGgibHuB2Q6tPnArPa6fOw1111A6qXc7J_ctwEkGrPHrcaEC3Zii1gI3gTFF5qCctxBnHu3MfTVKv0IZ72L_utOY9emdMzx9zYN3YyEOzi2Od_deRWo_2cX0QFWKZqpQXmBM0VbfWNAZTu3Fw_dwoulPp9SaHzXjGPNDYb0VItPakIp8QNZXqOSTf_1WmX_83jv_6npPw0=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9797719075&itemId=29337490380&vendorItemId=96251078559&traceid=V0-153-7019141c66732f01&requestid=20261217161400757110562429&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/GDxVKM_aLFvZdkPrGD47u0wzvUQ3TM0KK48LdAoDhaG2nv-1quVE5bMklehJpmeqmj8gUxJpShzBbS3skmV8HMWjPsxiozExpOEAhBKize3OipMqAyvihnL9jmLJDIVcCFfnsjCcznSqWTLUH1KgZQF6w4e3OmM12EhuKNAeOAnMROJjtlzfCerfhTEDsghI44QiGo8_zBidzQ0-24wiEAOZPi3jY8diuwp6SLFHHkh3GaHoXZ8LP8RLA_Q8Ds1xaK4rAiO-krjZUWeLZRR9ryP-iRlzhLxW7LSN0smdaKLsBt1xL-RSrMKDsrHcqfO7AqJ9l0ydx3AFODiOqQrha7dwLgY0jt7a4WDu_GL9AhvFzRjzMhu2_bZj4JmNMesrRCPu7hZTpyRcSTTo51wY9aDcSa5EX2yzetrZcZevE5o8QEK9o74vGcRwfDjZMsMrXemACLgnaRz8CkRCLXCLk8K3KfrOYMiaDrgJ1xxlp62jZVIASuLk5zQ7JaNVsBY4Gu2IReHnAn7wa3RGpkhm_U7Cfz64YuVsLf9OUFs0_BejnOTU17m52s58KQ==",
    "price": 32310,
    "rocket": false
+  },
+  {
+   "id": "cp-9802923304",
+   "kind": "coupang",
+   "title": "2027 에듀윌 전기기능사 필기 한권끝장 핵심이론+8개년 기출",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9802923304&itemId=29354650136&vendorItemId=96269507704&traceid=V0-153-cff5795fe528de49&requestid=20261217161400757110562429&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/vMRBpc0xKaRZbll3vEBrYR81WeRuPl3LZsk_1N2t0IZTSTylbRZT048Pquw_syI47lfpBmRxN25DO3_9OOewWMz_X61rVCwl3WK3BN8M7aTWj6fwVq_ytxB5ZyuGwecRVrlDC4-gEofHvfVXMZf1St87QAs2Lu4eLw7Qge2JEprWqHAwPW4cTpwy0Rxy7mQJ9giu4M4VnoTmmFoXIdXBj2ZZ3DxWHAJWH9j4WuTvf315Z4EzxKiNGexe9JZt9Py4v2LM3SgFgZapj2vuiez8V8pe3ps9qxP4KzsK-NbMnHMcnaNy7bAs-DY9QrJI1kAznDZX3GAkbM_0gAb1-pXfGEzKoEobYU48Q89tDc-jcYi68TwZq-G9wZeUCRwV2dCXRm95VPF5VpVH_YygBXL6T5_ef9rr8GIjQGg7EXu1Tml2dGJOfJvQoPUF75WdMM6TtSNyppJUhHM77zXhKon9Mh-bT1Bov50VkbEi26t_V3W6DU61RGwiH5mKzSiejGoQ90hinBo3U7wOOH8kQ-bGmYW_P5S-LInEDvIJ",
+   "price": 25200,
+   "rocket": true
   },
   {
    "id": "cp-9698225514",
    "kind": "coupang",
    "title": "2027 파이팅혼공tv 전기기능사 필기 초단기 CBT 기출문제집",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9698225514&itemId=29010051844&vendorItemId=95952412650&traceid=V0-153-57f91f7ec3cb6dce&requestid=20261216014522712323620108&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/eS187TDMXH4cOnN9eR4NzDBPoLjJYXIWxGBFZcnO6dIcI--mtCAipd5gi53iMXT90HDIsZ1je_I0f-uTZNWPJvXMbZQ5SWRuY2a6-Gjzq3q5beHXrm8IPwiXINO7FJgFuep4_lVmwW-ev-Wg8O_a8VaL73penHY_UjuUTr4F7Dn538v5j4hUQWAIrTDHGSZVet-J3fvAy6PnB_6zwa7JQVYmeizg66AWxV49VbL6CIX7rdg9o560ogsyh5zNrkaxu0FT7fH5eoVh0S1eslo_Rtrd6_nzsASJJx9Y-O5nMUV1sjOx7aupPXtGr-Nxk6isTufS9-upTBC9G5c39cs_rhRAx_-yczVS1lFszivb-1OZn9r4aShyzqIdLehGrNwn9i7c03Z9tp5tuO9uSzYCNUjTJp3F4c2sQ5-QuUXlhcA8kWyT6-yAAlbehlLzY62H9YOdA9KCGmuZg3IwALZZo1RorzRx-c4Rwk50xYLaRiHJDxI-pYCj-oCzBHH2LNLWYEK0w0HODm5pN0jDSl-KTMneo9Lzruz5DQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=elecapp&pageKey=9698225514&itemId=29010051844&vendorItemId=95952412650&traceid=V0-153-57f91f7ec3cb6dce&requestid=20261217161400757110562429&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/eL0czP8Mv7EyKlN_eA0X6kH-sfOE-_94M9Mjbia92g0ANaleWjMZx5e418wVRwO9WrfRFqXyWGOvvyTy90itrg-ECJa9cx5uftYmA2NS6F8KU_lTsdzEpoej54MjivFjrkNgXlrzKDK5L17QW3KWFtybSxgR8B5ryvAs3NeAJyLDoD8grB0B_Bu8F2eNih-6jlaJcrcYPnqluXzyHS9QUZR6Sl5LHsmmwWjg650s1KvUZbCGXXYtPv2bwFWiLc2XTTUdhZO82-G_0DmoKz_cJPBRqPT47RqUttqKmBupn9E7GE1KuTVWmZwTh_fPG2nGDjLgCDo3FM3vDp-O7_IXHUssjAeaiXmiOYIbi3qIBq6Ou1xdNmjxLJYSTdzkNVa1V7vG9tMJvjTk02-eVyw51gDjsCuNj0o9nN5LbiNkFFUbAAo6JVhlt_P42dmm-AIy8qvUnjajYoBq2BnjbJTpNH7pmSKJEJM9ufeptuDdIDb5kyB1A58J3faKvi0ayVTUMVVh--l6X10SpmK4ss6Ih_nuFgotSkevpWI=",
    "price": 25200,
    "rocket": true
   }

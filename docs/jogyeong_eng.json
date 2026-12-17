@@ -1,41 +1,41 @@
 {
  "version": 1,
- "generated": "2026-12-15T05:30:34+00:00",
- "coupang_updated": "2026-12-15T05:30:34+00:00",
+ "generated": "2026-12-17T07:13:56+00:00",
+ "coupang_updated": "2026-12-17T07:13:56+00:00",
  "coupang": [
   {
    "id": "cp-9370000742",
    "kind": "coupang",
    "title": "한솔아카데미 2026 무료특강 조경기능사필기 +실기 한번에끝내기 세트 책, 한솔아카데미",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9370000742&itemId=27809265315&vendorItemId=94772222195&traceid=V0-153-a4d408a828c8cf07&clickBeacon=adc79cf0-f848-11f1-9f28-637b1eeb4d28%7E3&requestid=20261215143046159219729728&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/-r7eaiZc6U3pnIOY-pBHbOB7L---_xo77oR0Yb8WXz7wcIysIi6tXYBZCQX0Gi_5VjRT6xU8iXpKlTlmQEr9jPu0z2MrHI6pd8O544zn4EJ6P-Up1h_GipouklGPMRJ0xZUKG-bRgJzf3CmGFxlJeT-KWaD1Y5O8r6hZPbYyZ2FGFrGsIHLynmII0Ziu6q1E7gl9t4Zjc1NIh822OIrk-gkJKYw9ztVpM6159dkoDTuqZ2eNMNFe2wlkBkSef8lQ19d1co1ln5H4RzYha0SFzjFvhAUtkcc5HDtSvvp84feqR0ReoBUVGxvgOOnedpOYC19yCTn_yoEBDISOviiqbRjWnDXy0pEoNkhpzdUtHqfIBz1IdRRsY0Mhy9EOK7CPlZSIiBLu-QIH4-MCd4XlbYgkO-hB4ugvROCr7Hmyl3IZJW28Qr9_BR1yOB2ghr4WWAivkaTq0hAiYQ5hCXccdB-Ddl37ZSV0h2_QWzh9qSyUA3K5TMs9rWbhtK_ZUg38WLw5FDEDsNhN8BvdzvrIGmcg1D_FKDUpmYHPXvY7DzvNlcDLTcg=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9370000742&itemId=27809265315&vendorItemId=94772222195&traceid=V0-153-a4d408a828c8cf07&clickBeacon=6c32a2b0-f9e9-11f1-83dc-ed8fc266b0f0%7E3&requestid=20261217161356266178483501&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/SnByWeEGcq-Gm-j1SpbcLMwg___sE9vuODNrH1X2Rm-xtzey0Cq4Njoikb-3u-SHqYAix4s_SFEfk9pRuheKQUw3WzF8aktF2UHGAmdBHfSLi-aIG9IP81MgkkMCnoCoMTidLAjv-QXsoRg6ByjVklNDg-uz37MoOxgS2tiOr3hvlQZB7juPHRLvFPPkT8-3wJLnkCTZbWa6XltJAtG_MIk0dIF9993qRdNf-dW4jOzTJgJwejtBHciG5Y0ivNuT3aQR5hvy-wxaKL3BzJT_rw4UGxI2VbdFsezW570k3VnM29X95FagHCVWEHCMy6bHBzr5iWu3XcThlgKtM0xbNPptxF3wgBF5IQfq4Rpz6XcsXrOR36HiIVhzqe-N4SAHALm6RBXsZpbxsI-EnurhydR0TliCHu9BD1RtNuISsSAGgM1RWwE-4HmpvioOa3VOpEJ6XflbdlMJUWHG97FWUVBbqKGo3-dXVZTPpPzPxxB_ANwp4go_RkvKo9hKYIr8ZexwDtgSLwbKcHL7Vq0PTd_Fwb3-vRekDboFTqxwMdLSe_HL44w=",
    "price": 53100,
+   "rocket": false
+  },
+  {
+   "id": "cp-9877228279",
+   "kind": "coupang",
+   "title": "한솔아카데미 2026 동영상 패스 조경기사 산업기사 필기 실기 세트 책",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9877228279&itemId=29592268029&vendorItemId=95379922312&traceid=V0-153-b4d9a3dea7d0470c&clickBeacon=6c32a2b0-f9e9-11f1-bf4c-af4225314125%7E3&requestid=20261217161356266178483501&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/oh7sZLYErR3oWaYhojTBIsPm5vdBsoCrIzJ9nYt992ArJgZM_Y-DHxXpnvpXRwnKunRjnX7c2DePUNqkV3p5wno2ZI95fWX44VXKbhqb2o0oC2XUCJvUc0scU2_fVvRua6Uhx684Qt5lxuzSH9f2IDALTqona_7pIlbTmhHXxtQlvyb6miaCCJZMAjPkmT1rVApKNxFVZSIYWkh0TsKeZkNhcaYrNGba14LLyFkO18yykMvBUomwLoEUKWFvHWoF3noxbw0galDSeTn3CpEKT1YdCW1_Rh-TLFpmVn7f5lkJXtHu4ewxazUNV8XAKScrlj-7O_3Hic0C6zXv77lWgieix7kgFifqC-tMQQmIuIHZl83l4UXQ6aOmU32b_jBfAUmQkSSbri7EWtPYxsg20Ky_k_aH_TzibXjzWsn6czZvbS6DALOtWWj5v36oWEOarp2je66ITmC5MmjQdRijfsnYvhmWZXLeyXNdy6YADgMoblSk57TiNgEFpnee4JQI_t5IKP-DNsgjkCpTCGDzBqiT17b4q1F6kcvHvSCQBm6y6tZ4NjUt",
+   "price": 84600,
    "rocket": false
   },
   {
    "id": "cp-9447039081",
    "kind": "coupang",
    "title": "[도서출판조경]CONQUEST 조경기사 조경산업기사 필기정복",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9447039081&itemId=28101928063&vendorItemId=95086936917&traceid=V0-153-254993a9b24b04ee&requestid=20261215143046159219729728&token=31850C%7CMIXED&pt=0&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/yww0wGXwDUH5USVzy1dR074up-auIifw3-_8sxaoefRzIw5Vi7L6RMsK2b6p5vt7EGMZwE7Exes8t3Kjgr-Z0S3PY7g0xc57RU8_ZqI1OIUBjsERVZgkviKVQxUWdNfRRSBU__hTmnGA6XhyCJaG9rS8nfnEP2NPz6nMRXLJlIuRYSq3aBJXsCXYy_KgyHcdNHWSKidmYu9lr_e4xaNWhBfSJDg5elbF6mnKIL1BZ6O012KbNDEqA0n6IxT0F6HzuXHNWhrdfe3u8tdGTMRqXGZmfNi2tlz8WkRcdsXakcdUI3s0NZe-O138SjB9jH6G2gbPSO6K0m8qjMmS30eGeDc_cxplN00uhuk9vjKzzlXfyqpNVS8EmEN7ABUY1_G9awh92Q7DgoIqgiKbRhGCZ7omceevSwn5RB9JXqouZJW0Smd7lKXI4M2R2NWPFTMEkjY9Nhf0vRWY3TpudBmN4iLnQtnKJQAU8qy3sl0vCBcbWvF9dgJ0lmDflnJQS0kE3x6CPO55Qvx_xO1ENJdDzkUxGLUJG8plDMjFY2BVErRMzw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9447039081&itemId=28101928063&vendorItemId=95086936917&traceid=V0-153-254993a9b24b04ee&requestid=20261217161356266178483501&token=31850C%7CMIXED&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/PdcoO_ylALKaPvatPXH7_fd7QEVTgmvNKrBTWwSb0jXO1x5-tzOIHiJcvaCriKKbgn2N_H_lNCnCrrrPOFRb2uBBF8n33S0m9OgkVWPxo6vf3k_ipM5--ETtef1eYfxpMlm7toaCJBug6ZRzHqv_o3hEitb20_Jxcwic-Cu-BHkmbwQ0TXm4Wfq4jSbLy9LSEgJms2quK5paBQw66H2n08hHCUQNn35heF5hj27GJhMHW27lWIVUzRuJFE9FI7EA9C7nMpJ2HMhD9nMoNcgPl6us-l-FQ1Lj-yWvOasEiavoReo4UWdu8SFYquHAZ34vhePf13VJuKnJzUZLPQLWrchmrYTzxwMSm8OfqfX3P-jsNc1f5YtsvpAStgnsxy2D-OMjloIE6RBvaqV3ujC8IyOSnp0qRjXr_61-vGg5FWVU5Mh1fyaSZtEJAc5iQ7GO0uFukhcquuU8QxCktycnUdoBNanmbnDoL_CfXV_lMmVKKdI3YvTuK30lRO8vJZ-NAQpbmJeKBFpmQ302B3rxwH8r4xWpcf6L2veJHCOGEi_gHQ==",
    "price": 42300.0,
-   "rocket": true
-  },
-  {
-   "id": "cp-9775287671",
-   "kind": "coupang",
-   "title": "2027 go래 조경기사 · 산업기사 필기 이론 + 문제 세트 전 2권",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9775287671&itemId=29262087346&vendorItemId=96179820115&traceid=V0-153-decd5198f9e4ae3b&requestid=20261215143046159219729728&token=31850C%7CMIXED&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/8YXuq3oLsdEtuUMv8cG9gxLt55FO7_N9eG7gGFluv-9P3tAvS34W3Nt-p9etKj1HzZDbxm9Gwdb9MHNnmagmdx40h_5Z04VBKnF-DCC67w18KQcUTA9ki9wZXTOegaZTY1zxswnEoYyV-E_7guzJ_NfQJKl9uacxnSruR48OZsbgd3XLXzgr3MCRWDcNuQMATxdR0vC3VMJVhNxpCrt1Kmerp4RE1P8cwaw6iQyVSmUCqeW-nRA4NA4NzNGWh2INwjW6G8BdH4dbkMXff4spuJq0rFYTWBKtfVTc2vlPq36OEsMYLygftF6PCp-EzaR358RrQYGgz_CbpaZxfrt1P1D-xzUKNTj-EE9GGVIY_B1YxII63cPRrTFGdiVL9TJbASu7Zg07q5l3fbnB4_mFudUKiqcdaftogzRFEIDcvr6wi5-fV_2P9IPU-kv8mi-rhnAt9gFFsbmnestjsnq2SgDcFwv9CL-8_mj4XKbxvptRIJ9GIEYeLL-UXjTJMAmFtpGDYZOMUvAg8YIBZMeV37OXdAT4wnotxZzNYBuws9T-",
-   "price": 37800.0,
    "rocket": true
   },
   {
    "id": "cp-9230829163",
    "kind": "coupang",
    "title": "2026 유튜브 무료 특강이 있는 조경기사·산업기사 필기 한권으로 합격하기 개정판",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9230829163&itemId=27286325300&vendorItemId=94303852116&traceid=V0-153-08dc59827cbc4585&requestid=20261215143046159219729728&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/y7IMNWlb6T6-ShcVy9DtP80KrfMPsCRJ4OilZIKsG84Cq7IRQNL-ujNZ9AwRwuVBMdOX56OgZboUhmzUMdL6PByKOFKG1BmmXiZiwhCWlTw1SrNBkeJWfbGYDBpYVmhjbZ5QQr5Ja27USQoKVtVkNd2poFjnvMsnr5tfjmiXZ9tx8PmiNAk2_H6ZisKEtZFhu-5WyGoUn-saVQZGzSCjkhNAhU9WtD-lIop1OxhfUwbqnPJJ6z6BxvRLQmsBw7fdHU_01tpYzizeeJOCGrmlO0t_IxMCxbC51458QVVRb_xeLPiNWnNzPgONwN8C1ncDuvcPh6IWhlZsi6stzl0V04J6ymthJi0lpcBv-Xqqg_d6UWiTHim7eVuNcgNN1Kx2gxtDH-yv3YTxyqcUPzaW_PPhp6Xo5PJJLYA5slA5gw72q_iaC4Zs11WD1QJCMFYneuUKqZ6IuGmgUhTeikb5KarIZScjH-bAmu7THFg-Sa6Kn8R4KbudNjeQ1yF_WiVHq50Z34TBaDaLYm7nHjGTsTdSVtIEEgU3POSvwe1vJ_4ymw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9230829163&itemId=27286325300&vendorItemId=94303852116&traceid=V0-153-08dc59827cbc4585&requestid=20261217161356266178483501&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/zKjbqgyFGjVHG60tzGdxtpUPWglHzC2tCXKhwQn0Hzo_dmUR6SsYLFTDV8NmZ07D1OsDF6iw_IJM8rTaCdgPzNxNYgsWMHtByC41WzmFQKJ7bb_skUFUqt7D0Bu-OzmqS0YxT4K0-tpmxf-pie4PHHPMoypbGjcXBeCPT9vHvA4L0R3dGhp7Htghp3dCm11shDkhe_h5N9v695Ks8kY4KH-Lntv6ezGyHXl3ix8qMH5MSA-Bv-muI6IZoJYtTL-OJXVU_lJOX2p4rBFSOrWu-V9Wnr8hnmTBHTifoELEIV9ilv7fubEghpFFDscUGo7KQhpQqMecC7XBiA4SVcDre1ifDViIxWo6BDIBHz-iEZAcvz8sQ9tRt7m4Szc2PwntrVvYtX0w1TN3BTehGBT-4RRJ11r7zJDN4h9y_wNJmH4Oqpg3z6Sj-2qhGp9reEGhe7zfYXddsWWI1nCGNHWNtuR0HjmYeYKQgSrzdXuqbQUH9oBmVYESU59438FqL-oHbXlaSmNiQBBWroBqrMhHfoc0cQf_DuwPAA9yGPEj6HdB",
    "price": 38700.0,
    "rocket": true
   },
@@ -43,8 +43,8 @@
    "id": "cp-9225859585",
    "kind": "coupang",
    "title": "2026 조경기사 산업기사 필기 단기완성 개정판",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9225859585&itemId=27267008714&vendorItemId=94276168158&traceid=V0-153-7aa2ed5b13cd1df5&requestid=20261215143046159219729728&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/W0N2ujxgiAzlBtJ7W_06jNKHJ5KsiJSz4w6oTcjm2cgw5pjHCjZeBkVNXLc7h_OCFbFIrKvKtlAT1paOBTyccTgkGAEovBKUq4Ho_DIDGDq-JM_UNYFH3FReMd2-RGRSXPnSixRYrSP991YIrqln10Hgf6zUcm6IDl6HxCaaVTRu3yDAbzbUlj01U95-EnEGtWYgk6ikZmisgJAyjyf3QR9d4Aa8_TZar7niOioOnwpzRoegoBPj88zPUIgwwBkUDlytZ_ydt71uj0y24Q17qgD7sUdIqPxcoMj4-OfdzR5G5Dguj15sEzXZshmNO6zoyC0j03qQZ2WrDJmEQ1JgTcShwjFWpmZtTYB1czOG1_4yW8YW7Ky0kzccdQHwG9R5ZCwXJYXfbeLe1Q82ITaxMU_kJSRLt2irmbD4XEpbI72i_KivAI4l184i5DuW9Ysq4gJ3Mf2t3n9mJsTbLSSIptw0X__oewL93hfnEolKbnzChtzFJYogvs3KuBCgu8sTD1hPG0qFlbZ446AJZZ9-EizvOYne4QDg2leMErbtds20xg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9225859585&itemId=27267008714&vendorItemId=94276168158&traceid=V0-153-7aa2ed5b13cd1df5&requestid=20261217161356266178483501&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/rbzMzMD6WWkgs1R5rVgfGbhhLhhhXMqB2ckJou9YET_Ot9KsItCsnEXDqNY9832puMxH4PiWs7HL_ra8KuaGfGVMa6iFIOzDkA3xBL1t_La9jTxBgvBzWnboqMS6unhGrcD5Eq0jk2v7frqWgdX68R60_rmTgUlkfAYlKQREYcPgTSnGgLs-8v85nkmZTG6CmNdLw9m1P5IiCNcQmt2KE21M_HKlopjCu_wPXNRgM8WVLfhhVZHxrWQuTQUbS5IfDI2yt_ONu4te7M7JfAOnbxYeKYpIkrMqLEpCx4IOKpTCW8Z0y4Zz_YJriYiPlf5XfPliBGkLXmBPy7Xen_CXh5Y8n6cMCx3Lft9XvAEumd-ffC1eWbsg7y9rVvbJ0j3CeQgAW8ToLfDq4geZBlvtSbPwMNgZv_EIHi1euavneNTtrst7GeXhxNt4saoGJ7dJ9CJ4-BucIKe2QEnMCneC4zXf7OQP2uyagXzHG4br6YkLVEyJg1OANzbBnUnvjuW11-xhse163jpN8xVLrZBUg_GyssA8uzg2TTiLv7xgpZY=",
    "price": 44100.0,
    "rocket": true
   },
@@ -52,8 +52,8 @@
    "id": "cp-9351986221",
    "kind": "coupang",
    "title": "[지구돋이 책갈피 증정] 2026 조경기사 필기 기출문제집 시대에듀 [스프링제본] [분철 3권]",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9351986221&itemId=27744204856&vendorItemId=83904029990&traceid=V0-153-86faaa27e911e0b8&requestid=20261215143046159219729728&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/q8qrNwxHYu1pP3leq1QSZwEp2J8h9MBqv9BLBvr6-RodE0rmTkEqhTrYKPx-KWAR3kFMMrc8iVVfGaA2htUfYmHIdFQ7BAtm2zD_aJ6ZZqQk569gjW2gmqXpu2YT18Itf5Xy4JPfq4MZBBQhE8aZIqOVbDpqUENna9zPg2t9v9uiz0vaDBoMcgbNwsX4orQ3_lSWQicGpTBsOg05LvomaesxKHmL5xD42_EVfvSrcrYqM2tW8sBQCnyhQeBNHjC5atHTMxTV1vPCAdCvkxE5qW6VW894Zhu3PL_LAnN1sWIf1Oe_ISkbRooqofjHiw0LwJO4D3hrfW1RIml1g6ztNa9vuYDOy9Z2ukljcuks8uUikKG5iWZQkN9oY0rzEoS5sDeIjh06AK3ADa8I_c3Peu4JBgZout31tlBPTBkUgyiiLK8zu4psba4KEzpLHeIpsW5OvFaGjb6qI4NSzCrZ0YX7Kk9ehV0BK3_WUYjhq72jHcjISwi0kjgn4Mxl3SKyxwaLW1LJU7Vmjct_aZ29Vi0SE50dMTIWBxIp9MKv4uCdWrmbyXhTWowdD5ojws4xG9M=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=jogyeongengapp&pageKey=9351986221&itemId=27744204856&vendorItemId=83904029990&traceid=V0-153-86faaa27e911e0b8&requestid=20261217161356266178483501&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/lbutdHuI8h1ei8illeou2Toxeql9YQOV7YQU1_FEJEgxDij47ghnsq7E85H43EM9eBiQo0c6_DEEiikJNTE25IsChXQQ1jVXPgoQ3PHnSX99uTaTBMLnsrD7jMFZDG5IVz6Q6XRn4JwmrKa3UuGTDUkZWtIHFxyBBahujyILs5AC5CkrVdcIdxNfpIGCOd_OhNA6eVKvRnEU_i-RZJ2ULJWue3BOuBY2w-tpsOwjBobnNbWvyBPju-f74mFiqlZ9u8X5-4SKpyQluZ07Z4MCqruJ4iMcN_QddnvNb10mlgufnc9hRHBfOMoHn6fuyncNumHfD2y_D53n7GmY_ifKmHgog87x01P92-mSh55lcya20fto9oeuaz-c8tLcWfQgE74zwjVS3EVesjpd3hMJaOPtn-PKwKINs6Ru9whM6vi-zvF6rVKzApiYXr4SIKQIdVQSoBxHW78mbVtN04bidRAmTMAYWs3L1kx9B2XKmJb4zvFAPHMFnAoCWnScgdYDcowg2gr0jXqovpc5TuWZjGOxRdGeoHUf76qyHFDrb7OmNcXaBCIIZ1EJblOsFEmJ",
    "price": 40200.0,
    "rocket": false
   }
