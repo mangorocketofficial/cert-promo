@@ -1,41 +1,14 @@
 {
  "version": 1,
- "generated": "2026-12-16T08:01:27+00:00",
- "coupang_updated": "2026-12-16T08:01:27+00:00",
+ "generated": "2026-12-17T14:20:52+00:00",
+ "coupang_updated": "2026-12-17T14:20:52+00:00",
  "coupang": [
-  {
-   "id": "cp-9445617722",
-   "kind": "coupang",
-   "title": "2026 예문사 위험물 산업기사 필기+실기 전 2권 세트, 예문사",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9445617722&itemId=28096425677&vendorItemId=95052652608&traceid=V0-153-b19b6b939c9f8685&clickBeacon=eb852100-f926-11f1-af46-61210de1ca6a%7E3&requestid=20261216170138012011989246&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/yRaxsdr173K2YOOGybPFg46pu_Otgd75vp4r_fceruIZW18zEH6NuOzsJOyf1kF6ZVuXXm6eFYIH9st8IddSJeU1PKj7SI2VZW50sXj9SVt2ZaDUsdB3bqXGTLN7S05pckSMUpmopL-Dq0BrjCfCLkMaLQBVUZz-VKhFiXCAWheEnfAxlrwmUxPfGbDirP3yUdLS_RDP9vM_dukr_AITp9ESTKZy6oYSTnb3cFNVQ_xJYFUTQJ-m-scZsrVXhADVk5gUOmAjw3KlgEdu8zS5ta4sNEeQ11B1LvUDfBHuun1ImzBXWDHjQEbGoMGNK09c4Bdv8myHnN14dRjYx1TFbWZl-S0ML-EjXLn5_1Rswm_Pd7YOjL6-fFZyAEOAD1vCCCf32W8rbwu59JLONamtjwZx_0UcMgaE-RO90ro9FCAhicJXFsjVCYz9I2D4nEDBbpVdo5NWzAJ7ViFVfsDpkJ1Qlj1vcCiKMKr_MMGebkTkjbPwX0hSN0NLHvj_Lcq5iIXxRNFzpbiYReqrcFLB-I4h4dyIx1cbXkYxfi31mGAPPw==",
-   "price": 53100,
-   "rocket": false
-  },
-  {
-   "id": "cp-9876678620",
-   "kind": "coupang",
-   "title": "시대고시기획 2027 무료특강 무단뽀 위험물산업기사필기책",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9876678620&itemId=29590488958&vendorItemId=95194221565&traceid=V0-153-4270d7d3f2859dca&clickBeacon=eb852100-f926-11f1-b6b5-7d27d189f407%7E3&requestid=20261216170138012011989246&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/vS96EdmDPCEjiInvvUu53_RJAuQW0LCJd0IEUNfCdGG12k_gs4ZXvsVe8k4_cfQ-OPwSpJk4zYxGa4IWli_vDJujcpD7_qlwipIj8BHE6gJXOQ8plI1BdjHm5WyNtBsnh3scRWJzi6CXeHowIaA98amQAMSdgt_R2ilGUJUPfFEG1c-3XgryJ7bVWO47aFgqmow-yZlIF1fqakT7THdflLbeBwXsLrIhID16dKSFrQaPqXGyxWBpcITgGq0J5dwzF6Wm136aGPeKCYFXDOKlzzGkY63CSE4pLHbPQizYwpUUqFIOVEI_c0tuzUs7GY2FbpjVKkfNunJ0_0Wkk15cSahBTbwf3zO3JoZ1dqdo-dMrk2JXgY33Csu9zlF2pOfRxtDux6k9amhJDEq6Iv-Ojwa-3dRx3Fcarb0mW_X-Eh77HI9IkXpIz29MNgwseuHxu-f82eOaHuCJ0xz_0yyYlMecT16hfVDG9fiwbTH6HCQJJAPd1qbXUuYHb2WiQxOy_EWjpsV5auV6kj_cv0x75yY8za4DaaCpWUcpYOHieBk=",
-   "price": 26100,
-   "rocket": false
-  },
-  {
-   "id": "cp-9876679392",
-   "kind": "coupang",
-   "title": "시대고시기획 2027 무료특강 Win-Q 위험물산업기사필기시험",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9876679392&itemId=29590490012&vendorItemId=5485568391&traceid=V0-153-1c48b5f16b713cda&clickBeacon=eb852100-f926-11f1-ac9e-7d385ac89002%7E3&requestid=20261216170138012011989246&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/AmIvSHt7KDHfkmodAlnAa7QUIc_Gt9bC2BUScz_YabGPyV8qJeqPZsSuVgV5hDkVRAiXx1h546PqDy2sypbmlXn8u-xYMHDKt_w_St6zNf5DAjG_JlBL4pNPTpJPHMjx-XznnS5DhitylD82hTY8Qif3uG2p4x8T-wA_02XZo8GlYuWwJhC6W8AVSATDJgyUnvKgI2on2Eb-5iPMSgfLFSS-5mGja0tUK1B8DOXFkB2Kpyoev_RvM4yKk8IXWTSO2XhgMetBWI-W23ETODV4eNHfVta8JhOAO2B_EUnfPXZCjVrlh6v7PcRBNGtWJiSrF5atk42CSEWOKdp_zEgFTRBq9IXFqLSZTk_LVblh-SA6ZAHl0roo-uFEWxKIky3SCJqL5_y7aPb0Oc5OsaJYqNqWWW2hb0pUNHK42E_exQ2yZuJQJHdlkbC7RyvJRvwGZiHe6SsTzIafbXz69bUu8zIDRWboZcR3qABhpnYy6fJb8yuO1SNdRnowQVv1fSNqqEXhhTlkPk2dLaI0BhfrFcEGl9E2O9PzqSDzCVJRUb0=",
-   "price": 26100,
-   "rocket": false
-  },
   {
    "id": "cp-9727485280",
    "kind": "coupang",
    "title": "2027 에듀윌 위험물산업기사 필기 2주끝장 + 무료특강",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9727485280&itemId=29109552379&vendorItemId=96000574783&traceid=V0-153-8f0ed0825c06eb4b&requestid=20261216170138012011989246&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/KIejZCDVz-ste6BvKE5Yb-TXef9ua-E8ZWH7woqBm9TGe9CVbISwyDjqamBXIHdHB4XkL5l2PQ1sLrA6MPnoLekBi5avs8ormPqJAiY-d2VtO6-UbzmIEEW3rezawdAf6rfI1Q20IGYlrH9bDzKNkzoDvWBcjnqeIUKmbhejsuayg7BW9C6ItVrhaiiTwhC53cEjPYj0FXpiynrwTdRvNL0F8ZcFwaGmaPt60KGz8RvhEZOgZgy2kMozFTiDJraT7tXKS_EVZFeuRXqowgmR0CeIXxOGBIJK08GCvf_IFBuD1Cu-KFWpuz9giD9qmrJ8iYojGRtTiqylu1k15SZ0oImRWEUWifF2dZMm4L-YOiZYcDaDKCT2UeeUasFsgeC31TXPboHTR6nBsndBEbLi5Xvm_x93Vz_wN0s8tQP8fJzv566EwTK1c8Lnbtw9vF8GRswwKa1l-DE9cwJ-Oho_VP2BGmoVqNF_CtDsjPGC9RSbt2GfKPelyhdp9E8Q5Ix14cfGqj1_0xcOWBHrpoSRug9pdSMCp24CNra8DjE=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9727485280&itemId=29109552379&vendorItemId=96000574783&traceid=V0-153-8f0ed0825c06eb4b&requestid=20261217232103194270613330&token=31850C%7CGM&pt=0&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/5KEpqQePfBA7u2Nx5H3cs8tsMsckg5cp9YKj9_alRF9IbvD-NLmiFmselCO-cj0KxhvKJfUvijAE3djbQ54BkFsvMQ-QsdeHw9r3SjXaAekOyBccO1_I03hyackRph96o3g-1EehTWF7oaJdWJ7KP39rvf01fS1W6Hc-ISx23YhlzKAv4WVLcknEvsFYUj8taepKk8U8XErdQOApw3slAsvFmwcWHFISylhxeRmRyhMsFMcHKNTRa9MR71ZRNoJgaYmiyw9WvCp_QcnO3DdS2yHYxW-SuT7DDnASkkx2q23HXO7Cb-QLk5n7i38IacqiBJl4dxJ_Wy5UELEAbKNmABBfq0_mQ4ly0rvisSNNTWA53CwR2ajRIX1DHro6IU7xf5qhiTkYAr-7EdHYEGPqdR_47lTrsB-xr-GNNc-l5LClijYO8vPCJAhPAkFf5qDhVkUSA0iXK_yOwWBjhXW1xICG2O4Wqg_pAxgEacyjiWukN8mohPIFgg1m0FGTn8MNliVgczw5mRqsVE-QGgyyCeL0AGFivGsl",
    "price": 24300,
    "rocket": true
   },
@@ -43,8 +16,8 @@
    "id": "cp-9860520916",
    "kind": "coupang",
    "title": "에듀윌 2027 위험물산업기사 필기 2주끝장 기출 이론 + 무료특강 + 3시간암기노트",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9860520916&itemId=29533160619&vendorItemId=96104437589&traceid=V0-153-a6a82a091e5ee71a&requestid=20261216170138012011989246&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/jbT2ADf6jTL-HtZKjTmUSL68GgLU_atRU69936nzVoabGLUg4qL8sQCifj6cYmvCfY-2lzSqsp7seOEpWL3DXANmB50gGENdj_-_kE6Cf31GXzBNf83LIThn669oFWEHclxAgSg1E8TqNEJJNDb3744CBnWtu7RsqSlhpyehQ1fSyBU1SyhfEmUbaUex5PkqNsWwVoibWhDd1fvUipInWQ4ynWOAiTin9EUDHdg3Saj0XoJJkA8nBXZiYIzGTewuylWzLONcqmqOdw6r_-uZhMiPzr1XYGMRD8aiDBnRg4oIPMtww4QdkfLn3tbzoRVsbtyeCmZPFEzJvNCZvkvpQHxXl_WT1NL94mcPuP-opAYb0Pk2J9HFlPVRNHF7eloa63wj-UcYGPPJH3DZ0ynSkyxhaTBwl1H_b-JM63BCSyep-aBisYZlMpX_iTD6yBrVebbvLx9jH_HtvT6Ki9W7-KFkpgrd1Kzr9l9VxM_R3FoVM8Nhg9mDNdEuuFGz238QBBkcFPhEumu0kZJMTuU979c0d0z9MDsgPOGNVQov9DuF8ZMAKr_kNN9LcEgT",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9860520916&itemId=29533160619&vendorItemId=96104437589&traceid=V0-153-a6a82a091e5ee71a&requestid=20261217232103194270613330&token=31850C%7CGM&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/Eir_REo5L6GJ7vTeEpaIgJ1nzKWz_jq59E7aaBxyU3JVo0oJ8iSaBOzfCXhszQ7GnCjukjYm82lx-nRgs5HQ-qhvIdI7eRSXeH-_-aiVqvEDo6kzURqe2GkSr9cWDOHasHizG8x98R0I73YAEDQDbqhtx3HE2JR1xukeMn4O_AM5KtNOfA-meuKtkTA8mGK1SWUhYpAAOGOUM55uEz5VOp1BqWsJBTQyh-bYvI_IaTepJ1Tg_rCwyJdEtG7bQK0XBQjaEzmIHb0Y1Ylcaj_vMJMnbgWlD-CJPpW8Fxgo_EqJwI4iRLSTNl2elmPgmCl73WujxlT-zM1dnopg6yN6BQWXcKhtc9Yy1nx2pOpCWqKN4DRllz3rHVErYydOEGVnOWy1WZqiagVHGI2aO5XTMyKK5LcSQt-B0LVg-Eh-OMWdX-jLX0sQh_SMo0Q0F1I2G6MJrQXhxKb3Gg_jIBWHmqQcPrtOGZCLlYp-UT6Lq-cDPI9yW05EV2hzS7NLwUIwwo6Yod26lTw-2vIumme9K_14VrjZjWGNmEQM8auW3abGYd54oY7rmGM=",
    "price": 24300,
    "rocket": true
   },
@@ -52,10 +25,37 @@
    "id": "cp-9169399392",
    "kind": "coupang",
    "title": "2026 나합격 위험물산업기사 필기+실기+무료특강+온라인CBT문제풀이 전2권",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9169399392&itemId=27021411374&vendorItemId=95233974888&traceid=V0-153-590a709b2d153e40&requestid=20261216170138012011989246&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/FRbaHud3vgTo25V4FWbcA9H0Q3KCeVe9w_1c-Jnir7YOJhzY5kBb9PGXN3KlCGFcmxJ1zEJbfu8JTC8Ozotpa18AMY133-O4H9K83QTPARlYubrsirujLJu9NbU53VzeN8tBjcxh1PaiIqeMj_EwMdZNWlq6l8zOSdBtEZPBBTvquSGjflp_GcDwk3C49vMRHX2W8NdosIl8yhCmAzPBLwgA8K3cDaqa3ozob6pPQfOz9Lehd4T6L_b-abg0eRsGj9R8aAdWKlJ-FWr8jYdVUbqA8TaYfA2lmBMK1Li9YhRpl_0iZ2npfU3iOIoVC3GCkFXN4LHoeI368DQzkAaSdFWGYfOQ3aKdgbednLp17g9xcBDbApmE1ArMTdmVAo-8Bz29F78VBUtg7j0UYM05Q2rwAL-hBlBk-nLy6a55_NmRxzS4ploPr6cuPSucsEXNpImigeZQVJnt2n4ph2hTJzNGsGn2X9HF12KSlntdOPuS5B2MvH8vr5whrWQ03GjEplCzLz3vqwZAYDAfnZ-ia79umXmCoQXW3rhvDQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9169399392&itemId=27021411374&vendorItemId=95233974888&traceid=V0-153-590a709b2d153e40&requestid=20261217232103194270613330&token=31850C%7CGM&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/zxvl0B_SRutk329Ozwd1ZbGF-hvsF1Q7igtG9dq8r_vfu7jNZ7K-qcgsrphjKbde945hVGIP9QkPlwRsisur5u7utbbx2Ti0ovXhEHM0tC439WLApx0kirFKCJBfUHKTFPhAEeZsE2DtwPig2g-8y650_N8kDoEMqnbymXiiYGVH0yI6dAuxxW1O0GCeHAhLWtkD-KHteNJrPaV8K8FGCOPCYoq7t_iE9iw8buN6e0dFPYM5FhWsQyndcu0HkumovGmxHUKkhCKMOp1Zha9GNp--Wz1oh4-d-NeUYgkGxg0bIHrw-I4H96v1wQse3jej4j64iZVcx4Ab0IDp70cOdymAyq9AiJi0SV4rZBiCz6tsSUHxzYmh_H84p_8Kssn8potwBrB2wtv94QiI2e6Nm8-r08TXeAoRKPk_C8hFZv2qxGHBNigInAed90PWLtf8KFeUlCH0zHqloukJ8CRhCIjDab8PUodNsUhZMcOBWXVMTv5ddFulReXiCGgOcTPS7O-bhwn1Q4EUzkIvKHzB0LwXr4bBfv55AQo=",
    "price": 38700,
    "rocket": true
+  },
+  {
+   "id": "cp-9811378157",
+   "kind": "coupang",
+   "title": "2027 직업상점 위험물산업기사 필기 이론 + 기출 + 100% 무료강의",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9811378157&itemId=29383117878&vendorItemId=96294762111&traceid=V0-153-ef54cb110b2ac2e2&requestid=20261217232103194270613330&token=31850C%7CGM&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/csYB7iOb18j6XJDocpgRe0rgW2M0sW0OGZCMqj9guNeesjW1PUw_E2sCwB2u1xJZkVJEVczY89mRcm1xR-5idALj0d8qzN3c_zK5JoS6J3N2-jBOBM26zVueKOVJ3fQUhp-5IOSQ-Ps8idyUhQ_-_5ag8_EG6A2idf9levgn4icDiJKLsKxuroR5YWL4Lo8eVRp7E4AG8VhESAG64nHNjRRM0G7-_3pVPbhwgzDNNuuiZZfWxWaRZd5QjpTpe-5FZJs-JsvotOYj6Ph945_xwgQQeJxrmYyI55DeSzXKHRoLRFnaRfakZJVTKb5Hgpw1xBfrtVkEr0nyEU6v_KwJoo6dEu5oHcNzjKn3tpoL44HRXJ9HgAi7-kIlXahyHrqpAkP3WZbtrkG1p09Q7UZMuVz7O370ZcYNNh8bdhPpMGzpwJEQfvX-rD_tK2p_fcms_A8B-AHr4bsQXOv4fHLyuuaezjNRqJZMs7qBOfV91HCYEvJ0rvI627la86Wfp_yK3ou_bW_p5XNXhKo75CCGNW-4woNK5d3Fnw==",
+   "price": 29700,
+   "rocket": true
+  },
+  {
+   "id": "cp-9774122205",
+   "kind": "coupang",
+   "title": "2027 한번에 합격하기 위험물산업기사 필기 기출문제집",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9774122205&itemId=29258454552&vendorItemId=96186009984&traceid=V0-153-10c7cf04f487e5d8&requestid=20261217232103194270613330&token=31850C%7CGM&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/CXe_zyVGSzV-JePeCcIXTbvcNRFpg-eSvVdAVFFVrQ5KxegeqJhRZmhNxDSAzdnh0Yjp5J1p7ICtC5Y2GEB7gs5Sv0k3kdArOSpNnxnIhNbf_vg8rBIKzeOOjGETVSSv88vR0uhjNcGAKACHkfxHhImeVkrfYV0iTQYYHH4IBwVfnsxP_5nW_Gdns77zP2Axg08dXUQo-3tyo9DLFXEg09aX8Fp9T6UPwYdDqDR7Svp8TkaozaCJvMoZnoH-X0fXMOPpFjG0ArsZHq7zRj-J_TuCEbFi-LwhaSJidrDBkzrAaTFKXzoV_jrcYLUgcAeVDIgTwXEHhzPgI7Vkn5fgPDscOryCITtWeItwKJoGxFAlBsya-1ZQWY5lMvr_WR5IryeCIrFe9xlE8YakE3inS3_OwrnZrU_nWAyi7uZvQ882nSP236JVoIMtwBOTMX1Cp5kG0xi-x44oItW8w1hg33uwS43QcVZSh_fO5qKMhK-x_UUm9mGc01TayU-mPSxsTGUTm_39I4m3ZuTsTuqYSYK0x8RjodBbV08=",
+   "price": 23400,
+   "rocket": true
+  },
+  {
+   "id": "cp-9752154168",
+   "kind": "coupang",
+   "title": "[스프링분철]2027 에듀윌 최창률 위험물산업기사 필기 2주끝장+무료특강",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hazmatapp&pageKey=9752154168&itemId=29201369875&vendorItemId=96121708811&traceid=V0-153-e9c1b0ffcd697263&requestid=20261217232103194270613330&token=31850C%7CGM&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/_zGRLmJUiNN14Adj_zrMZftNm9fwrhBVZiUYjR_oJBo9p97gM7ec5ScuRNagUTE-hV2LKlMJgglKdcD8WRTGkXpX6iv7Fyi5u2o4_4F6h67yUC4iTbjcaQzHkrNeDH6ok_DrqeJO-iRkIM3sgQUQ9HJl8nuMjPHcu08QFE35vuO921KcC5DtbRCXbNaXknMA2iUnu8CJ9htYHb84DlY5vQA5ZqGhggjXOB8Jq1QU5AeVGOjIPhXMqbee03FwtQsSJ3YuwEjj3og6GoSXIT-bhAeayJToeHxhR54PVP5TXw7rkGMdPay_afsNtPKSri8_YVdCDHZGx15mNMiOi6czFCOlAsRYPpCLvUAHo1Ff_DaRVgaGrCc7kGjNF82GgctFWGf_5U9_TTdO57-lZb_waXgXFCMBckQnhmNMn4HQ8GtYC1vxAGhiuN8waK9X-3pt7XtO88N-pRUhK4WU03iOo5q7J16Hr0dhU_bb0CIRefvt7AN1sRr82Wu21QpkeW5aiBcw_SK0PiYgh5V9cs2uxSUudNO24DKekVil0aMhpY2P1MIlCMS6u0VS",
+   "price": 26100,
+   "rocket": false
   }
  ],
  "house": [
