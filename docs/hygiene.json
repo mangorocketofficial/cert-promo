@@ -1,41 +1,41 @@
 {
  "version": 1,
- "generated": "2026-12-18T17:41:16+00:00",
- "coupang_updated": "2026-12-18T17:41:16+00:00",
+ "generated": "2026-12-19T11:57:44+00:00",
+ "coupang_updated": "2026-12-19T11:57:44+00:00",
  "coupang": [
   {
-   "id": "cp-9708799259",
+   "id": "cp-9073204840",
    "kind": "coupang",
-   "title": "에듀윌 2027 산업위생관리기사 필기 한권끝장 (핵심이론+7개년 기출문제), 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9708799259&itemId=29047381569&vendorItemId=92899683253&traceid=V0-153-4498e445d91408a0&clickBeacon=4047d450-fb0a-11f1-928c-e9857e32392a%7E3&requestid=20261219024127113041682678&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/p1YO5SzQUZ3ccjZGp3AEbpGWoQRUFuZrERbowwoDnU4erMjjyatxsHB-AkbxIDMbmZ1ktVyfKogKMrHiNiaQHAVn_5HjL1IwB-mzPX3MaR84GP8k8ODX-tEgZYiKOrIBKjj0w6cuTphot-0MhP1IBXOZpPZjQPmaBDU-Q_DwlmDNoID5HkzbovC1CDg-5fUEm-U9Ft-67ITtHrmLZBmoM41tQ9AQUE0Ua6Vqx2EtM2YqumSPLlFAzO2Gv5_mvjrxGNBDCRlqp2oIOSju5FoaiG71JLWdbKRn4_bEP03-BiXRLcJ9JilLSg2SnKd8Gi2nEB8DACWn3Zafq5aIa_VH5CI0p2zoLOhqWTFPjXeKfH4VH4jyxrMgDtjizbjv45K-eu0_eRaJdDoES5QZk0kcwBjn_D7tTtgkrSKqmsGLK5sYweAdB9hDV0mAtTX85H9zcOldhhfguR6uioIQsQ0didxjJs-fTXihIDuQUja80N6Z-J1sY7i9zlJpw2sP8XHEnAIl6iGI76cngPy1YnC0g4TzT17FAurbOS9eV6enxkoK",
-   "price": 36000,
+   "title": "에듀윌 2026 무료특강 산업위생관리기사 필기 실기 세트, 에듀윌",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9073204840&itemId=26649280752&vendorItemId=93644248923&traceid=V0-153-dff98ca82fdcbf0a&clickBeacon=6c73de90-fba3-11f1-abbf-512a1b237a94%7E3&requestid=20261219205754237084332097&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/huM-6z71D9JannRShuhuv8TNGgS0fiJA9A7KzFQQM9KtrBStQ0BrSJ30TiSEqMvs-JSN7ONBa12PgyUPNIMzeI4909VOoJvsgSC4BHi0-Q-LBasvEEnI9dHJ7OhbgbmguEziTAd1rt4UXDTBKIUbEafK3Zvk9VHvTgBzmv8JWHSBLwBQOQy8WXZVeTY2Lu1tmZoSqwuGs4OxTY7Tf_sN3YPFg1WBRHQGpvrQz-9tUr-crgd4R8aGPn8E_va-Z3qoHxEkAzXy_RWPHiC3hnneeNaHNq2i4-mGlzBhPX1InATdUmke6Rq3O9tbtmIa65zNqB_-AeGS4oTRKJTAeJqtZ4xEesstMlX8Ef6ZvqsMX-N-7Iih08Mj9pHKfDZUkFwyU8mn244imjoNs_DD4oHC0-aLUn6KT8FW4e758SjuYyX-xs14fy6RejEzq4RkYJbwjWuV8EFE0fW1I5Od8s0Lx31v65N0yDcrOPEMacPJwWRtGxF3kjMpb1vwRYSMZhtcVO4UqQ95g5I7HpCI69ZfsgkWH_BsaQOxw1aE0X7IMSJC",
+   "price": 59400,
+   "rocket": false
+  },
+  {
+   "id": "cp-9850921195",
+   "kind": "coupang",
+   "title": "시대고시기획 2026 기출이답 산업위생관리기사 필기 기출",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9850921195&itemId=29507281735&vendorItemId=93914383625&traceid=V0-153-5cc1699869798147&clickBeacon=6c73de90-fba3-11f1-88ef-8293a6b23804%7E3&requestid=20261219205754237084332097&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/LFBCKCPQRqM-JVaFLCAwinastmlzN0tZ7m5DKLbflhIufHpX0n0TrBPxZVdLnLKZIsZ2w6n1k4kkImHt_Bxf6BVs3-zJvxQugddKsBUtXsUkQNSWtIkiLYARJg552iQKNBNb8yzgVEgjAQAaiTea4MjnEb_B3FSKBn93XFrn5mN511eDA1mG-a4wttnRwbdmZS1gtXno_L0_uHg9HhtphwoLKQRWW5otcHp0woLAm9VdPmj45hF7sCHD7bKVybX30d95pEP2RDxqy1WNTCvl5NNsl6cClPQJV6IoF3b7BfzAL91ueQ0ZUSYTNatciRNwVFz84W1LOPW5ZSYwbRXs7kRnsXSbIXtXNx_cPIkMIdTU-MiYTk_rWd62adaMTT5ZCajAs1m032nJx9bUdbjKG6qKZPx3L0EV_IhTwD6FcRrs78C_Hb-1s9WTze2xGdbBIkfQfAIrC1JOgl5L2pM172E7KloI60I1fSL1fc5b60CBPOAYkUe6cd72XYZk81IIm-LtSIoffUZF_gj31ZDHQa1f0TLS9MDbCx7X8dQ2PLivCw==",
+   "price": 28800,
    "rocket": false
   },
   {
    "id": "cp-9072365106",
    "kind": "coupang",
    "title": "2026 에듀윌 산업위생관리기사 실기 2주끝장 + 무료특강, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9072365106&itemId=29120094953&vendorItemId=93695743369&traceid=V0-153-ef0b3d5061c17322&clickBeacon=4047d450-fb0a-11f1-85a7-276464e7f9e7%7E3&requestid=20261219024127113041682678&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/wWfAT2IVJH1ZvTvQwTc_ddNPLZgINxgv_BWkASBxQv80t-YTsRryL-D7nGd69Aq3D6aC5nr-hiqgg7BbKRneOrnU5A5vy_WoeryhetUBMYbxM5MgV44s03cbRW-GhBbg3uDl53V2-L1fszqyVaNJROv2jeMho5cqY4BbxSZrSvBNWsTfKaXa99Ju47yVAH3PrJosVe3m0QikJEsgmZtsiodBN5PbN6y009AYTjAKMiIQRSeUArYovO3nrbg2F7DlHO_rjaADpDo9GW86JuRhCOn02WoW6gjiRbLJKT5nFE6o2rlg5yCszp7zJxX0QoPPWayeoy9nreGhjYylKRUnP_9tBfS_TX5Zh4vaHnvNiqSGpiu3JoGePOcWnsuBvAIG_8ScEG0XdcjuJpSqmNutt0BiYDbEJ0fD2ZSy3a8pNj805iJgPJvFaasjoUTotKhIHySWPQl2HVhzLH2Lk4uAssw3r6bxa2-d9qY19-HOSjlhCJbOxt-jxDZZM6jmx2rnRsT7p9chRToLRsRBoZCGR9fRb_qgSvEujwddXZt8neQ5YWw=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9072365106&itemId=29120094953&vendorItemId=93695743369&traceid=V0-153-ef0b3d5061c17322&clickBeacon=6c73de90-fba3-11f1-a877-ae61a7c08ccd%7E3&requestid=20261219205754237084332097&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/nG_k5eaFVad_2nFdnAeNiwxwpVpYij-Y26j8Ep6FmtvJ7iT_OXeDK6U2xvl2D9ajuVN-0uLDhdy6yptTKKBj4XWhhlyF4U1fNpUpxSSi36NwcQcAwtkh89BTwiPRwNyKq137eE_sVEzctiRYQqYl9yzua__CA9LzGMvKcVw4fN2ENujQ85TR5vTlvgYVDrpfc_lf-lFf5wSE5y1PeSphRJahXOG_U0HSdxWgOwZyD-ci8JuuuUDUTS7_fvaAshKcirxqegJvAo_deveGRFQDVorSml9nCWx6D95EVO9TPU5kck1GV_2CDRIeFA-iPoBxPSXIijK3-xCJklnk1JOVtsQnXVyhkTeQ1mKJYb7QL0whxlvh1ndvlPXSzP4frNYU-ka11snZ1MbNA180a8kuMDya5GniJL-VVDnW2mmnOCQtnIKWCxo31OrFupOH3oRuEZsT3nfGXsEIN36ByhCzlmB44ent9ryYw3yqennk1eZKcgxo3zIywYb812_TbP-oCtAyKnE-TbK7VSRoKm-H0ELdF9sEkao23GwerQGJUoI32w==",
    "price": 23400,
    "rocket": true
-  },
-  {
-   "id": "cp-9072365106",
-   "kind": "coupang",
-   "title": "2026 에듀윌 산업위생관리기사 실기 2주끝장 + 무료특강, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9072365106&itemId=29285591753&vendorItemId=93621786923&traceid=V0-153-ef0b3d5061c17322&clickBeacon=4047d450-fb0a-11f1-adcb-cca51f3484df%7E3&requestid=20261219024127113041682678&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/QTKMidggpTxOFlHyQQgaSnqRsz3xCs6Ce0gYyNcc8klyxiHh7a4IaOg5ws-wJCq5dR7DPL4-GvRVDis0ui3Fc49l2zs1bQm0gduceVqtdtWsoNh_i0OgGpj3tbD0RnRp1xd9HsZmWbCOZq1PwS1Nj7VJuypS5BpxSY23C1OrfSJTtCeWAD5bELgZY1-NMK-LVLOMMyQXugdaS12O2XXVSZDxFcXVXgdoyFTqBeWQzGRLmi91yR-ZjIPR0E7t-L473ladiCDh2nCwd4OD2lZtdi0eukXZjwlzkosaobuX38sRyWksZi7bcJJw-cnLVPBFbPFKuB3uPn5yF6D7IUKzWsNLUsDMONOsyJSemQVqiE6kMVdBVIBwN6j3JgEqSaVr889sRko3Txv-UsGq1MrEN5onNWw66fBPND6fsxvBGGFNlzMGwdy6j1JrvLCWOT9LPytb2ki95-KdURMeZR-LrY96IZcCH4vgQ-T4BcCZbl5dNW1svNw58ngQY9Q5uPf8k1myBF5v4UWUSUBUOyyQHEwvKpX0usjlzTMtI46BTrY7548=",
-   "price": 23400,
-   "rocket": false
   },
   {
    "id": "cp-9728700522",
    "kind": "coupang",
    "title": "2027 산업위생관리기사 필기 + 무료동영상 + 핸드북 세트 전 3권",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9728700522&itemId=29113020015&vendorItemId=96046794970&traceid=V0-153-0f88c2ea624b157f&requestid=20261219024127113041682678&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/caVzY8h0lQlGoAfycTw7hJyGZl-OQOPUU_OdRDmhXvu1xYK3EKaDP5otNaaAcBWVLvwtzJYcHYaAK8x_X_tiHTT9H7q17LWKiM1kxgcwvpB9x6dRiJc7hxwPMZyMICHTwF4EbNZEVGSnvwjG7aQChBLyTC55XMSt7FDIKmoeLQjdqtNp6pYdg9fxUs75DzInPI-hWtwrxypyNmDPTLyvYoigdGLVFujhusekGqsNEbBLNAZE0mQDgMAt5IV3_TQdMi5-UZ5QJ8FTKkBOb6nfcI5Wb6ymg7s2LBPW9SGVrC0aHoOMpxg8Mm6RCa8EMHZJab3d7ixGzNO0iJQ2tX98k5N2yUGBlmdzOSFq6D_ivQShs1D0byDw3PmPRKPWfoCDBXbwhho_IZ37GDCQ425SS_awSCt8AhiQYWXyHtFmnsLAXkToSHW0hb559HQUH2baxyMW5RP8QJzfCkGlt9fIiQfQ9DK181D-0FCCC5KVUl97itfHhy95_bjOHjoQUQzR3slgqT8bPWTbLaQYPD46sR1P08LQG668pLzOfUfD",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9728700522&itemId=29113020015&vendorItemId=96046794970&traceid=V0-153-0f88c2ea624b157f&requestid=20261219205754237084332097&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/Qfq184YWVRrj4ulQQWV92_4Jgy_MffW2Ds3C1RYU7MawqKwpc67fTw55D_o2eayXT1rtCZTb2khGIGS0afoHSWSh7ozL4T7xScZ8kDwTb9Go1zJsLh-xbw7GtLzD_Ond4X55VUTrwlLQarmu2O3-h99AIvSSkLRCr4sRB1n4lNJShb02_iNJ7ESWZvr-fJaXNhu0TntsdKIZfJOf1K3uC64yDaMisQR0FnjLBBwmlU5PwCtHzbTBj3IJsWMWldqXb9JgbxjYShGUiUddtCHYTDWSOmhcMISUxtHVbX-T-rmw6uf7AX3bGgSwq_cYvqp_z56B3lbE9J11AISG0H5hluMuGmbGzRB-X7n7WXCuSeoF18l3Udfo5t0UUKgOjxAkJJcA9J6xGFAJfYP7zz2Ec_O6a1m3K0M2tdzqKdMWR2hsE_NNi1pWZQ8nUQDrSF3cP5ROIko1HaZqSAU3QEGBu4w1gIpKfDDBePA77RrFZlXz-yWfm1biEZw2TZgFY3V45qx3OnckdSJ5PPgQzVkPkpmRWNL2p35wPDE9fqKR",
    "price": 42300,
    "rocket": true
   },
@@ -43,17 +43,17 @@
    "id": "cp-9123762100",
    "kind": "coupang",
    "title": "[스프링분철]2027 산업위생관리기사 필기 기출문제집(핵심이론&핵심공식+17개년 기출문제). 성안당",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9123762100&itemId=26839951739&vendorItemId=95298960290&traceid=V0-153-3c388af3ef92dfdb&requestid=20261219024127113041682678&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/7QuGZB3iq-IAf56l7Z-kv9Kr9krNXELy0UVvM-QMepkqixqwtwUhpXKUiCZRTncS1Sq2bq4U8B7u7jOc83U4HGl1RVcr_GM2t7RMysRq4LkCGfH7dctQz_cTMFNDboT4LK5bTQQWgiolIXCt2EbX7vz7LruVUXya2qtaMpiyiP3nP27jkhaVugm1iv6XP_3jIL2J5JC4UP2BL6Q0X--Cs2m-ztVvefC0jyFgjnmJkZ7PbcZpv0KdMs0I82sn0UjdSb7UYauHVfUO8q6O-Lk0GH6sxqh_YpMAjze08TDgzUDnG89KYaY9ZAS-H7SITZP2Pxu518tHKNFhZ73zVxkk-R74Y7e29oA2k5MCV9PboiQN3eeMbxOg4voY8nON1y1RLdMkcDccR3shBAeCZbUT8KeyHGRlvlJ08p5NWo7t-L6b6d7WIfWFsMygrTFGuUxWFflcBgI8LkcVnIJezIgo_ePoYXPS_2mhqb74vU6BBIyGotUSd-rawKO-NoUfg9snxpKeOIyFmlPuWpbpCsnmcXbp_QN1V3PgSBBiQncbj47gPO6akpCWwXlFLEBd",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9123762100&itemId=26839951739&vendorItemId=95298960290&traceid=V0-153-3c388af3ef92dfdb&requestid=20261219205754237084332097&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/o_HZiqq23o8_NjGko1w2UZaZbl_rptEQNhPR8Pg8ahSIbL1EVoa7qyPlW5VZi4dxZoZq0A8qlsORPigdrZlOZWOQSkqP6UyfnjS8ecq_dmxhTrmhZeyx9wnfBGMlRQi8weiZ0ELmwM47vX0Rvb97A14i-NlaEz3iarBEO_0VQnlxcy8aO2HoePbXP73TGaetwOgNCDNu4XUqu7NM5vi2RzZxLaamkKJKP4e0ECXRWcbhAYwTX3FJpmKdMeZuVMUq1WZnog1f6v5H7nR4aLBYb4TDNWr54GmA4BpE0ZtiyDC95wv_j6uuVmuwqrIiZzlTLYsmn38unQBhDeM7WEWJT-k2CNQE2AX0B8uuUUX_XCwRboJW-6Uw7Xxsa3iqTGy7CVndKe4X9r38VDFiBc4fsgCaWGaa5XEMPztCjwZ_SwdzyaIcNluBoenuULmcsCe9ZIC0CXXnqgX31vbtRBE50cHXfFed5SogEo12yXLgok5FWM_8EvLWFpsIPeQ5rh8BbdSGHZGbweWlvDR0hL0Fj2K2JfSCATJbcLdwXRGWfq8kl8bVoh7XW0_o56fw",
    "price": 39600,
    "rocket": true
   },
   {
-   "id": "cp-9726230961",
+   "id": "cp-9709862299",
    "kind": "coupang",
-   "title": "2027 에듀윌 산업위생관리기사 필기 한권끝장 + 무료특강",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9726230961&itemId=29390212519&vendorItemId=93923138662&traceid=V0-153-cb26dc0ee3bdb790&requestid=20261219024127113041682678&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/kWzCRivjTs6dtrxFkYQ16a0VQHaoQ8ANPYSvuUUUjW9OuZqv50tELPd-Ox2x69B0KOJdR_aRkUdvGXSJ8cNKvb-VSm2LwHi6vm136QKQyIkgS59pG_SVqd_-VqBiSNDsxA1o4gN8P5bSlsMJy6NLaFeyaNVYxmJWhQp_oKhoN9d4YeFUHWQjOiUgCeYFcmdJY5l3sS10oYvyNd-jhGu4_xU-C6Y9EX1sxLO7-3A-rSBxKO9F0Ly_CoPyi2B_EBdcJKMTPDqtkMNYt-S8RDgkLMo1FqgvhKxAANO1R2wrw9Q-ovDDmoRlxPuChLHZjk_5r3JTUxhsovy2M-7_wSwtqAaGFc_jlFb_LjD3dpvdnaSLRh-snebBFLqL5WSWxY4xPgf1Hx2WLMA0zprwAn7srZ_n986-sm9DxcgSBAM5dlS4SuVIZ9xRz4OnKa7lt_RoMTgXDuNK1hTCHjvlkws1pR0JYYErAJYSXz91G3OqUNhWcqqJvRdEUXGtwSgMpYiWOzmGZOWq6Bd815k-zGkj3EvHYhk7TAh9hzEQHD8Mt6JbOGp_BQzrh08qENp2",
+   "title": "에듀윌 2027 산업위생관리기사 필기 한달끝장(핵심이론 + 최빈출 100제 + 7개년기출문제집) + 무료특강 + 계산문제집",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=hygieneapp&pageKey=9709862299&itemId=29051024397&vendorItemId=95977843888&traceid=V0-153-d79cc25b9075ba28&requestid=20261219205754237084332097&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/9pzPjeaKd_A_xtMf9gxsRkf80FnhhCjCRZdubxD3069Llfzgp7dStOMOjgoeDptNryLFKwPxYHeVVraW7jhzaN18U6YEYFI3tcuDqITA78wd0-LGCqLzdtyuGuBDCuqJCvUYiyYSW3bV0Vu8vMSWMCNIKBhO-sC-u-LNABazx6ycjaqXJPyRT2zKWeVaXXGDobTQ06dx6kxJAKQql5d8UXZ6KSAMnlqRsAzXnVZI0725W2xzOzWDCF1ffyuNRygpBnywf942e_0UZL6TxwVhja2h8Qf-WNWtb1vCIm2kJcVZDni-VhpgGmwOc732rI82rfSO1OGjODVZcM8c62Ffsk1k0xdX5VKGZORXWeBhUiK2STqf-4EuQ8pbkSz4V-1Zb-9dBKWN56grpa-Wq2U1yKsEpVgem0LLNnZNgFId_q1wQ8AQMllITaijYmoecbsfFvTCdWwnyEtAh-R40qSqJQISLNndz6wQ58DtPKYJ6BMA5vg8JHQd1Q37SEuyMYOzgYTemo-RrcZQ9S6AyZriKat-weliq7QUbqj7Ld-1_nNYfscLEuLgq_8D0uo=",
    "price": 36000,
    "rocket": true
   }
