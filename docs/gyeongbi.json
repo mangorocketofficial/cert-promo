@@ -1,41 +1,14 @@
 {
  "version": 1,
- "generated": "2026-12-19T06:12:27+00:00",
- "coupang_updated": "2026-12-19T06:12:27+00:00",
+ "generated": "2026-12-19T23:01:20+00:00",
+ "coupang_updated": "2026-12-19T23:01:20+00:00",
  "coupang": [
-  {
-   "id": "cp-9392159202",
-   "kind": "coupang",
-   "title": "에듀윌 경비지도사 2차 기본서 경비업법 +경호학 세트, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=9392159202&itemId=27892036104&vendorItemId=94895855620&traceid=V0-153-f8cf89acbe910427&clickBeacon=2e870f10-fb73-11f1-868a-e4c11420c4d8%7E3&requestid=20261219151234490260153033&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/D9ebv6wqNEfUCMNWD4mWzRaJrzzODFOmqkzkDIXM5cstjQrdLIwIPI-1F8vpMGYKVAKY33yx6iclqliE_MFhoqLb5a45p_dV2KUHFvnzgshHzJ-MFpCkHk03PqeKq8s5BC9S5a84b_gmDBVkiCfN0zLqBJVSpGYfiMuSEcuB7EV0dFbdAygG9gjj46-7ku1ptD46qYPMZfMEPZaL6yyRkGJl5soRtIEC7RpFdqmtbFkOij0mXOd7kQ5wYtfW-VntUXADKSxAewqlm9lOe1XNFQ_bb4wWv47t9QY8pSohmv6-XWVF-yEI2QN00MPPTNAQ65Jn2pLePJJMVd_nAc86ZEA9mcset9lAMPyoCvqmya5HMeAiWPPm0sRNMsY-qq5Os7Xej61zUENvLxDBH0BBVL0_VjMBo9dR75Nq4nyTX-H8Xwm2ghxtVutOC5bEjx-rHDoKXWUoiHdZJkxZh3R4xd08H496q4ApaRcOsOx7kHMlU2T-4Q5EhtLkvcoUTt6ldJF6EnqIS4aTrzv81pvKp-_dloxgjXAKpYhzQ1ydxeJpOg==",
-   "price": 63900,
-   "rocket": true
-  },
-  {
-   "id": "cp-9782688427",
-   "kind": "coupang",
-   "title": ": \"2027 산업안전지도사 1차 필기 1과목 산업안전보건법\" 4주완성 / 제 17회 산업안전지도사 시험대비, 오스틴북스",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=9782688427&itemId=29287725746&vendorItemId=93477875274&traceid=V0-153-888a28697cc92b68&clickBeacon=2e870f10-fb73-11f1-9926-12334371b58a%7E3&requestid=20261219151234490260153033&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/oan8n7j25YEnvee0oYDxo2Ik9k01JSW2uQFY-2JzWnzitwv8Arry1V4tBIBn7-U619SBSU0blTtQTLM0kxRt_OJ6KLGFWVyKKF_xTz5vSUvb69-q6-9JnOehnxXkuDflkfg70laksGhaWaDULoP72j1dbxMORPjhRKeoIKCOkwHkywJKFBR8TnTHOowGsgw8euZBjpu6UNE6afozJJeMJ6CeJN2pHS_VO9K3X5r6HtS4g17b04gKMKdvHu4b7cdaK0Svl1HtDzucXp4kHDa0wvPgP6E0YxRebFEtOmpEkhJMFcC3V0LUlh9JqeqGUBsAn6LfsCfkdPcfOJT7FKxeiDtvEUEE7FkFeiOvuLrFpgdw2g7nutiV9LlsjqZsZJ23GNyfb7PMlCZc_P6ipXO508SmujGGBDtHx05c_dPNYkj-dnG-g5WMKq3Vrke_idwYTYIIAkgpvVWyxCTwHMZqw8RgKaZTsNMzZQKsZRQUm7enQW9h6awIB118e0boWQF1ds047q-S5I7Zte_0BZfS5xYqomn-7c0jfELM718EzlcuoA==",
-   "price": 49500,
-   "rocket": false
-  },
-  {
-   "id": "cp-9737199284",
-   "kind": "coupang",
-   "title": "\"2027 산업안전지도사 1차 필기 3과목 기업진단, 지도\" 4주완성 / 제 17회 산업안전지도사 시험대비, 와이어투링1권[반품불가]",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=9737199284&itemId=29168653245&vendorItemId=96090357372&traceid=V0-153-dad50f934189973e&clickBeacon=2e870f10-fb73-11f1-8b5e-cd60af2493ec%7E3&requestid=20261219151234490260153033&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/q9uJIDPnj50LCcxjqzQ36O-qc7n41RPsSweWWEa3VFg2AKA75w35eV00TznoCrGRqr5CBGRPJTnU7T3g-kL6pothaf8JblalGzXrhww2czTJWfbd7yuRAkbliKOXObb2GdPOPi2BEsqTHTQM0QTkYrM854Sl83b0YRuGy8C-oMrDo__TzbKBhcYk6zb4AWgKc1Cd5swC39CO6ZH7Hv_-aDOa_j5NGMo2CAQkVOUBfkRCWjrK7V93fei3SHrfFvp-EEeyzmOCOBqeSlWATs6TUn-UtCy_3cFpSbf2QJbLgGiuFFYqkQBjVVL7TJLg3BDXyqPCo6ruzfq3Ifw9QWOIAWv5dX-sig0lX2n7caljdhHq98oxPacv7oaNnSNUALBSv4J4cMt_q9kotaf7sVh2uVFRjgL-Cs93789I16o577NOMGbnvWFBLg-3hxtUNAS1JVI-_fXO4TqIIS_b0-O562FRIM9h-YpqHKYMxqLp-d7NCvr_dXgOSV4w1jbBvwZ_cV_sw1FgWY22WtLGjE2P6aWWQHOqDifZkFBS7qy4ra7HzfE=",
-   "price": 41400,
-   "rocket": false
-  },
   {
    "id": "cp-9392190522",
    "kind": "coupang",
    "title": "에듀윌 2026 경비지도사 1차 + 경비지도사 2차 기본서 세트 + 무료특강",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=9392190522&itemId=27892121734&vendorItemId=88737570190&traceid=V0-153-b8628ae8e1c2885e&requestid=20261219151234490260153033&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/F6bKv9DVAfFbQofhFy1ODuGW13CWjauElHO5uwDZTkmKF9Joz1L_ejoVrPv9Ia7gYcAF1J6YQMIxYSUOd0_rZg3xlxoAuUMbmh2f0IEY-w6On0eKyyGHzp1-pM3e8UqsqTxo3vGO7OowTEll27_iVQrUQB4j88TlpOxIb1a_PWNFLUFiE8nddC3N-DfrYrsnhB9-2AWoRnSc-cPjTJlYtRzzR1gLYJS9kKwO0rh9KoZDUyZIDwz3JBE2ZIhyJ-stIPLAnFc5t_rfnfTY5GOfT5ZjnYA6KgFUK86dnvRpB4RRVKQ8ginYA0NyVgdSl3RIJhzF5xdaplmIUf67yBBxPwUezC4gDFJUEyEJ0-VuGt2GD2yHSBblMNv4Bt8AvKBAdRzHypaixSzH_xK7P-jA3dNu68glIzLVGfivxK1bI-2WpzSzNZyLo4j0UUVUC4eX-lfHm6tbhchSAjtINiQ_h_OQYR-RG0n8pynAxsd6mBT1eXg3Os--ImSGF2WIq89aGBLNN0u5WpUExY_oua4Uwd9rUODwwe5pdQLDVpXXhvoeI_K_X-3qHTEiVy3iMQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=9392190522&itemId=27892121734&vendorItemId=88737570190&traceid=V0-153-b8628ae8e1c2885e&requestid=20261220080128311002012272&token=31850C%7CGM&pt=0&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/fmhc2wz7VcDV3pY8fpJ36S7pPfx4V_fp1DYK9HobVVxnpq89E115n7sKtP3KIr5GbS80sITE7GF4JoSuS9e6FQoRHzw0KNlqsMnAXWJWvjvAEf4UD1xmNZ0ns24XshrrVAHzN7gu01EV4RxIDnieyBS-gmlc0K3iaT8NfGpMHXnKaDZ82T9hKXFIAEI6u6pLRjhVfawGvNqxV67bV-HykicnXSykJPRRvj4spFpKrY7kE1aeMm46m9C3GBhNMXoqS-RhvRY3iFv4MKZG3QofgYKh2i7JxQlEcNOjDVM1Zt9WN7FM_mmEaA_njAxOswfvDu4L84LS_BHVgsGz-PdhWvSqP4MY15eyoPeOjcrlKBKqCcspbZ8JfN2huKRCzg4BaaTmZvTVL84Bmi-WBkgDkXplVuZO4IBudrMcyq8Ma3tfNSV06e__Az_AqWwXSlSc7edN-FhB4kVGfNbjCZFbmSOR7xRIWPoOz6qdhzRHFwl_L19BzgCqOsK6x7WZS2N_r-3T-h6vSNVYrsdR1QBpwu3b-PivO2BDj5FjE5760EPMG4VIJtr5yzxX",
    "price": 119700.0,
    "rocket": false
   },
@@ -43,8 +16,8 @@
    "id": "cp-9402874323",
    "kind": "coupang",
    "title": "경비지도사 1차 2차 기본서 세트 책 교재 최신기출문제해설 2026",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=9402874323&itemId=27932017242&vendorItemId=81091232240&traceid=V0-153-e1b19dadc750521e&requestid=20261219151234490260153033&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/p_QFRU8xRCDiAL7lp__J7FZhxHdF6x7YK1zzO5VO4VBm5zUAp9ffHmo9ft0kd6oF9t37LsKREpqlljzMJkitrE1aILs90ILWu-f0Ga-tk7iNJ_pPA5qAA13Og6v65nqgPzStLCHydniTrMgposnWuoyM8KGCYJSkhm7Vq_5PElGh1CxPt1KEoLbKSj2M6i5mMf5YzslJDlpFLb5Yp8Abdnk5voKVU0-OJn6JN--VJkSUQ7KaeBb6VkSpSOuu8QY5a359HpxEqJYggY4SmDOpsvbTZdVydGFEXHpuZ2RWMVZk9rHJlLt2L52rVmSWWR8TuE8lrJhCOVR-feh1Xu2Dj0YOB4ciwMjbTe4JZB28OLXTfcffQbnmVi943dg8IUWjIUF3tuoVgZHym8ovh1mlvf4mXZXewaJjzh_1D7lfWY2CLZxiYmesmLkkYySvMGNCDot3urN33NqFdUeZQYpjz5kGVtQZ6Isqla-9k8zi-yj5sTJ-3_MkcZGlocNw2ZnEY_9EgHnqB8JXpOl2bIo2_c5GO_hqnThheKY2bjEMiCFuTvIDsppD8RZitpuB",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=9402874323&itemId=27932017242&vendorItemId=81091232240&traceid=V0-153-e1b19dadc750521e&requestid=20261220080128311002012272&token=31850C%7CGM&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/hQEtGS-m3EuJcuOfhQaQnWSfclV9asil3R9cDrcK1g3bUu7aoVc7Ya_M1HcIg5Hg7QuB-fl9GCww9v6QefAvszTalTSFljiCUiVaqzK1KtR8X_DCG8gIo93uk8P4LsU8bismJlFap9dArXMm9s-aG7LzJzKfWr-WzXhgw0bUablH0BH3d84scKA7Nz-Dhj5k6w1mvUluxiljz_QR5-dBFZLCfaEURrCawdrwsI_tIKLRecSdB_1gyG5WYU1IZ6TutRjomKQqc-cUip6hQ_dRP6cvFHL7DfD7udzr97R4O9FmKUmg3-6pflHWJqPvb29DYiRubURJyU_s4oUEW4ZEjZG__rPoC8tPP-yHUthd3ykboAaPHJTSzPS3-2K8HmRX_KCI1hVwyhmjxHB1q2XW7s1B1TGiW4evdxAMxCU1CBR1GaWMrBkbHVZBmOzmDl7GtacC17sLZnETZurrIxRnvVtXhLoVGLLhgTf08yDL4NUfYCL3CQh9YWfCmOSEJLAqch_T0mxG89VZr9ualHI7wwfoDurmz58fpMGnFF6e6wkgJJb0_bUXov3jEA==",
    "price": 119700.0,
    "rocket": false
   },
@@ -52,9 +25,36 @@
    "id": "cp-9877415935",
    "kind": "coupang",
    "title": "에듀윌 2026 경비지도사 1차 + 2차 기본서 세트 전4권 (무료특강) 수첩형메모지 드림",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=9877415935&itemId=29592904542&vendorItemId=94880066759&traceid=V0-153-513b03c406780171&requestid=20261219151234490260153033&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/lvImQYTxwgj1XC0ZlpUzJmExm-iD3z1j3rB6gi7kcbTAKNje3s08eoiXbpgIfq83oaM4NU_mOLKndLsB4-_tbyQTozwLu54UQFbJLJnpGLcT6LCoV_rSm4Pjn2tS1mVtCf14Vx54G4nMVcgdyKjC2MmsJ_V8xsIATw1XMoFVaNKDZq42Ab9-e0SujjkJqatFzM5BaO6Q7CRxrdcZJDrQmpAdaKeIAZzPDB13AtF21IDacmGZwEmsLsQeROt8pMQjk1txtSBrQJT6ZAK1Rxm51BgfZPFZK9i2miEUgoJiI5ZV82EkaE6ghtiySRKr2_NKUx7LV6pPpS3NrJQ0129Ma_2z8XntAgueuw93vaPt4P16ojBRVqyVAvmtM-jAtNaGtlSFzBYx175ao1PkYscngoZLf-Qv9fM9_6uUgXCi2Uf3jPTz78yTcLnQMdobuhTJbTJGWKqaFtAUdohBrZMV3i8932f3lChhHL9M4q0F6I7cKT3PX2BCh-Lmoi1RPfzEHV6lJPM86Xj1JeWM79ubfyQaznKvH6Z1xmwtTkurmQ93XmOoRfazLWO_6GaIKh4=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=9877415935&itemId=29592904542&vendorItemId=94880066759&traceid=V0-153-513b03c406780171&requestid=20261220080128311002012272&token=31850C%7CGM&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/6PV5J3DHGBrs7DJx6D3IxS2FA4JXOs8VqH93X_Nceq3y8FT_9C9FeJxaiYVbM74hOuTQor_GrKs5tWZR1-uyIE7OBoUiROMavMtiwaQKUv60PgdufshHf4bKTMlhm-TITlH4ykq5vWxrFBA_-Dq4xOnrlRt4CqLwc2-1coUAiX6GYDpimlJW4zsGb2HeLsSamAkUiSYhfPP4mezWBnfZMABdez-yOCgph0k5uY_Tdg8Dye7geDTV_lStUlp07wc3EhOgrKyodvoUj_mewLf-45kM_hzbOuUiG9CmSxmKBiYXSeOo5E_OqSoWq6HNJG_fEE0_1zzKhVOWsoI86BPKp80VrCz_BVOfLuljKZDUTfUE_iqpbIlFYs34Db_wvrbqRP0h1xzplDMPvjpn-aLeIRjQLvYgZhmp6FFcw1ClstAt7k86rgqvKkktCTvsnXVeltD7W6-QBF1tao16L-RIvVKAxvp5o5Msec5lNyH749E5O5Tk6y9nhqvH_Gx5PaVgWabYJ6Al6MxpMljBYRcLh5s3iJOmVN5SziO1skbklccVPxj3VBbWLOgd",
    "price": 119700.0,
+   "rocket": false
+  },
+  {
+   "id": "cp-8606261836",
+   "kind": "coupang",
+   "title": "시대고시기획 2025 경비지도사 1차 2차 기본서 4권세트시험",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=8606261836&itemId=24958045336&vendorItemId=70488506545&traceid=V0-153-361b7f661d35e340&requestid=20261220080128311002012272&token=31850C%7CGM&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/Qrk2BdnrrxCuJMc3Qn2zvcfZ_2grC4JD6jVk9LZwtAO3iBXbHwmf3jfbKZOsfoK9R_4AASCHvuvzJmkdRWWNnwQvj30Oj8RUZwPu423bij4jNxOejGyTLI5J2xnhUbL-L0ITGbM-Sf-MHCl83stg0gePyPAUNFJoMovxrixPdFvnUNB7O-x6Rb4royIBCdtwbEfwY2wIA0GGzSpHyIjg0Jqj3pWcigmm8NmQ8mwBOiMpyIkUR8lOjcUuvS8XG9ZuVHBJuc6V8VDyARuk61fM48idKJXxVks0d_Ipagwqbcvc-rPJz8J1FRbmydZtA6eAkw0yKUN6KlDfn4_W3fZ9Vt_uBgU7S2LKnZWdGoOapIPd7kfPhSckHTqpsuIrbVxYWy6G-Jdc32aXGL86W1e2hyu-W7F-6OU-sytqbOQjG8lLF3iv2LtaP5gGdUOvJqwXh5OYHVYA-TndsOAsX8loobVvPX3deu7hnSNZt4OmR_iRciwScg3ft1bsMLmPORySSMVkzepvQELFba6A32xzCfCWdazNH4Pz8nCzv1U7nLd5IAt3zRu2kyyS9Pw=",
+   "price": 114300.0,
+   "rocket": false
+  },
+  {
+   "id": "cp-9716195543",
+   "kind": "coupang",
+   "title": "에듀윌 2026 무료특강 경비지도사1차 + 2차 기본서 세트 책",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=9716195543&itemId=27895375447&vendorItemId=74618149197&traceid=V0-153-84755d15442d41be&requestid=20261220080128311002012272&token=31850C%7CGM&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/dLgkAkIj07mg7D3jdChNoCJ9mmuL2zi62-TNraQtocsurbwqKp10Mqy3ZsclEyWpqBr773-DY81Ps4ShGSjYQjbfmaxG5uGquuXxnVhxpgxCKfnneF0qCDXiIJ1FofCOhDlprAYUChN0G3XAX8fIQpnAF6V61Tu20qqlkNEnF2od0A2OEAJPbflJrbAbIWBSYs48qjAvZqEJC_BgH8Jzaff-NHtr-v60SPbok5kC1CYwstMz9q2IbRrWkCLsaQ4Oh0drLsqMGEiAagiK462qO3cc53uc6RQiePiziZOmj5RCdBFSb-aWLxwWIazwL6LsYtngY82SN-qLhVAhafizQjlv8kCn7ZK3V20vjeGCOyRHttKAzKPEEk1nZnqbx1aMNcOfu6_JIyGOywQJHdJLZDUvXxXVT2sxQtHv05qxNYPHOfs6L38vrfXFp8OR1iEIGOD2Tq__UaJ6U4hKldVyOMfqie0msyAZYv3pV4VsKoc-aIoIf-L9f1SzKz3fnLW77GHpFrPjW5l1dCd8YNGmHUQWAElFf4zCfuSHdYZqomAefvwMZ4VmTOf3",
+   "price": 119700.0,
+   "rocket": false
+  },
+  {
+   "id": "cp-9802454262",
+   "kind": "coupang",
+   "title": "에듀윌 무료특강 경비지도사1차 + 2차 기본서 세트 책 (268706)",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=gyeongbiapp&pageKey=9802454262&itemId=29353129944&vendorItemId=96266194272&traceid=V0-153-192142355cfff005&requestid=20261220080128311002012272&token=31850C%7CGM&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/46J1742NLZfNRUde47zxfPgs25M6eRgtMvR1C9XUjoqCtAC4oXPLUTOIJ51YPkeBxwCk0EGmNoIug2wVPhlE3uVFx3whg6btN1DLvfqzJqvJQrr3vfl3zzxUVZ3jhYZNWBEjKN3rN2zII3fXVOXo17pzsC1QC7qMBD0g63Wu1XZscpSb2tfLgaT4BZWsor-fj0JmICxnVPAK7m66YO6ZC08EmMLg0Md3xvPmobEXvqVa1Pi_2qDDtIuVyu4CF5KsDTJHyvD9lUkSfrYgw80jgvyWTnftWb4B4zfPetRSfzqVViWtTT4Pgfs5aKsAxzljJ3SxH3zAm2Ya1KewVESwxtMoxEvvk82Nd0axmAFesqaZcMALHZQq9RfptTZ_H5-2H2HOSORy_5zorFCfqebrOsnYQLZ71N3QMKgByCoamj5xlWtzQf8e0erwoHU07fbiGKQCQ-fUY4eU4Xg0uaJY8_8eNCEakaW2t7oU32khvWIFrU7SaSRhb3iygID73I6IuSm1Y88C7_GvD_sJwyL5qWOZS0m5gDbLabsqqEei-vrFXBQDIEn9Yd0V3B8=",
+   "price": 172100.0,
    "rocket": false
   }
  ],
