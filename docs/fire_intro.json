@@ -1,14 +1,41 @@
 {
  "version": 1,
- "generated": "2026-12-19T20:14:15+00:00",
- "coupang_updated": "2026-12-19T20:14:15+00:00",
+ "generated": "2026-12-20T14:28:55+00:00",
+ "coupang_updated": "2026-12-20T14:28:55+00:00",
  "coupang": [
+  {
+   "id": "cp-9371033723",
+   "kind": "coupang",
+   "title": "2026 소방승진 시험대비 소방교 기본서 세트",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9371033723&itemId=27813427939&vendorItemId=94773253549&traceid=V0-153-ec250de4ec20a614&clickBeacon=b54dedc0-fc81-11f1-83ec-5668682bdfef%7E3&requestid=20261220232904737190279741&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/UHvvEezMXUBaXA9YUPFRMGyk_RGi_Lxmh5rAEM-jBvw1kgBCFFOGad8M6SDoZj2hJqW0x74qtdDVhipF05q2Y8y__dY4aL2B-GosPmm6UFYgDlJzIGwqVPQNwlr2XInYK0kIsIjl-y0DRKbxjttI-ieHLd4IiIIIlh3yaPwmU6Squx82TfAojGweVdm5Y10w6h1KskMJPyPah8NaqSLhiMZzt8hRxfxDKxGK285Blj7hJ-45hZleG2hIIySp_knmESPdMl11IQU3baWfBVW0uisUIveLp8l7ZBq4FvjOROSOYVBbz3ggXlYEWL8IiMr_5tpfeU4_9ptzj4BO0WFh_8RdDuDw9MNmzDQVdic9vqo2V-404EV5g4BMp-4hW-KfrVxoBFW-QzpP0KUzymTMpbA4RxfEjpcmGXUaXLegSBKDZA8wppOfECIyfOGf_pHzAwnYRfSgVJnNfj1lgDUkfkgaVOvj-crQDLbJE8LydzE-btQCgftxUZRQBd0pdWosYI0ztInLakF5Xehq1lV2HJ43eMf_8doYwp4vrxKuwmPj0t4R",
+   "price": 152100,
+   "rocket": false
+  },
+  {
+   "id": "cp-9371033750",
+   "kind": "coupang",
+   "title": "2026 소방승진 시험대비 공무원법 기본서",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9371033750&itemId=27813428035&vendorItemId=94773253618&traceid=V0-153-3b775a6e13f7c18c&clickBeacon=b54dedc0-fc81-11f1-815b-9e102f731453%7E3&requestid=20261220232904737190279741&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/eyAe4Vl99yncN24We_UmgLXR481jJV1FIFdysdq9ihy1yLEHagiqPRjccM6e4yIIfp9PuS97q8Bw4g38vPjmMeFBXcgWpIgZR11RuFz2NPMAcjUa9TAaAe3jW7VLZLFHPooQmAVGn8Rm665GQWNLjv8uzfRMjRgUmcer5o0OQS-5ty6lBBzqSYqpvPA6i0Nb_G4eKEeQAtXZ5bu5TXHefZpasKGC3Vp0cLXnKttXzPjUoP5bmeRgkdVobUkV1HYD6ukLeCNFaygrXM-Qerk3szQNEv3f7_c3s4RQcf2tyrNJFkN93rgk5DZpANBzmWQp9PzUlelD9xp-tWtz5Zvs0z6biplHFsYh1e8XXUkgwULZddx2HmCGpkkmW7MaDBx91vwl9XQXURF_yy9XmvM0nAiYPNSFMXn-mCmcm1i8oByMWEKpMDkZ8di_YGVWH-c2uABSAczu4G6FrGWSa8qiR000IuxFmPiD06ijsN3Y6J6zE-iXjAXbxBztALRiM1BVP-_4f7m_p3RrfCh6BAmvkrhvlG2d9kL2LAeBLC6ALfQP0EmJ",
+   "price": 30600,
+   "rocket": false
+  },
+  {
+   "id": "cp-9371033744",
+   "kind": "coupang",
+   "title": "2026 소방승진 시험대비 소방장 기본서 세트",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9371033744&itemId=27813428008&vendorItemId=94773253611&traceid=V0-153-d7c3380d748e6c2a&clickBeacon=b54dedc0-fc81-11f1-9f81-c0672e7f6b31%7E3&requestid=20261220232904737190279741&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/c2wYj56Iax8kYkI6c4U_NxbmnCmV61kKFvElRBXyOt1EGgcDRfoUEsaO_NvNKbujcozsO0t2iViqegmaE5pEPrzIe-F3FK3T_sgaAygdP9gRD_KE12UhxV7aBJociiMlmdxYYmROjCF56UV5g9PiSz9YjT-0PTm7u96heILypZ-HQWcU4hK2ShfsrsYc_sC6lSpb0a1FN1s9aXa1WuzLpeqOJxee4V2sjqxqcjpCYQIMUhdtz54mYN0zvhippsX22TL1H6812Aausq-u0-8aqY3DjRrmuqpRPwVveGoYy_OXAFLujRx774Io53C5E1DNpTLidP2TSMrt84hZImdhk5ZHo3Z0oEbh1zxzN35FL3S-XdxHd3IWDpAsQUZbIeklWp5krM33oBWAfmYCPMH-C2jHW4EMY8Os43Aq67R0tKD6eeujc5y5oArIf8s1r8rlmLRWUNlAzHNt8wZWI4o_-Q6rW77dgbMtALbpkbowWFBXtcwWieRSXD1anSJLwwak6nf0Z_albXk8e_5wW8F3l92p6f7UBL0Twd9xsm5L4e5k3zgO-g==",
+   "price": 204300,
+   "rocket": false
+  },
   {
    "id": "cp-9706957504",
    "kind": "coupang",
    "title": "[해커스공무원]2027 해커스 홍대겸 행정법총론 단원별 기출문제집 (9급 7급 공무원)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9706957504&itemId=29040889893&vendorItemId=95974944823&traceid=V0-153-3b6f69736dee7d6f&requestid=20261220051424457128287529&token=31850C%7CGM&pt=0&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/3eB66uODr7p2w19C3bLXaRsszSpHFacjgE1RVHY5wxRooi8SW2QdN3Ozi2Qmg1JRMETI11QOSEScDy_JppFmJ0pBdXNjJ052pj2aJW6Xi1mJPZm1Lz3G7GKcvrd1uUel55UFFm7JvdCWvL-sQB8hJzugFSIT9CSxqhDl9JRt9tJnF078FcvHrk66VHXfAeSxjAj_zXwN9ThsOeoJuFpp41GI41tu_CZHu8GapMJPXowwUo4whIroqRaV7n9zajbfhVbuNMEtQRoY9zxuEjzjSY__HS63xlV9YUleKb_u1ppTvnamIEqRx1mI-gWl4eHzV83EMRSJomdC3A-EUCLBAHJ2qY1TGAfHiGzkKwBD84JYCI4kA4h6Eex5bQ8EjfmkHPSLsVGMLC2XeMswUz8g8MAi0KOqIBx7MsOtMGVcsLcDB0exSSp_eWTe1QjNtUE-swGQaF8oi-2X4wiew5EATcYNBma4K39JiM4voSHuSXNmscCHcc1_4QwRoUwJeZ2FHOIbSBIV9fOzqSUIS088ytKARbfeytpOUAfXpmUuWiDhwne128MV3ufsjoY=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9706957504&itemId=29040889893&vendorItemId=95974944823&traceid=V0-153-3b6f69736dee7d6f&requestid=20261220232904737190279741&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/ANL5pbqQssVLR6kRADRtn86XqblFtu-3I46-v15mvr_EWJwI0RSUF95TiTSqOkjG3po6bVUCzRtsL8CFWFPpeyA86jLAWtFqiLOij9ED054Mzb5jsKxk5ll2M2ryOL1Pw4SukK_ulJRF6qBQztFm0b-R3vrrz1cDjSPuDKAA_NicuOLf72xvXNQdoTCy5qliN1zYE229pRZW2Hd32fdVWIpxLEm_Z1BDXZx2p_NIjOQgvUFmF5B5LKf8HG-AhTEs8GC-9nNKYS0D7QN_j8FJ0O6wRyslkD9bpz6Uk64W9sY6GdTTZ_Qh7OiOUWJD_lZq-akiW6bJ31JaeksG-Io5ItEfI8RRrcbZww31lgxrcyUDvg00wS2laKG9TS3CcafbYVKhlXz3AkZwzMpy7ZiEPRw-lKKNfSLtg8_syxCjBbicMCmy4yKLx_RDHdCkOQ4rjVzR3l07K7ekXTHmoGWc3-fCthhfAT43dqWhTvJ5qFvCzzWnwgu3nQuXqh4nUnlHGCx84DCmr6L4vYIRBdZdqgDZk-OVLyvEYiQ_BDS1EFc3lNcRhclttOr2sr9MyQ==",
    "price": 35100,
    "rocket": false
   },
@@ -16,8 +43,8 @@
    "id": "cp-9644033253",
    "kind": "coupang",
    "title": "2027 유휘운 행정법총론 요약노트 + 기출문제 요플 6판 스프링",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9644033253&itemId=28819047809&vendorItemId=95817056642&traceid=V0-153-986d559b10a4b7ad&requestid=20261220051424457128287529&token=31850C%7CGM&pt=0&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/KkbmxF5p9kJJKtGDKgLXNv2BiMF4FX3I-sXq1l6Iz8zKueCPOGVzQGkOgCwHVdQlLP1e6Ty92o2PTkbxK2chqaWMAVZVqtMQu5rL3hkosQNbaxYzrjG1lWbMuRfRjNQJHgBSpYUaLSA_K2zB5kKNZ9RCDm4cWdxjAN7Du72ula3kAUF0QV7hcNZ9l2n26QaVX8Z9iD6N1dvS4vKvvksJr3OdPgbo7wDWBPzQrtKng3awrVKHOM_5sg5pZ2NBfEzp0ZBDqbzqU0QZDT8hblVJf_rq_loD1WRVtPzzOYQTxqyLl13aha-wTU8V49TjC2fFthbDfRTIJqXMaEafY7aJpxVgKl-lCQL3Dzr3-7ZhWa4wRVQfLkooqe52eIE_3SysT5TNdmWqfycSxUFAUEKjUlbrCVh1kbKdXp69DmyB2rkNFj6nYYr7vF9sfSFaXnGVmtxkPhadc4gB3Y4A_JeQ8Kxzug8oMrTOO1C-jF6Fumhz_jxGUbcnsLtzBQffkC7ootBsfK3I8Ax97xfMtxNhhY8Hw92Y9_Yv1cuz",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9644033253&itemId=28819047809&vendorItemId=95817056642&traceid=V0-153-986d559b10a4b7ad&requestid=20261220232904737190279741&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/07V1CNEMmg7qip4L0xsqNDEIUHsicl9L2Tf2-fwU0tyFCKRSdV3Lt0W0M1ZcE2-Z6q4mRCC2oqrMDriW7vyjD--G0GjWgHAV8nQbbinosSgTyBhhf09vTPeaS6V8jYAlJjV8JhsnLJJJcBriEB_BM4N0RIplENurQds0jQXGhuscDOvj7f8WBlhRfK5Q-bwIx8wmO8L_CGp3KKRAkv3w_CdbFKYPg7q845IT-UduoqGUhNojsLvOQNyx_xSoCYkrbXWbfYbi3OqTf0RIbMZwct5K-bGsV4HA3UwGgdz7vMCPQ_ly07MbWvkJ7WcbbCAkgcHYyp5-cyukec5LFjqxIbPJctaCUHW0oW6TaTKgrif3QEMDDZJ3-JSOJS6nmmHHvHblcKtbmfihDOhC1V3Z_MybX7lWnjiIgNWCXnc8zY39LkstWk8rKN6mv_gyMPvgiVk1KaGDPad4yT8X8B3r4ovS22TyTsXocVOQeIeW8LIMrzRAWf7fpuVWRgw6Po0D4UufbfbedZx442IiarhqhmTaBawzOLfXGhKNyhXkE8o=",
    "price": 33300,
    "rocket": true
   },
@@ -25,37 +52,10 @@
    "id": "cp-9651393658",
    "kind": "coupang",
    "title": "2027 공단기 써니 행정법총론 기본서 1권 + 2권 세트 전 2권",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9651393658&itemId=28847435537&vendorItemId=95781332302&traceid=V0-153-56b940aedc876ad3&requestid=20261220051424457128287529&token=31850C%7CGM&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/AMWcMM3jxgVvnhiVAHFTw3lrfzEZZSRpHb6fLdNtsi7ER0S3-JLa6mWMSK6LcpewA4l9hFcSm9D9ZjWpp0iFbw52KgNjcKvWekSw3TVieoL-egzt8HXMTtnfSaTCy6zqaoCpbSH17lnOEGo3vqOw9YoaK0nxB1PROL21Z2EDHGAi1wqQTH5nwDf5x20Z8LsQ6koOtxmdGiBsi7rwYdSrHkRsWQ18OsVd6lRw4zOsKAZYRQWIT5Bde-s5OE4X1kI6fxciw8jLx5kZvs74bpVuGGmx9zrGmMkZDx-zkl3mozK_WJYLNTUrVlo57d2qBbIwNyRlCNv78XYNt3dJvDRCsYtogL-CJcbpr3aj8qjG4BgG4mcHqfziGwIUhEBE9f415sBWiNJ_OVGQFLU69NW8KV7L9ChKtvzNDwR0OWH9j5vWnHKSazYzedxVXuCvpRlzwAH0f5WJoDoaaj977u7CLf4p8zDYFYmGJ56kupAzSS8W1hLC2Vu23KEEz4BJy1amO9YoMIvjxpcvZzSSoYqDGAlq9nVAkeKtw4ahxQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9651393658&itemId=28847435537&vendorItemId=95781332302&traceid=V0-153-56b940aedc876ad3&requestid=20261220232904737190279741&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/Frj_odgre-Zb0yXQFptE1Q5-W62VbmqVG8snQJQHFnPTBcFr-x3SHTCuIRbPEXMueHropdHJVAqYBfND6q4MSSdFtZ29js4Y4KqlXfxTFNfHBx3xo6vp8jRwbUgQF0ZUbk3gFIGgq1qS06YWk7hGJpxHnnu0dokwibeG4DGwOM7lzdSddx7yPbRMxRO4Dv4uUNE4Cp9eIrrAmjTkFAwWiabe2trkjkb6Maq8q_c-8zzESuhplWjRCzrAGqhcgfq26Y4DA5vgR3nBhEMhDstbnddRvf3r8XVMbws7T5SAWlftrYpsNzglq7a9hb-2JeI2qs03dXXEpIpzqLgNfdmYo5lEbXjxhBZb4I_XPfkU_cBR4BO4dxDbI27GNK1CdVOkoH3llQIMA6IPACeRKc1rFKeuJYGxGoRnPSPGTA896q87HQn0P1CgLANGm8PgLPDXF4tTuYTQlQT3IvUWqSlh1TixDAaWY7s355DYxrAdJiv_Re8AMw5067jRrimF4wP9bK1_Cmv1uT7pjlagKENXM2nsKMk8QVfRDBrL1NOJoh4=",
    "price": 39600,
    "rocket": true
-  },
-  {
-   "id": "cp-9509107656",
-   "kind": "coupang",
-   "title": "2027 소방직 시험대비 So Nice 백소나 소방학개론 기본서",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9509107656&itemId=28336277345&vendorItemId=95304037336&traceid=V0-153-bee29b0dfabc35ba&requestid=20261220051424457128287529&token=31850C%7CGM&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/0RylW1Hemlt9lEHz0YGY3rTqHnoGdw1FiZ-mCLh15jHYALvVKfd1vxf4Jt9Z4rhNPCzxsZcNvX_SF_geHxPunVNAFnuLP_dz0-6swngIviz8aPs7yBPgLOfty7eUVvBUWW2U1sOQiqaC4GB-vs-6-CBNXA3XAV4rYzfWQj4stpLIlZyGxu76JdjBvexTP3BOyt_fc5sMjtFUCv8oAf_5HATosUEAmFnVfFZN-I0zRBsRnVpZ71teRkf-R1bxrfYqig3z2VnPK0IqoPm9t-FoSEdSTABFdBTx6Mda49y7kcdrlI4kVlsMFKuejtlNPbI7hXgiam9R8Qxg7kLlZyHbg8GdPZtFZ-fYjgPdn6-aDgKZDjB4nVV0Dk03JXVX2SCoOkS3l_lM9JWKsa9W3WXYSusm3RnuTENfWTcjTMQhbRHLgh-imAVI4H5BugKQv1gGrgyUpvLXDlXEce8btRvwloSE4xCr92t1myC1yggWIba37heGhSnyfvXcbQwjsuHDpjWKtAbW3Y-PU40HhdwfyoatmhiN6ye9ow5TbA==",
-   "price": 38700,
-   "rocket": true
-  },
-  {
-   "id": "cp-9509107498",
-   "kind": "coupang",
-   "title": "2027 소방직 시험대비 So Nice 백소나 소방관계법규 1",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9509107498&itemId=28336276362&vendorItemId=95304037321&traceid=V0-153-59ee09e2ff764f8f&requestid=20261220051424457128287529&token=31850C%7CGM&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/GgbJM69OqikymM4PGs8ZzpnOv-v_asdN9x27ihEVibz3H_EweyWpO_n21Du9BCd-FbAr6Xp8Ba0aBS8c2BgT45JaZrxAswi63e13n8ARWXbw4-XCu1pUTuxQojpcuEdmFy08yTsWuFHLA2xxZJ1VKwrJAbPGEywb5dWri_7YXnzOFO9fY_crfWn4vBlc8NfGvKTFq-VHYqfH7F2ExefTooVNkK8FwS3DkX0QNF9Ou90KFy0GSM_CddMvPWjz6y4MhsIiOwpxtCTWugwWIcO4fdxveYDchG-Vv67DfFHu5mwZXioC7O0E_GNk09W_y4dyo4QYs77rrA_muiieTj8bPBRKTDP0YVK4__o3ThnHFgxFQfjbZT7zdnvAB0Mp3KnJomnU694a5Al3XBkElU6_4AqMqwJhaVD1_n60fmXlYN0Bl5LrVcQV_q2Uc8IoX3fcDp5l7jcjXqUH9ufRfuJJmZWiaygXXTtF_6AVUdn0dlmLWg9qOprw1W0BvE2dRhmNYePVdxr-iRKCfrdLMbZSFTByZ-GMA7S8UjwB",
-   "price": 35100,
-   "rocket": true
-  },
-  {
-   "id": "cp-9512291914",
-   "kind": "coupang",
-   "title": "2027 소방직 시험대비 SO NICE 백소나 소방학개론+ 소방관계법규 [1+2] 더나은 백소나",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=fireintroapp&pageKey=9512291914&itemId=28347335664&vendorItemId=95630653620&traceid=V0-153-567edaf81d58b8c3&requestid=20261220051424457128287529&token=31850C%7CGM&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/xU1t2x2S5YHGvr3LxawW5ITlSeJMIfQ3vfZSLbVcvpp1RZJC8mS3RtnjaCpD6wKV42iA8VSjcx5PTUBdWB40QsXDXNvX6Nyx-GIBM9M8FNZdaPYZGrPml691Wc1fCGIZUrrFlbg_yg4dq8zuArGK3zXwb0kzm0mfT38qyrf1A-Ld031d-OEmB2Cq5oUmxePhyDOIA282dm0hUvbkUIm2Dcp7kNvpmMy_ZrAnD5XwTDEvVd7k5-yR7XWUc3CByq6Xcl9VPMHM_hbXyu8ej6if5vCObPTWcJQjZeVcVQInhHs5BeyoazkNzyaGE4YHe4gDPLfW7qPMhQuVlE5t5AKQox4cpm8nEl937ZqGFvc9Xdnhmcal2DjtYiAAoziGjFsPoInIaFgwhHxqRAfI2VePqwadeD6CYcw0K51VIDjTMRnAjbKzMTnghGKJrNYv8Fmfhu3xjMdZCTgdXdjaczq6keqI9ShZusEtmQLFqI1m-DPpP5a86Z26-oEgZCnxD0zoAAk0A5V85m1m9YlR1tye0Dn0At08vN28nJB9X4kdIFW3vG_6Uk68_KyNWaYO",
-   "price": 102600,
-   "rocket": false
   }
  ],
  "house": [
