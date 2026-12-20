@@ -1,14 +1,32 @@
 {
  "version": 1,
- "generated": "2026-12-19T11:57:44+00:00",
- "coupang_updated": "2026-12-19T11:57:44+00:00",
+ "generated": "2026-12-20T08:02:00+00:00",
+ "coupang_updated": "2026-12-20T08:02:00+00:00",
  "coupang": [
+  {
+   "id": "cp-9875618460",
+   "kind": "coupang",
+   "title": "예문사 2027 채수하 토목기사필기 과년도 문제풀이",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9875618460&itemId=29586794415&vendorItemId=89460673484&traceid=V0-153-7addd0c052429c6a&clickBeacon=a396ecc0-fc4b-11f1-9022-632f28dfa20b%7E3&requestid=20261220170202195311949211&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/F7G0FHMuYTfRNYpoFxU0VNSi8A0r8UDxOn8x5W3xgwtXBSTZvLifU8VAZ-bxJftsio5Avn-_jRuIPLMWDGsuH3vX3qSy6ZPLCroeYxW52eRKXXUa8eDTUhItMSQRj4qb1IgeSPxnAHPbj4CUdYaub6V-finkuIS_bEaoWLBr_zIvHslrltx7QJtXnX1rAuYiCW5OtRDDipHQRcKa2fSskJ3MJItO8_SWWNN3rFLqjOjL6AfQmlb8j8ZonRK0QT2RgYxMCZz9xePKcPdTshu2NicSZmwTYzSeiqgV1IGFQhZe_bn8AeiLOUW-yCPBDT532JGSHgtXsl2K5CB9s4Zl5VTna_XsxdU1JzUaY_lR6fmnFoJOoYBJXr7yR607XFFV3Cix2lN0lYL_Vo7SiVr82exxX75Iu8BLrNR4VNMDQpmwnXMDwO4kY9DIXcn4eFOVcx3BzLNSCQWh3OY3LBkQLVqJD1PjBFzZGoQVNX8C-XxvEuUKpJYv_yMulhWj2RsqhaMI-V30hOS51vXbp_tKuJDgntD7sp13absZ8K17mg==",
+   "price": 34200,
+   "rocket": false
+  },
+  {
+   "id": "cp-9768945806",
+   "kind": "coupang",
+   "title": "예문사 2027 조준호 수리수문학 토목기사 산업기사 필기",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9768945806&itemId=29239743841&vendorItemId=91627509129&traceid=V0-153-5f2d10e4864f8e07&clickBeacon=a396ecc0-fc4b-11f1-a491-ad7da5de7ef7%7E3&requestid=20261220170202195311949211&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/kewVL-f5Qj7HB7jCkU_8HQzcNmGOCrhpvZJh8j1xclRsxq13y9EmBLFcIevSaKDHUJKfscLNSetHYsC_odPicAD24sBXr_62NXE1jX1V2-346QEHojlz61vXDoq1IaKofU_4rk4ClRl_FkN4AcKEqvyVEumQmFe_sQ-Z9zHFVJYo-kHPGG6tjRaGI3XoHcv0KEF3lV-iDVKnCETVmOP350Zbeich5NlbqfeeYCpVanZXKcAWNAKFMAYPh-ifuYbEp_mC0JGBjPPnGiyaqLqyHaclXGL1jIYTybVa2dcDfcr00rVhb0BJlOZAYr286K8fkTPnI2fbKLfW_AzkvmtBEl8D0tcdRo3KBEpllJDtABPGDs0HLK7TMJTWGs5IO3NX7Dq0Fu-j0129IHeNepvgrgg5oHsdyTipBJvMJaLPlHnnuL9fHf6oj3xaBysH-C56P8e-S61vgrKAhdJb4a4th3AVODeP-dcV3INDptW0r8OWYLxuq_aNezmsKExulGyA6l6k3ZUaf02PxjNfe7JHyEMo_RmvXDwV-gfsSIr6XYFa",
+   "price": 21600,
+   "rocket": false
+  },
   {
    "id": "cp-9805938685",
    "kind": "coupang",
    "title": "2027 토목기사 필기 4주완성 핵심 및 출제경향문제해설 한솔아카데미 스프링 분철 제본 3권",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9805938685&itemId=29365278622&vendorItemId=96277776080&traceid=V0-153-81cd2fbbff260624&requestid=20261219205745754219953796&token=31850C%7CGM&pt=0&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/WUC2yPDNwZS9PBsVWcLpDqwGuoYfFXaO2EqCZvw8T_WM582zqHi7eswxVST7_9-jpq0_UaDsktqveTBI2kxGF_tRWr0RHlAHglgcLuqlU3cegkP4qSYfmgohNLQiee_1EL6elQXXKa3B32QAalJvllsMJsKfFbc5rRmNSecLsPidZAPnDq4-A4LUaO3Uw-aH81RxGZPhV7RSQ0F07roUuvt67I3RhTIHbLY9wbCTIJ1QB6_BEe6NpI9uVpdzBvg14jioHwWiDn1JCb8GBiHeqdEK9fuV5sgrUtv0H28pzkyIFOVq6VULC4Nmomh2xu9ffTesI3mYJr6A5zdsdfut-ATe_Ekt5BrtySolpiOtHxHPpS0YxLqzE2pcBd-5rCuA9Dys-KAy6agUuYa12Z5xgLvH_zNhgbvW0aDvzaNO-yKsascq0re3C1BGT6NSJLoxd4hjgs62pPD1f5ECWPxyqRc13MoH1OZUN44FC78R2higQIzrfl_uw0QG-2Vs61G65WfjWS8ZCbVyF6EzXHEi45pf4UUQPZUbbKE4ur5Gdva-lRVQZZvb",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9805938685&itemId=29365278622&vendorItemId=96277776080&traceid=V0-153-81cd2fbbff260624&requestid=20261220170202195311949211&token=31850C%7CMIXED&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/PKBnpTAyarh4AZQNPKbdxNm4N4cwOlp4mIyyfr7wFueIcFvNioZnXbETORD3NlRy88ggWPj6EeJ25yhQQSQcDtVS_xuSrSIJqGeTzaUUUOd4kiQFoYCn8dFOuz59oB0gLP8or18SgQLxtYcbd3NdfA8kem9hvu5p6SqAz3csMKS3N128YQwdmO2PlGgr3XIfovPyDdHD662-udJ99eVN9dr1UTK2QGUt3Y0qr3xenpgYaUobIAgwHmpk8LfEWZoH3tZBazSMvePZDsO-G4H8nHybjHu6CokRiOBol3bTMV9Q57EFXJXleW02AHkz2SOjRSAZPLBKNDRi0KknSch9uEGy1mjqCYWnsfP0taxwr7BnwtqaTDreo8hzbndQYxTigDE7OxFUirgRt36KaWITS0Mjz4at0D1xy53uB4TtPrzQR4lsCJWDMFRcT6yveXAr7EAbjE04dbUKcjvpreVgBMspESOoR0MShxjZ5vqL_QVO4va_-pQr9qeoLFf5R26jBOURESu7eOgV8xi5TAbH-1f91dXaX59-gnHtmjzTvDCTmCfk5_AfCaa5",
    "price": 46000,
    "rocket": false
   },
@@ -16,46 +34,28 @@
    "id": "cp-9814502548",
    "kind": "coupang",
    "title": "[스프링분철]2027 토목기사필기 4주완성 핵심 및 출제경향문제해설(개정11판.별책부록 Pick Remember 720선). 한솔아카데미",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9814502548&itemId=29393614463&vendorItemId=94133057862&traceid=V0-153-202317d16ac0e2db&requestid=20261219205745754219953796&token=31850C%7CGM&pt=0&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/CbdAG1DH_TfqNmvNCdLWXFjeKbEXJVeyj8hiGvw38y8UN8v55M-7sFUgrILw7RJNgOo5puIe6Z2XhpDSDbYctFCVUfZ720av5ys0aMNazuokORRcwFjqbn8gPmJ6Js9ZPq7FCHyUle6RPoKrJj7_vX-5ldGcdMmSSVYktWDjMorzggSQWp5AjgD-qc-Rx5eUSbWPd7IOAYviQxHzOq-5NJQkTie3FUosuki8Yl6HWVtS6JuQRLwYADXJiO2g6V_zgAN70dY8T1pnyhQ_Mlek3itXIfBti5-z4Bj62j6I1lrpeZhqhKTZSfGIuMDfEL6Ksx04BTnxv-7hGvjjDTpl-lUHI2uR9K_D_VvTQlIuKXPwx9yiftWet6Oqa-Rxy1FPbgDmtU6hb6uP5dInndh6REDqAaHPtcbzxbkXJ8XWxYk2B0utZIlQKmxcqHqGf-Qe2yc4u7LBkwlXa8889HcIZNqyE5zvV0cAMJU8RdYG7Oin2CD7l2sdKhdrca_yPa0aNQRcYZ-jbrAmkBUoSCGnyrfJ8tFTRQoOCUhaMq9Y-cBY_2yiLoyJ",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9814502548&itemId=29393614463&vendorItemId=94133057862&traceid=V0-153-202317d16ac0e2db&requestid=20261220170202195311949211&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/q2qBO1Cx_QAlJuJxq3CR8zyZJy58_ktRNi3pw7S6TVsdIvTrDS4_evG-fYKHAq0IHhOkRt3YlLDCcMLcWJ6IEv3JmumB_SMSyT1uIbn7qKHEVrlKOc0cFqkA3Hd9dJVRC_qNSomy3A7R7vM_-tgHIc0VEPJOB0_D3O4FFYnrIPzbEVj1N4IbajCz6rOVZaYUluW6OAqp-rrqknsDpWHYP0YyHm0zNiFkhCcOLsXHHU0D70vgqc4O4TYvqM87kT9y3yF42CCGdbYwMXm1C6Dd7_fPIdk34izgX9PzjA-LkmHjMAJndDeIkwCjw6Kf3veDFQJDyk9qRQzBjig5CYayo21-oJ9t7GXMVRx5_m_eEpL0CcrbEW7r56vlGQkJXJ1OgFAD-LBhAeaQr6MhJY8jbzdCW3CHZdVb_N-agcEBD44ilksOO-KVSA4oT2t2PoIrd04mYRoUOlOC73mj-JzmRR7vf90VUBv5CrYN53FEGNd7Sn-_tBzIzf8c4vrKfDlM1bPUgtzXPkC2GbUrWm0DdW9xG_PHhikWG4RagQ2fL3r1Dptx_8rjKnML7D8=",
    "price": 46800,
+   "rocket": false
+  },
+  {
+   "id": "cp-9832659915",
+   "kind": "coupang",
+   "title": "토목기사 토목산업기사 필기 교재 시리즈 6권 세트 2027",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9832659915&itemId=29451356080&vendorItemId=72920370902&traceid=V0-153-e59fec45f14a5fef&requestid=20261220170202195311949211&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/lDcOwT45Q4olXweNlM1Ww76MNkINpbVDTqHJg_h9N5CEcgDvL5q2u_rwK5hZPtfuGHm7tz6LHLSXhCI7Iadvxb-WKFreciiVmEqdMVX6qk6nHew-oeTGLWOIYLxANsLEjk7OqWMBfHRK6DOIO9T6T873lTJ3qAYgtuzw1vHuwO-lvlO5Ffswqb7OAq9oCmG8h3U8DqNvPjP9HFyI0I8TyoP21zYDQ40akctXTJBJVuR32ey_jikrgrwvcaNCCgsm2TYqr6kuvwvHmHgMZzvyCPBhPthKT9mQ0ccMy4D8DTVM5dR_WIGpx_FdNtli9L4C9A5nIFF2TnBVt7gUtuHEEAWyFT69tW7UwidSz0ISzWqHl-_jUbaJitx_Wyv14FfAJjOPf3_5W1i7jJ3K2y1DBHiP8RzGzOByUER5OxN6UtQWYcU9PE4hvZblgcpD6BUr5qyTh-ZDvZMWiNdQ-Ip350G8phK3Ex_65zIotLfs1iTX0xzPPZyi5flz4UcI1J4BjPGZAwJoLE8iP_j64JpQSRzfVus9rMfi6H1GjvsgW-LkYqWDAh2mbNaSjjw=",
+   "price": 151200,
    "rocket": false
   },
   {
    "id": "cp-9236799956",
    "kind": "coupang",
    "title": "2026 10개년 토목기사필기 과년도 문제해설 단기완성 개정23판",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9236799956&itemId=27309687298&vendorItemId=94320592809&traceid=V0-153-071a690a98711ff9&requestid=20261219205745754219953796&token=31850C%7CGM&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/eVEPfV_Xl88IgjFvefPcfZuYM_arkQZ9y6v_wsYLPxrwtzd9L0JrFC0p1jbVKI2mTLUG6Cx4zn1teGmoED4J8P8K927CTTifY_vkvFagv_B2iw2lwZaeLplHUZ7MuWFTUeJ7r0m4M0Zwkyd6wdoXiDpO25ij-YMwUN2qI4MMbY2ZX5NjELPTV5De5_WLrazkTypm1BzjpnScGnSa8-TraiGDb0ESKD1Qam3ED9WHHEEb-JzgoTwJAL-oUHrPxF7FmXNCLeCOLxP2CCpFpimhEqE-QMY-LPRtBFhW_4c6gsWyoWJ-Qt30raFYgIZdIV3CxO-uQ9BOW4uTJOO-lNl0Jx2mJ9eT1VTcqngGl4Gqsk23WF3EqxMzXGUuyUx4QAf6N1UjCRd7sPkG_QxI00Y68_1YVrLIfVApNh6OI-m_S8dUMi-2cPZm-JoN0qUiGbOwZ2o2uFXNYy2qRtGQqwvwCT-OX0DyEOavgQXAruaTLfHmObdHsqPusF-JmK3qhxNgqQoT679EJ9EjTMKSerjIh_boODJKJ-U=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9236799956&itemId=27309687298&vendorItemId=94320592809&traceid=V0-153-071a690a98711ff9&requestid=20261220170202195311949211&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/T4B7-29tcR68jdniT9GLoLyfdaq1ULbb-KBDkggX-eA_dsQidRHr8RXvKfPkrB-pRlLlY4V7XDELj7Ht9EN97kSXydoN1CVBab-FpmDlqMLJj3aA8U3IiJagHwPJ8gJ900w7D4UfEgZd0509l-MOfCYMY0fTtC6O4eHeS_DI9kxaKaASWHJAZtKPE2-SsJewOIr9LjInJnaxBCHPODr31-hVUTiHA8-oHgMnTLMAzahIOO2pZe_iS7TspipeJwaapd1uMZ3CtPff2k6U4I9BNd63rH6xK1ALrJufYzSJ4wxCoTxOwIX2jE69RV7c_ITE1B5uGtaQU6sXhvUoqx-XjhGCpUX03YaZAiCZ5iTfFhYi7GaRn8ohERDkcT6pjiI0Gd7UosgVLShmBLMTxN3FQgcau7PVgBfFMKYYQiv_l3XlqEuYwDpgzR2AlE5xGBZt2aDnAdMlWQ7E4lqsEYJc98ww6n3tmxAl5NrTG79Zo7CGXrDdE6aUETry3yK-iUAElu4_XfGKE7Ztv64bUXobRCjvFstMnjfO9lCvEw==",
    "price": 41400,
    "rocket": true
-  },
-  {
-   "id": "cp-9832659915",
-   "kind": "coupang",
-   "title": "토목기사 토목산업기사 필기 교재 시리즈 6권 세트 2027",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9832659915&itemId=29451356080&vendorItemId=72920370902&traceid=V0-153-e59fec45f14a5fef&requestid=20261219205745754219953796&token=31850C%7CGM&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/FY5mB1PRqbLgaWsYFWPzY6I_hO-g52mGmRJfc8CSGQJAh67gQarmtd670ePHr1cWp_OLDwCjM3KnVeRmIOTary5AkI_S_R-80CPZU6kl6SXo_A4mTXnXkPiZAAaI7XKhgu2OeJqgtqjIz-_t8nFk2tOQsB6VsGru9CbbG6ecUzV2nCWUUxGdyZMK84bX8uMG5ZjKwlvDaoG7sW9LGs1In4R_dh5dqQ046zoey5mQfqr-0ZqrVsHq3yexpreKnuEE--1V195VfRHwWpbz0-3m__PZ05TXCClGmhoxuBFW-4aBwETAgiOZSzJCrqnHyJJsTPLLiclLYScY4Y0YE6BLuJ0xKJZw-7d9Rb7MMqJ7S4CjcCZ2XoTBZkHX_E-Xtr9jcEFj18_OTkhqi0Tlg8ZiTYbU8b1YalWB8bNN88ZWYWKdHox6voqh7whAapGkUTZBzYzhmHhxys1TZ3_T4fNh3bJXrM31b4oCQllHB7SJcLsnH8uEqXOjIpofJd-UDwIWMUJtSE4DWTrDUZllzesAA6UeIlqIUSIzXwP6VhnqlYQh5DfphQCv",
-   "price": 151200,
-   "rocket": false
-  },
-  {
-   "id": "cp-9779291430",
-   "kind": "coupang",
-   "title": "2027 토목기사 필기 과년도 문제풀이 10개년 예문사 스프링 분철 제본 3권",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9779291430&itemId=29276532263&vendorItemId=96193360514&traceid=V0-153-20c66365e3380de9&requestid=20261219205745754219953796&token=31850C%7CGM&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/LEAy5GdtJgSbpeusLERJfGNYFUzfTOCydWTA1NMzmgpFqhb1PM_julHB2-_i3T8OzdeBU_Wx-xlicyQuzM4Ekui0azI3xBDeWMvq0GUQHGYcjkYIFDOTOX372OJwk2tlav2mAlB9nvA_h4nYk_gpi_blGwWSyFzZtb-_AfPwTnedtBGTBBufdD9c7nWPT1CSIAQbkq61q3pbfrQMgai4ZIbOpA9Iobht-zuHYIHHSiLJ8UFrcPYexHpS1xJmIz9CbuxhwyrckaUrG3wllZwm2GeRivDFlYCiqpGMSrgakNETkcBCFLwUoxz688q_62DsKth3_Au8AmsC8cDMpegsp9zCuyWQtMbljKj-xxmRFu3TVUdA_JbwuG97NFWY8Vo6u6NpB4nkCRypYt6c0XTH1xSVzQVN6fZnjC15HM91zoteQtI5L5IkwrAkb21QGbvlZLlTApDlXkkYDPNhMWPh6RJFoWMM3StoANGA22lvMpaAeBmo237om7HgbdiL_j4qO2054ucf_IEGxr47KeoKZdUPbL0x5_yMsUpSGcTPCJae4FWiptBId44=",
-   "price": 39200,
-   "rocket": false
-  },
-  {
-   "id": "cp-9466743925",
-   "kind": "coupang",
-   "title": "2026 토목기사 필기 과년도 10개년 문제풀이",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9466743925&itemId=28173449582&vendorItemId=95586492914&traceid=V0-153-e40d83d1160c18e0&requestid=20261219205745754219953796&token=31850C%7CGM&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/UbBYnyBdTTaW2jhUUZ9jj9XYy5MFCyh2B0H6gVmQNdn9YUVc1195lhyBnDn5LGwHVgtQWU171BF1Ioaz3awiBrKktHtdxGGIYf1o0Z8LeLuBjwA5oFAONCXu8QZHDP1BY4la-Dkqh9si9yS77DnClERhmnftoh7ZRjSuhovsG_u8CSd5LJe_5FChcWQSLdugNJDKlU-n02IAbS47qCMxRoMi9R115AYlm22YkWTX4xEHod9kW-h5BbLH9ro8PgC62cuz-9rWr8V8Z9gV4MV5XVZeDL8yDKBeFbxtgWcn0NoF6h8DauDEO1lVYArPKGhtlDstEQkz5TExnsj13QtuTewAGf4L2ctJy5cka8PfSpuzNZew8z5UsdD4xsynmljjKl-VjzvrDjMjIbMnfSE41hNp3pIgWNZuzNTDSnMifG-CgCnr8heOE2FfvdQGWigVw-WOAz0cRYfm8l5R1uinF1gXV4RepebTPnilmG_V0vH3gVzAiI90tPFpAZZfXZwYSRv06LNLOGBkSBdSkrvdZnYGr7eTyvxQGMs-wzRAS6fDagx5ih09",
-   "price": 32400,
-   "rocket": false
   }
  ],
  "house": [
