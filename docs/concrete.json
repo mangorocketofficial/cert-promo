@@ -1,14 +1,50 @@
 {
  "version": 1,
- "generated": "2026-12-20T08:02:00+00:00",
- "coupang_updated": "2026-12-20T08:02:00+00:00",
+ "generated": "2026-12-21T05:29:44+00:00",
+ "coupang_updated": "2026-12-21T05:29:44+00:00",
  "coupang": [
+  {
+   "id": "cp-9798677067",
+   "kind": "coupang",
+   "title": "한솔아카데미 2027 무료특강 패스 철근콘크리트 및 강구조 토목기사, 크리스탈링 1권[반품불가]",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=9798677067&itemId=29340571666&vendorItemId=91468842446&traceid=V0-153-6da902f5d33a7797&clickBeacon=8d1464a0-fcff-11f1-a767-0cc598173819%7E3&requestid=20261221142953837005141334&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/lAr6WU1AO8lTkT8qlPD6D7Q9--EX8wxs3kaIGdI-an-MoWlJkOy4A3mjQi5NBAKx2G9MMPqlD06IllDfqXEWQftWd-jv_phtdogWGHxWMJlauz2d_kr4PC3JJdYfa0ckMpvdiuQdy_7GGun0nZrmBbIjFxGspYjSxEIf1m8_pZelqzSFHxNloTa1gGq34zqc24mWIhPPBXJiX61IB9VO3TE3VrFk78f7yDyC6DnQM8hUSs4abeO56tSujxhgxoAedR1YVx0WtsHB-xINhutkcO1z3JS4qvHUrFfFuPro6LNpNhF_974rakd1VCj8DxbH2zHAd9zFho4Vuf_oD35L0evtns0CPnpvBPltAKI7jsTOEyqJon5QDx0F_eEpkLMiprzXtjt2Xc9qpwZe-hQQR5oDEBoIZYRUR-v3dsVT9o6p7N5o2HRQvnxetfmRsq1IixSe0qIh4oq61Esijb2wzA_waMvLUtnKyCaidvK0CfMIc0eVzCAht9AoxA8V9t9itnkfEObd2_MtIbslH5sEvFhiGmvsR8rQUax4QTJOAwGlqRY=",
+   "price": 25200,
+   "rocket": false
+  },
+  {
+   "id": "cp-9366555085",
+   "kind": "coupang",
+   "title": "2026 Speed Master 콘크리트기사 14개년 과년도문제 해설",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=9366555085&itemId=27795347664&vendorItemId=81223064226&traceid=V0-153-fa7fa9ca19e0720e&requestid=20261221142953837005141334&token=31850C%7CMIXED&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/UzeK1r1i12WwvKngUywoc6tHdJLHVy-sZOx68K4Gx6X539bf3kANzU6Snj4u2S_RmMe0AMMQD3mSP2rivEAuVrim90-tto89-A75nT2KeTjUpQESnwbfXAXv8eTGOpmlQqRRFtdHLazr3mWyI-mypxrBkyJVL4pN42SGrzewoz_FVpLIrezC1rSuEk-GvnX5qsYDwp8DbbZ-RRRXuMkJM-M81L5yOF98ivi6u4_fj-A8bdRaSB1_9Dvrw_EZLLnxrt-8WHcJ7Qr_Qzlmf3b33kjZf5NECfuv-nFmZXOAUzRJrg2DQgeFBaZoa2BCmkiwYKYwGbIZodU5SWSpK8Qo08_9Ti9NFCkFEGaqLI1JIZRDWPdEVCkKn_4EDkx98ICsa7WzGjFBa35slTnCLPeurmH1q_iEINFp4C84jOxi6ViV6qwX9kFznfjW7xShlqMyi_NcK21g7EJIlzZ1MDYpx8Q-j9ZURUz05hGBacnQtJc86sE0fPm6ISjPLXkTMKli14f7GibBtDvqtmrBinqL0l2sHhHHBN6yRQ_Lq2_sls5mBE1ZbxTTKx8MbCfy",
+   "price": 27000.0,
+   "rocket": false
+  },
+  {
+   "id": "cp-9878363608",
+   "kind": "coupang",
+   "title": "2027 CBT대비 콘크리트기사·산업기사 필기 4주완성",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=9878363608&itemId=29596064993&vendorItemId=96499642360&traceid=V0-153-f752bb836d9a1a36&requestid=20261221142953837005141334&token=31850C%7CMIXED&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/WvL0XklYN26BDf6yWhkN3ljIQ8GxUgGI0t3JE2OZ1sdUrlYIwNfs42HcIAJKuFaJEY4hVTUE9HVlJff-5VE5ksVizgyMTbvdTY2URw_kRTfPI_UH6c53KYLOyMDIzg2QDhW0G0Rqnb3OOHHQUEpfsvOhBK34HM3duANKNWnUIptZj4hkS_-z-6gLqNv7zTDm1h8xPMkjxfxJCaooMa9njKQ-1ujQYhRvf5GK35zX_8Wo88GnbuQK9YBU0P-lWZXTIRj5z-5raEgHGb7Wbyj4I3wwOKa9tpMA2dGpa1i7RQCGngaOR03UIyEfrxQPcUUxwO_SBmZnh-CilTocefKtKaCsRjGBRXUcPN2gITMP_srHkTncseMEkLUNAxDcbQKPpHsvY5G2zj4ka1w30B2LOBcbgiTw92XAnOkvI7TvPL3fyquFKWPE_CBxobwwJbQxA8HApV2fBUc71KtRHQAI6J3gAlBLRDwWrSJqZDPwW1dcY2GSqhuC1WUMjD_PgwSyanQF1-sVjhzP08gz9tIEIOnUGmYE7SJuVy4D9QyIkKwNlW1atyJDGZK5rhDZtyk=",
+   "price": 36000.0,
+   "rocket": false
+  },
+  {
+   "id": "cp-9292474087",
+   "kind": "coupang",
+   "title": "2026 콘크리트기사 산업기사필기 4주완성 CBT시험대비 실전테스트 제공 개정13판",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=9292474087&itemId=27521687986&vendorItemId=94594903443&traceid=V0-153-2fc19185232f1592&requestid=20261221142953837005141334&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/2eiiuhcjVoPo9kaU2cOpsBdLk74hFmOAnm4UrKu_IdYTAOmacOdwl1NjNZkBF9sqYq4mmyYuFy6upE-XVjRHM4AYu2P_1wNqOjquc5apmd5JnxRV2dz1n-KNas8ILJSE7qv1Lmr_oMIomNBg1bslu7CJplMBXpKlEV3lIwARTitCY6Oq2GC4XG8ktTF4MJ1Q6GcjXG_zUEjZFhj2bwgatQZziW-v0z3h8WiplaXVD9vXiOioU1USZrrJ1AzznsRjesUC_gm-ovUhmWDvCUYbPB1Xpo4Uqsj2p0d-OA6yAOvlZbMcVU5ZCxFGOPnr52M4MTF7HIpK81PLNsYKC4v_Rh7GPH03rwKz7v5QbB1Q4qp25Qm9ZDTwZMVdBS4Bw6zRqXuv95R98Y25bYZx67_frOmO8kYcMkaFlUgaeYG5OK8jyw5ENQWNO4WqqL5epedeW6H4wOuHg3aObocUvYMmvtmjTy8box0NHGbFHxq6Eltwr0ZZ1_-IzwmnCoH-Igv8NkCFHkklIkNQiiqvCYDvbLrK5geWEv4W09ORqA3Ngw==",
+   "price": 35100.0,
+   "rocket": true
+  },
   {
    "id": "cp-9262020506",
    "kind": "coupang",
    "title": "평생 무료 동영상과 함께하는 콘크리트기사 필기 이론 + 6개년 기출문제 + 필기 무료 강의",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=9262020506&itemId=27404994750&vendorItemId=94371580655&traceid=V0-153-4bd0154f48be8c64&requestid=20261220170209062005141964&token=31850C%7CGM&pt=0&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/quN7Ki-EjRT6YIbOqrgLLv1qRbtViiNqw0rbKEOl4zBtzTaNOma4J5_U6sT3PM7RcM6yX19mnt4HmtGEkwkAoCIhrboE049481RH-yLuZe0lWD2usiYRi0vwK_E5Q4avK1S3V6n7-tHvnJgm51pLVCuY585-IEwjyaiaD9x1a2N88VcXvkA2uOmD9rmDLYxbB4V4qY6z5arEO239_Pqn1uHO5FhjmR74OOqBETkJ1vWpQOLzXNqG9hyw30IugxUmm4Pfrm2MTOnpRqiw5Dne-GaEZP391T5cz9iJgPOz40KrhxXBfJtH0pmJj-FEfxRDwQ-nL6beaZ5Tdy4YCEf7Xrq2E14nl360fRgPXvd3RbveP4T_9-mcNSHrI7WHP_PrkQgkzwFMDEnDyszTVdMRb0CQ_aM1Qh3BSWvSFc2ji3IMjk6BAGTq93msJvWxgo8EG8ir7nvHMyvWyW2uGb4GgkOhNPTglYZr0536U2H8YoZ8av2N07mmScaR1Va5qxAqciXBPEQwMe4rnLuetQNRDUCJBrnaTzX_yU4=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=9262020506&itemId=27404994750&vendorItemId=94371580655&traceid=V0-153-4bd0154f48be8c64&requestid=20261221142953837005141334&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/76jDly15-xZdJW4d76GgG6cCNbs6FJQTZggGQaarLboN7DJDnMNUfb3VK1v74NM7Ci8U1cc6Qojmhuy_dLeMbpq9jzIc0CjUQ5_KOzT4PwnzPvZOfhESAnjQvhHafAaxw3FGpdCyjSGkI9FgRWYG4d9l3SVISEZ1i7lbXpOV2bGBheeSnAmzIXfgve6dGUwqXBTo5rXMPoQ341zhgcNhy2bsKMXYy0oZV-D2CJ8A8ACqcBMs1gsm170Yyzjvul_MRfXTCmED2bnVwoYpCCJr4A3E48KIBNdgDoBCL6RDsEsuQMYPqaqoovJWufhaHK9wfKSIXpgDbQsZxURhoceOZsrjeWN01fjm9JV7yWkQpS6GNksw3ov_tzvXzMWyIQI1DlcnDn2h9KJik21kQ2Ie35Tr2Ck4UvOd6kj9PdX4Eqo0M0nAERdboKBS4ZftWzItskrBOiAhHP90xS9C1OtpKaVpzsrBdgqoHPAYO3JuavqosdzP0bh6XpKOevH9Z64xzj7pm0DbHTMMBytPqjqa78i02lPUnWwKSJOkNHcGMA==",
    "price": 40500.0,
    "rocket": true
   },
@@ -16,46 +52,10 @@
    "id": "cp-9261743568",
    "kind": "coupang",
    "title": "평생 무료 동영상과 함께하는 콘크리트기사 필기 최근 기출문제 7개년 기출문제 + 필기 무료 강의",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=9261743568&itemId=27403948523&vendorItemId=94371580659&traceid=V0-153-ba99e6da3a0496d5&requestid=20261220170209062005141964&token=31850C%7CGM&pt=0&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/ArXpriJKu1JF667TAj0v0iI1mYSGxmZyy9D49ObyRiliw75sPvzPUx2oIzYssW-_t98WedFU-eTwAo7un0f_R0Z73KOmbUpO2TqOPirRcozBmmyEaMuuDqeo6X6QdWqM5bTJ5qUn79NaulDM7_2NH68cuhdvGFhjt8xOVCZolBDUn8LhT2yiLlNGLiqH8wv1ShbUvJFuNPcYNVphSRnMkJCkrlFycAv6RRm32kinq8zEQxOx7o3MqHGZrb59Cg0QJJM1Nl-ikUiVDC03wWej7C20k1wouf-2zKW50YEczvR80Y6pMASynCoB0p-NiR-gy8M-7_MUHqMiUEpMEQ72Oc-r80_QYQxSNAw0yhfHCYTu3cWbqb-MSPiZdpqCz3rMtZIQVxpUXJ8JKkLI1-Mdy0xkT5zpA8yiAcUvVDxYHCqaCRLlR7-EdjV3lpf44t0yYKSBHbuHXenfFqxdnElWPwA0xxVIVr-ujpqVeBzrvWyzWIFydVCtsMchGTvUl6EPym6xb4i93_QNCXnBI5CW0FUpgKURxnUZ7rz4",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=9261743568&itemId=27403948523&vendorItemId=94371580659&traceid=V0-153-ba99e6da3a0496d5&requestid=20261221142953837005141334&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/cjzTa4amtyhexRQgcoU_57KwilyNYdb-zDmaI0QuZr8IQPIDUdAjxxh8E3fDM-MOwnDDoO6IyN1RP1yb0vEqLhcWWcaR9GXeDg-Gu7dVW7_Aq8Rb7q5Cj0mBHLnuzBMwQXdm2RH1SS8gX0tFImyOIvYBPmnjrDm5qVIXprxs4gK_HFzxZe1Lw7qQyanm9r3y7KghYWftwz4PDAEHmh_xWW3PBM27bR1IH-9T-N12PEt5ehG3kQ6RUp3WC8idMQ_hC0Ati51dpKm0iHEy7R9jR7T-Z6Z_ZdMDAI4QVZiQfgS_MAOOQUbz2FA63VoM1hY5hICfxbewRUzTwUJ4qvwOcUIxPLtPzyNfWPoG7rV5l97i0tmcafXCILzIpU4OH2MEiolluTsLByKCzZ8e-DRzr8xxeW3yme2R3DJhd9gaqhEtzgo1kHOWhYQlAX40MlHZYcIJ3ImXTE1IlIehaZ8vUNOXk2DYc8ZnsD8Aafj2ck9ce_sHDRaPa-me26-ojkMq-QJqDAxP4Uj2KfkTZQuFWJ2iWc8mi3zbFksz6wUW2w==",
    "price": 27000.0,
    "rocket": true
-  },
-  {
-   "id": "cp-9292474087",
-   "kind": "coupang",
-   "title": "2026 콘크리트기사 산업기사필기 4주완성 CBT시험대비 실전테스트 제공 개정13판",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=9292474087&itemId=27521687986&vendorItemId=94594903443&traceid=V0-153-2fc19185232f1592&requestid=20261220170209062005141964&token=31850C%7CGM&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/Z5Av_FaXWrTcTLSjZy0V0wj04vEB00JM1cOcZTxQCfGPd7xQllbDQCEBwpDIZePjnPEVj-PQo962C9Boe5gLcRmDVIajE-o4jAE_JgGlVb1GAowA9jSYrBLMqX90hY9ytKxLy0QU_3L68xweKxBg2zVay2QhnLy_KkS8gRoECa46ZHwlB26DnQ-I6q5Eue11RDX-qHbDdZfCNx6NwDTmx9Zu5-XGHXVjwwW9r8BRa1rsGOfErOtTdBP3AY4ve6vanOpEaJD5WEHXKWzmmDg8BEDR2g7AnAkDS6bGAC3nWBgAo13N0iJirzl0oV3P2zxN698LMw8QAA-EQGtD_7dgAOS7n3_Bjm12sdut4snfzgGaMuUw17VnMWFqTTxCfzYGkcON25sA6KOGXqqRCBci4WtZlT3YUrNbrdMEi0mKx7nPvNyVjm9qOTqNkncHjJWppjvMf6ZPnhZ6hFPOv26F2yWqphRFSWIivwTYi1kZKdIezilqwf-m3ShpO1uusV1pGJPXTLnXlM6FTJen9CdoC8c5zJzQsUUuqZ6K",
-   "price": 35100.0,
-   "rocket": true
-  },
-  {
-   "id": "cp-104831682",
-   "kind": "coupang",
-   "title": "적중 콘크리트 기사(필기)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=104831682&itemId=317837549&vendorItemId=90455740570&traceid=V0-153-af36b38b4eef40fb&requestid=20261220170209062005141964&token=31850C%7CGM&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/NNAk7hobUyaAs7PFNE35VtwZXaQBaqeN-kL1htSdt5oH0qgyAdEWbpm3ZkXO7kwrs7TV_tg7_I5Ym3d0aoul3M53yLvrwXIr5JsMN-8eXPvYZfezpflRh7LFALBRGGo3tpb34peNcKc1MObQPR_9XCt0GO3ad43Hc4uAH0DS_4U92rsxBiEm4u_VBSouGXkfc0AnkFYp2siF-XNUVYYaRpAcNoI9PXgId9LrnlUuEjULPaIU4uZqN8rdv1nuK7fZ-JWHH2VJin61RToi1Ijn6GsZEYhw5WFkDMHfnQYEkZ9517pJf0bNAAMAloFvpQOM4JBZx9gw_qhB6LLi_-Q39nwphXYxq8XVzoB4cWqdktQ3YAZlxGDzgwmpx9qRBTsA2HhsFiWessTWlxLSEGr--CSy6sUqhpTWydjkqMeZmLdYm7I0Nq1vghX8Fd-2jEiaWqGTb5EemmYBJxEW_VmmKYvulMg5QCeJwsD3tGSGTAjZ7UnP0QeAleHq37A6LNdGrZxruD8t5CNLpYlKosBi_Oz-p0eESKXquuDqrHUm-JiKUtol1lFam0ZndA==",
-   "price": 22500.0,
-   "rocket": false
-  },
-  {
-   "id": "cp-9784399774",
-   "kind": "coupang",
-   "title": "한솔 콘크리트 기사 산업기사 필기 (222542)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=9784399774&itemId=29293783227&vendorItemId=96268237154&traceid=V0-153-e6a2866b3ea0cd6c&requestid=20261220170209062005141964&token=31850C%7CGM&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/lrv8LBkJtImZHxXZlvHZsR4az8ED611C2fN3R_HPGHWf58fm-HiRdMFiDxQclppR26g_vrniPn0hRxvPEO5bGWl8uHzz__Pi6E_jyhApk1G1qLYeDVKwp1s9nlK8f6MmLj9gtK0qoyZsicQWk_3W05n4x7D8jUgNXscFgalGmAQbtA89MlHnsMUUQHUeNJNHCop8gJ8KlKVvnHk7ascy7m2VqI_kW_5kR_auiaXmh_dk8Yn2hDU8UToBWJ1cjmnRFns3NRoMAWV5rX60F59kmx2VAsf2euKQjsfHjcDlDS5Bwz8fTR2CX6bU0AtLy5TznF74iV4xtjo96ZYAGOR79x-jo0PVJPDQwho9yfpB-fH45hODLmKnMPVSXHSC8Fgcw02KISBOW3u8Q64EvLRlylSQBGLc9kKfCVgX2AAsQk72fbAOeBpqO5ll7m0IObmZySJW2tyZ0nZ9iIIHuLwhSSPgWJlIdt2bgCBMFJJXms5kWMPDjrvB7U12AmsyLMooyvpDx3IO7W-aN0BZzlYhw-IYEq2skx6LthOrBklani2MIHgr_ATAE7et",
-   "price": 53100.0,
-   "rocket": false
-  },
-  {
-   "id": "cp-9249669597",
-   "kind": "coupang",
-   "title": "안남식 콘크리트기사산업기사 필기 이론서 안남식콘크리트기사산업기사필기이론서 추천도서",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=concreteapp&pageKey=9249669597&itemId=27357341826&vendorItemId=94323429697&traceid=V0-153-cb7dab0ff49516df&requestid=20261220170209062005141964&token=31850C%7CGM&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/uE_iQpa1TDgMkJzbuFmQRUyt4DUQJ3ImzCqM3_t4skrud_fWSOFz_hddUZLZhgevdSrjGGtb_Di5M2BYa0T544EiwColRwYqkR9g7Gs9apk9aQb-rlbmGBZih-83lMEi12AzWIB14mms6ShY0VhKYOyT2oao3Z5mDeghzsjU92pweNX0GgUZoN2wbPsOIy0zcfxm3leEEuCBxi5KU2X5hhWSVaG7N5O7VvlmPse0goethPpoyEEo90QeUACgAkRQCrQiYEPK__Xj-fpf-T_KgDnv-WyPK7tXoXrBSxsNSb6n_9B5_GXZBB_qBtOD-hGmR4XRsyGQhzCENfGaK9VY9YBHDSp6H0D-8-J0QpMwX-OEcz2HHJWKUg9639jybtUuIFoQk1B9ncPVcDkR5_6CLb_nxBvYm9X3T2aptdagwUJbsP7Mv3mw8XwGYTOSxlsgFTIW12EJEsg7gGQzvzwnG3mVYUfLK48Ab42vX_te56lRKXWUW8FlRii4nlnt1gVHt7bkTMQqqNKLdDiQ8Y60XBWBzl53Ul2hy4yXmhzZzVAsXGS4H2ZsShuZZgQ=",
-   "price": 25200.0,
-   "rocket": false
   }
  ],
  "house": [
