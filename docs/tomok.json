@@ -1,60 +1,60 @@
 {
  "version": 1,
- "generated": "2026-12-21T15:03:19+00:00",
- "coupang_updated": "2026-12-21T15:03:19+00:00",
+ "generated": "2026-12-22T23:50:32+00:00",
+ "coupang_updated": "2026-12-22T23:50:32+00:00",
  "coupang": [
   {
-   "id": "cp-9814502548",
+   "id": "cp-9805938685",
    "kind": "coupang",
-   "title": "[스프링분철]2027 토목기사필기 4주완성 핵심 및 출제경향문제해설(개정11판.별책부록 Pick Remember 720선). 한솔아카데미",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9814502548&itemId=29393614463&vendorItemId=94133057862&traceid=V0-153-202317d16ac0e2db&clickBeacon=a9f697f0-fd4f-11f1-ad2a-344d0716633d%7E3&requestid=20261222000322039222166061&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/olouMZGp5fl3YsRDomgbCYWIKQaoHUzYpJE9UhmeWg0yb8sinlbKGNQXC7sVvqQctFEFLvoKC5CRyKwAfOZo2nomOjliGlCkIP1g8xf1ownNNGmf1lZF1CZOsLfHDA3cAD4MbJ6pyFJS-6SpZ2GjPhFIYy_gffNwyOfMGHXQqZZLTSAgbctnB0zU-jMTtoewo71c_EKAhqlEzgeqWb-8e3aQtv5_HU9mES5IHig4f0fBkNakko41SWSzq2UuNbjJslSXaaE8_RoGYZhCEohiisAEk7_Nvp60r1oAqchxAV0kdo-dAvgVruNNF_v-mmRc-GABcIngKh8beKpZwsg7k4CNIwLIaLxIof03Yqy_AJmoNUxyGDM_ZXS8Y-DmyL0OaTF_6THbCciiJhvqRb5TPDq5Tj-xRJJHXea9XgvZ5KYV8nUuPDPExLYXl8fLpfcqRFPyCO-57s7Sv5t6QOt-oHyF8HKla9wi3aEjWjI30JZ2V0fm2HBOVLBAFhIP9fS8BOWwB_XxffhIDuyILM9owxOyqGxCC3WFMA3aB3kvZw==",
-   "price": 46800,
+   "title": "2027 토목기사 필기 4주완성 핵심 및 출제경향문제해설 한솔아카데미 스프링 분철 제본 3권",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9805938685&itemId=29365278622&vendorItemId=96277776080&traceid=V0-153-81cd2fbbff260624&requestid=20261223085034140147718430&token=31850C%7CMIXED&pt=0&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/DDz9_h23_Un8kaO4DBc911LjQtjRxdiULw5XkzRRpC2_oNw-VDx38Xomqk6Qzo5lNnkyYtzUybIrUM9dqws6wuqbQ_OFZDNPIEA4QJ7g4omCRzrc19CbnzwdEhdi-tvop_siquWwRHZ7BhEwlG8JzvNB9AwLI8WWyzfDEfkVd5xmT7Yr23ju77Az9PbAec-FFUWLi1Az-HDBXbMldwreVktWVqAI8hYFfLuWWO03x1NeBaNWhfxMYqGsVLmH4gpBC5QmtBY39NWk0-jrwz18yKvBq1DqbDxosmyEVw63_rTYTNXnIz5UbGylKjsvL7yJfn0X-UJ0WkfKPOtn8bECBSJwQHdDr__jmFUCcNaECNpIreAmj-BylUs2TYzfWuzu9a3TsZMGsgP4gQBtgO0yJC9mfObRLSLHOWnNgQw3MicuM8IsHYdtD9xAoPfAzYr4cwzQIA16274Vtd0MvdXlzsLdi39fhKQ2QLQ9-xQiQKTZRB0rZBEQ5s9w7e0RY6OPOJZgmaz2UO92nvnr6ywbkXiZnLD0WACmlNlXWlC3_m3COlMfELfgCbcE_g==",
+   "price": 46000,
    "rocket": false
   },
   {
    "id": "cp-9875618460",
    "kind": "coupang",
    "title": "예문사 2027 채수하 토목기사필기 과년도 문제풀이",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9875618460&itemId=29586794415&vendorItemId=89460673484&traceid=V0-153-7addd0c052429c6a&clickBeacon=a9f697f0-fd4f-11f1-9b7d-efb01fb91ee0%7E3&requestid=20261222000322039222166061&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/6b-4VkKFO1aissm_6VsNke-lKTLAtQ0WKmC9EA58U2mt9e71YIekmdrA06KwpvNsDyH943Zy1KfC59Py8oNLCk9zTFo6olQdMnmd4xcOza0QLfmQ7KxW2HDlnzQDzaCsCb1SEePcAgbjblbnUfRqyE_p_mapMkewaWoH_iA4Dcz7HQ5I0kXyf9MDm_H0mfBryOcUQVRK2PjO0mb-SMVTE1i8ihjuM5zHv6DANGqMgNAZQ9fOZ6L2paEZ2DzZaC7x86SSMM_ghCv16FPHc1TnG-4A75PomrZEJoBwUuphFBntLvJi04rV4USbjWUI_4JpHd8DXY1O4riU9qVmq5TDqYONb7hmmhxw2KnwepKck4u8bqJrecU2Nkt8Kg7sUjTcJWVDL3EpgX4pIHPpe0BvE3aab0KS2Iy00xE40V2vRJvpyW7ojK895IrwxK6xRUuHrR8i29Ij3Vs6gUqQ9K13Hz8QvQa27ynQFDas4U80xZOB_ddTNODUOh-yigpS0jwO9pHgw2DMSGpltj2ElX9QUTGXRACSVzcRwJEpehlz8sOR",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9875618460&itemId=29586794415&vendorItemId=89460673484&traceid=V0-153-7addd0c052429c6a&clickBeacon=7a94fab0-fe62-11f1-b3b8-5704ed6c4891%7E3&requestid=20261223085034140147718430&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/VfexkkHn0GZ__Q0IVQa24HV9EbHfO1RXVLaqpAPMxim77Ye-2WwPqgOLcbtmc5LWQkb1Dnyz0ZztwNHsyQT9nj1tSo9oiZWcY3oEZKmboYIoGmmDaTPVzirhq3cfTFwo0AhBpMU0bENkq_DpaKqKKCtqnE8mkUpdXvdkRhn5CSAP5230ASAFYoRzsVPzlKMklyd7bSRll0RJHTsqCRQ3VDYpBJP6O_7Inv0OFRBTPRr_Mf9UnsExUxGk7_ouGrft3xuGo_jTzPoZOwBco_af70ubWlC-6Uw55E_EW2Oyg7DYWcvmUk8aLi2fr6L8m1G7_ImSVdIC6KMOmYg1nOqJXAWQkB1npAQ6ROb9mq4x97GCKjhkV6VjnKFQj87aeaK__0utzNbjY0dBm39PAcODxi4Zf1X5IHy52jvKM7H7DNTsXUH6GjXtCb3zsdjzHwr-l5vTEo8RwtilmfiVavnqHzhCLyLwoK4LZjUxS3LzhaJt0c4nkIjxLnSfWv_uSPiJgKnfkOeuH4aFvj7vq7lrpJfNiV39CZZ0XiHH2Wj1TGs=",
    "price": 34200,
    "rocket": false
+  },
+  {
+   "id": "cp-9845695691",
+   "kind": "coupang",
+   "title": "한솔아카데미 2027 무료특강 토목산업기사필기 4주완성 과년도 문제해설, 한솔아카데미",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9845695691&itemId=29492351071&vendorItemId=96396106038&traceid=V0-153-6f220b15ab1e6b6f&clickBeacon=7a94fab0-fe62-11f1-8d51-26b1d6f87b28%7E3&requestid=20261223085034140147718430&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/YxD46eD93AFhJXBfY7uDepzcrh5BptpSPWBhOWWgrzYxvd0VHqbUEM9hYYOCxvraDirWBsSuTJ6yiilawG0a0WGxwkkFSAErVDDa4na54HDp1C43gS4FoNh7I9GdWa_EEkNjgh0hiUXPyn91j5BlWAbGTdUZ-MqhaGF-VAqj_gs8RjsuOQNRPQtD_FmF4fEwHXScS4kUl8QaFyGyGq9QGKy2kF9aRBQby54IBjykQOsNnEPrLXu1_wt2h_iZVMQF4Hr-SuVwwvlaVgyU0vlaXsOZyGfkksmZ6dix3qRWDHfryUa1u8pvj_ecBpHGahguMaEMK0J-9pt-tqzAD6fxUF8qtuk0LE0r-I0pA_09EoxJHNW-KgcD9nZ0jgvPxI94_jA_9A_EkvQdMCzvaDc0DfmZDPozNl78IhU-X7AmG0vzOjVBsHme3UKtMqOsYx2krWXafrHH8aZLWrkTLaievhakZtVSA3wfmNmq5JVFlR3YjInse-3f0PUXOZUxkqZTJ4Xqw_Rm-vbxh2_r9LUfv1ASWP0U-9cxSb5P8sKJUg==",
+   "price": 38700,
+   "rocket": true
   },
   {
    "id": "cp-9768945806",
    "kind": "coupang",
    "title": "예문사 2027 조준호 수리수문학 토목기사 산업기사 필기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9768945806&itemId=29239743841&vendorItemId=91627509129&traceid=V0-153-5f2d10e4864f8e07&clickBeacon=a9f697f0-fd4f-11f1-915d-c5d9a004a5a7%7E3&requestid=20261222000322039222166061&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/D5F7hltv0FJ6WLIYD-L3czxCJp4mO7PvC9oGQb-_ydJTyM2XMjoAyvxU1AmOmq4uqV_TCBkctV2dhQLzhldqMjrO7HO4M-RdOn90ZjkJrzqbt2rXoggk62Quz2MzwTp90BC8pOeiyMH37tDNhB-pYI9ak0CJ7nIxDsHh83-OQmo5UvipdEkR6V7T9SgPRfq-y_byiMxtcUKQjdIjWp1rgQPokhhfqsqG04cJOgdjaaNksecEatGwtJI7REsXDnL1yX6I2h9aSl0cMfQbAAwnSHX1n0VBNRpNjcA_h6MLrrOpJOdaGT4yD-3K6Le2iPDxAHD-tOQKa3tnL1xtIUqlq4gws6auWAuM6g5r3cSchxE9OecztwpVGlYpHnXsd6-GOY7ePxWsnKbjAav7KqpOwubtesDbMLEwmb60b77LPgdI8AlepkEPiv6P8Fdt-9deQqol2Ak7Lx2KSSsyd53LLgeWQdB-t4OW2UZ8P_BPMLoF0m0JlUmbXTBZA9KzpFGdvlpCaPpZ_m7sGKniC_3RgpwNnNVMM6GMLFyXGaAWM5tJ",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9768945806&itemId=29239743841&vendorItemId=91627509129&traceid=V0-153-5f2d10e4864f8e07&clickBeacon=7a94fab0-fe62-11f1-8a95-70104da5177c%7E3&requestid=20261223085034140147718430&token=31850C%7CMIXED&pt=1&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/2PELepk2YSpuyegC2MJrPdLtI1ZFgusy-VBnjY4pdLwOrzjzJmOY8mCq9cFb3SSVP65Ki4RAU-a3PldnSnLRO57y-W4eUuzDA7ne2ulBrIEqQz79jiaKE1tL5-UwxHBnieyqB10lzwIeOL-g_bpVA4dVWkDo47pRa6gQ_bTCHzTTl1T3GtqrgubYlX2-MT61f5_2lN24H3ykV1B4UF2A8IMlL_SvLrAr1MauYpEy90ulaAjfDWAhMP92Xslr9LAdXmLJUnMw0MmAcgf4pf9c88JBe_OkRcsuLXpu6sJPQ6QNJUDrk8hPkTrPKPhv66JOlRruqDo7LO-FjDbVxLML4-Aru1FpUFPD1EnQjrnDhvyGy_5qRS5cJG3FgPpYtCga97nSsOat2cSOc8xWu61Ob5cBq-uz5n7M4j-MGNiG21FKbhD9sVBI_OhOTB5G3iNKusdWAAmRvCGKijOHS-8mWKsP8LegPu92tBd0NxUb9EWcjflRy2KYB8zV7CQyzwciVNtmDxIlPgFVm8EnpM4kLBFQrhw28r5D_BOFYD9w3rM=",
    "price": 21600,
    "rocket": false
   },
   {
-   "id": "cp-9805938685",
+   "id": "cp-9864137852",
    "kind": "coupang",
-   "title": "2027 토목기사 필기 4주완성 핵심 및 출제경향문제해설 한솔아카데미 스프링 분철 제본 3권",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9805938685&itemId=29365278622&vendorItemId=96277776080&traceid=V0-153-81cd2fbbff260624&requestid=20261222000322039222166061&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/_kke3Q_PHM01TLNW_vS7drXEM7k8veT3pI5j4QXylBMjPdamxqZJFnVV2-soag46hDkJlqNJHJKLLuKC9wnKX-nNWSq9OVcf_HiQFhP6Nc7e0ilVD_4PCAr5ce1zj4ivl_lE63Qfu9mf3LIuVmHrf4STfQ2PrjLH_HKUS_vvf316WZag3tdVHq7507-aDprJ3ksKjqfv2CIlU_oKf7rEUhFSlYTZo0QYHV3xmfdf03qsu8KcCj8bJinoBexpEdoJP50C5fOzhOUNizrBiKY3IlsdcrkbaZxgC-mqjVo0Q_TWyN5ZjVvxbzewoW8OGO23WiethFwPbKohVRZGqXUQz4K6Ty5prLkPLBcEQK15CSVE5beDoYr1zZulW7A2uAfnvXZmuT2ykw3W9KCR5JzGeCdHPEp5ONzN5rdz2muEuyvXLnU3CHhZbuie1ZYRknB7tHnCchfVT00-ZFaQkDfXnKgadXcIT3vgzj1M81tu8fA14JmOWK4SmOKdvL1VL_ml-4yR5EN8uhXmej-Kde-SnDTEklztd6m4sK7Vua4ihqG1EJ74F4MtILTIeQ==",
-   "price": 46000,
+   "title": "한솔아카데미 무료특강 2027 토목기사 필기 4주완성 핵심 및 출제 경향 문제 해설",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9864137852&itemId=29544450467&vendorItemId=96275717732&traceid=V0-153-0f90d37eb0dae3e8&requestid=20261223085034140147718430&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/6GN4gYayPbPDeAzV6KsZBCvfdOuWw-_9m7r679ztLtCkAc-kD5CgOniEZL37E4cMmSK1L61JxV9r6WdwR8XDDmyc-tItdzHpCc8LjD_Tl8Sr8kpiBAQQRkl2FfEAmOk1_kY0kiPJw6kfNMIHJlZO8BdDV9BoCi8wFc3LrJoOHBVijawKU-ULFHwWVFNdjj8aszB58ox-O6BNvD7TohSZf-md-Sss0cOIXooUCt2kt2EbZZQDsl9DQWw48UTTy4FxC1sU4w5b16-igXccuT3JLr-Eh__ENwq0RMmBI_VvsxCS3UHi9dgkLmGwvC_hY-ji0AXzru9wbkk-DCoHjkEWgAgGFQ303x4Gd4ioiQrxygmV9M9Atj8WfZ7FfLUebnVXHfFqXVM6-9iFUBw5DLAdphqclZso3mSOpJGgAoUK3rSItMCRmlM5GN0aXaLPKXaFB716Bdr180ZvDMzFzA5MI_JV-f4TeZyWIo043ZGoZKfuAU0LQmXIaH5C4bNvB4y0NC6CJ5Bn60fITB5PfhZKU6wV93l3fHwNYMlyE5vWYrlQvn06zu1GTdqvjg==",
+   "price": 41400,
    "rocket": false
   },
   {
    "id": "cp-9823883929",
    "kind": "coupang",
    "title": "[책갈피 세트] 2027 토목기사 필기 4주완성 한솔아카데미 [스프링분철 3권-단계별3]",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9823883929&itemId=29423607365&vendorItemId=96333623501&traceid=V0-153-95022a9dc6f95f50&requestid=20261222000322039222166061&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/vakLQMzUnHdWe6asvSOh3GIc-1UJ6pE1qZdani0oOqyEHJ7scoVD8gfRx1HzShKV1PCwnT-1YYgGZRGWvLEQhU8A2rcsrbRt6OhstP17SOjm7PWN9Y50RqtSL90I34Y1GHdVGx80WyTi8T9zkFnhYUD4ZEHEIh-Yve72U56UG4rr-gq1MwLMtKuCNGImNap9fv8KrHumPPqf13Tfj7eUOHGdQn8DOfuWhoVMQ2pb_iEk5gOLmve6WGV_aEqS5thlwtJOs6dgfeOFEB-5-8Xi2fUj5PGjSfKvIGlYNJdfqACtcTFH1V4ShkemqDWGdKQ3vBsLjrQczjGFlpmWXqlIrv-sdy6NkZHCsnH0XHBIMaMH1g6VSipCgcC6IOaOZW-5qtiDbTYvyT2UwIXnTs8QmXcslcnD_3GTeJST22ueQLGFKBgvMkKk0WpUxX7xNMLKr2mSlhLUTOo76quHnghUZT_uRqUGXYhPvwZWJMAdMtqm9G7h_4cVEHYJOho6Js64B6-O6Gy-9v8n-gr9PVUjdsT_mkVzyhgkdM4_ZgeZecD6Q80mibw8M7B2uw==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9823883929&itemId=29423607365&vendorItemId=96333623501&traceid=V0-153-95022a9dc6f95f50&requestid=20261223085034140147718430&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/gY_wDlvy5jgHDC9MgV79yLiJGP29bjNQFmhfM__3WPYOpvfIe3myOBHV2x5pw5tFVEzSDUDW6VFQ4rUoyyElhYcX6-R_wZhQnb8wbzx-VOqjl7lTt6lAd73efKO9mp_rgvDPBL5igJlFEDzTR11aIGQgADI23lAV4mUmIdJ2TBvGq6yFOXmPzv6SSdxElJIUPpmaD6jb3ZUBKNWg9dVvDXA2E9YkAxjE7DVU5VBT-S0gItU88ayR5q1AvaKu_baLQAu7fmGR-7xtd1Ym46tnkz0dvzkRh14y5C3klPXX0qCx_6rs0Bh1KJ6-bGUcmdLqy0curfeWYYPg4ADXepvYviHRbhgDTiSBTsVpehxAr3twzw8_bY-TWuc_WssLyNgPLVvpCwIEhmLYdU8iSOlBJlTZU3Rv6ElEMfZEOsDtPE65lAf02jQVnSsXQcCmU6X3ezcwb2_YlW32fHInKLn8x-gotxR2FChQtairWgj4BHQsebzuYR2Q4mWEKc8BP5NJM2YHY0O6s_ti5jR99KrXrpUpdquk72pEbIlRft7YNSQSKEt4wx8yseTgFQ==",
    "price": 47400,
-   "rocket": false
-  },
-  {
-   "id": "cp-9823871442",
-   "kind": "coupang",
-   "title": "[책갈피 세트] 2027 토목기사 필기 4주완성 한솔아카데미",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=tomokapp&pageKey=9823871442&itemId=29423572384&vendorItemId=96333690890&traceid=V0-153-3617e512daa664ed&requestid=20261222000322039222166061&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/1gqh1JVeLw9HwzkY1kdEYmqsEgFKulMvm50MeYwLwVceVDV54TMhUUJe6OIOTxazu70d76SRZBePeO9OvtEEWnYFkOpsGE-5HdNic9kx3SSH9TyBwX9j6Sp0Bdf3s0jfrpIEK4KlriRxYAA9cyFigN69xzfcoPE1gdlqA5wggLPrVpKyoKYQt22prpn9RusZUIm079fB2nptBy1nSfz-oTNusbQjEJ7DPyhP804ttKQ2xEkgJv3Znqm34EYr-17IXnLVM3t7-FbZar8kWob8CMkWjcK2n9IU62TXZpr0asp9VxgKjjJJ12TBBDm3a9ZxCOfuiNKFY6LFvIiCdJO_3m5ihYnkJbenN2vM_Du0Bjg9akfA5maVlTLkEmGTPT6QHCGTOAEKQMxEjVGx-xDLn3Xzx9Er6wLZPUFwfDh7-AR2WAuTDvg86nzaS-spIj9tLX7LQimPS3lamrOpv5U2tPftmawH25d8pYH0qYhn3l5fqZPTVfiUKY9IpHEYjMqCilZdDq4KsQO3YkoOaklLl-rPk0hh4w9ZclOG6ZiFQ8ya_IaAjwQg0FSK",
-   "price": 41400,
    "rocket": false
   }
  ],
