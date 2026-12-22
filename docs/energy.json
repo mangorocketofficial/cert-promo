@@ -1,32 +1,14 @@
 {
  "version": 1,
- "generated": "2026-12-20T23:29:04+00:00",
- "coupang_updated": "2026-12-20T23:29:04+00:00",
+ "generated": "2026-12-22T03:53:40+00:00",
+ "coupang_updated": "2026-12-22T03:53:40+00:00",
  "coupang": [
-  {
-   "id": "cp-9874781918",
-   "kind": "coupang",
-   "title": "크라운출판사 2027 에너지관리기능사 필기 7개년 기출시험문제",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9874781918&itemId=29583597155&vendorItemId=95543605810&traceid=V0-153-72e175509cb0264c&clickBeacon=28e81670-fccd-11f1-aac1-9eab3404d237%7E3&requestid=20261221082910953108263841&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/5K9JOynQcgfZIOZZ5JxCKChcza9npbZXBnnLx5wY3NShNCibrUBT0yWaDE_UJWVAMhlt-z2f4aC-u8oaAQl-KjtUQZ5kNvy9Y5KTHJc25FjPUCyShg4fVVcNbowYTEIJbGOQ3bP2kxRmd770OZikJjCF0W9tVjQ6a0zjGs-M-4IxaRnAVeAXObUbY2EZiFuTkXjqC87L0vEf1bh33G-wS_n5z4WMafHOsbcNzxXUoGTlYyQ7cLgXgLBLRl0OcclbeDFi-gqTXuv3uV2i3CPr5zgtZjAeIA7L2YZye1k1AugegNMjIFLhr02adDm_23ms9nk7YTqXSByxno8eUG9N0HMGIvdBNu4W75Nv-uC3JynXXWomKT4E9jkyKg8D2NwN_yHwtH6ynf3_8l1dbxK9h5nu4kEBChIQ4DQi6Cqm8uGNnABR61M3dRTqa-_SB6TDCCbaqPbwrqajoRq_JJlrdlxxskqN94zuEEQoQW_Tpep4kWx4w_3XtI7JNu0irOlaJMp02FVuOXJJ7NXwp-Z5VddJ4TUqq7AClvQpAjxzw-A=",
-   "price": 18000,
-   "rocket": true
-  },
-  {
-   "id": "cp-9579228312",
-   "kind": "coupang",
-   "title": "2027 에너지관리기능사 필기 + 실기 10일 완성 필기 기출 5개년 무료동영상, 예문사",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9579228312&itemId=28599370032&vendorItemId=95543036267&traceid=V0-153-1c796a816e9d09ac&clickBeacon=28e81670-fccd-11f1-958f-e411f3221aac%7E3&requestid=20261221082910953108263841&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/WpZbIprM2puXJl6GWk2FG7ZRlYJMy2Aw3idsC_Px3FBLfYGPfuFLQOCW3nBX4eHilMPAXx0jA67FfMWsxObLwtQiyOdBDzrAmpNCFQAPO3StbgqfHXDVUdGnYVhvY_dI8WljUyVHtH4Kn6DEwATvOK4RbqY78LsS3XSi1XqwRZtKCX3JqU2RujwWMq-ySmvbqg-9x9zPGIU_OI0PJ7QwDMgAQWIXQMGWCPE-uCdEYPyWY6aMsckrx-0brSK8Mg_3d8KK7Icdu2PAQz5vJ-jGNyGNsdi0HGGbrt2gvUSMwbYBkMzH6nRoLUTR9_4erpyCRryyW1OMG3XlUdun4AviE8QawX1lVYuNDcaT3KA5rsqdMErwrgJPver69uSEGEMvMBawF6iZVw32nhwRTtqChPL37oMdrhMpykpnky_ncbg3KfRHOxBLe8S-x2xbnMvW0Wva_Glp1LDp3nrBmWOMwUctj_b36qYc4nVd-kVXJ7Nw2hOSipv0s4aqLOV8ICmCsojjqJ-06xAXKl1W0lr_Eh3FAbrac3SBYbQ352SCFn8=",
-   "price": 22500,
-   "rocket": false
-  },
   {
    "id": "cp-9766972119",
    "kind": "coupang",
    "title": "책과상상 2027 에너지관리기능사 필기, 책과상상(행복한상상)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9766972119&itemId=29233196969&vendorItemId=91278318800&traceid=V0-153-c2fceb9a60409990&clickBeacon=28e81670-fccd-11f1-8fc9-345ef6813753%7E3&requestid=20261221082910953108263841&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/PJbJV4FdOlsoPnfnPGFcKxpi8-rM0xYQCuJ1RmAFyZjHh9AaJyHMakrIUM1YmQXRBb363uLfFEXmDCo5Um0H6u4NpbB-EmK0x1xW3SzlfeiHt36XBmr5Jj98rL6keX0OfWvHsDIOVNLdX_q6Y87WsnB6P8rDDduwHw9hLzyBi15QeDOBzh51c80DNf1S6vI7A5-yFhyUR5irVkza5Nb1eA02HxD7XMHEKkzIkSj41kQZU4687jzDT0B5sD-niixO12eiDrTl9U_9G5K4EihQd9zJX9F9u-V96nTGCe25XgwWklUBE2fD5ALMcpl-T-kB2Q3FEZ3c2AU-N4w4RqEfmwPLqYdS31Urog5D1LmM25WfVcqziSCU-7oKBRtRn1ULnJyoJbgJCnV4xafKbTWtXKe7uuC6tOAnBpUAVvuhsjEzGvXNX4zd2uGKt-W_3BbqJvK70b6d_dzP56P09XqTZRMk2cDRrt-KS9bPDxEW9ZHyoykbyqon7H_cnuiCCrGyn8IeryuYxsX8dBqwqFIV0mkveuujm9bmNjn2uDv7amtv-Q==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9766972119&itemId=29233196969&vendorItemId=91278318800&traceid=V0-153-c2fceb9a60409990&clickBeacon=4a1b97b0-fdbb-11f1-b7d7-4c9146a40a3a%7E3&requestid=20261222125346861306672473&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/-VHSvY3sETtZJFvA-cej3V2ug0ZiCY3C_giiPFNcCpifNas4pxwJkvysg4yB3WsMXvn7XzxcKxuetaKqRVRQ7iEjpLK1z5ZcflrdNMf8nCmG_GZbx1laBX5LcvIZkotmdILhXZjq2xulmcJHtr8Z3kPSWWmzSumXwVire-qGb85WHMC_6WUVqcUxQOuMbPmSNniEm8Pxn_uf2tArHke8AyymuvvuA10gPJWLS52b6Qnl28YZMgWQZ33Kw--qd_uvI1Y1q6QDta2-fgQosk0ZzHSrT28ZDnex4AR69_4CYxZI6NCyn8fa1vhe-khBYXfwQzve5N7gPcLYmMZDSCTvD0z0aiQsqwnSpeCX2bbUFCNH-vhkKGiW4cLHtdfvGCohak_DUFC-erGCgMEC9cP8Z7RmGsvJCvYgWzuSNJNklRZAUXuI19b4d7k3TVgfnNdNAGm5aNMd5s9anqPK7aW48BfG7CUbWbUmo_QPjiRFGXyW7-YEsvO_lAQt4vxWHYZnG29y0bKGeFZZOD12LyeBMYJk8jZvUliu5Vm3Bt0gIm9HFC6FNT1cqYlSDIi9mcFJLwuQazAbOX7w_-AukcJ5wR1XX3mJzUKMJtobv_U=",
    "price": 18000,
    "rocket": false
   },
@@ -34,8 +16,8 @@
    "id": "cp-9614412107",
    "kind": "coupang",
    "title": "나합격 에너지관리기능사 필기+실기+무료특강 세트 전2권",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9614412107&itemId=28706584060&vendorItemId=95659538351&traceid=V0-153-2bc35f6ff6f25740&requestid=20261221082910953108263841&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/yfkie2eT4TumcXVYyfMIV2dmW0CIXdQTz4bWRGIhNCtUycUe_jpC0C0LL-zDGfybYsDutIjrc3B6D5h7bRFFnhxkI17xVSjiGQjH3QlFmduA1MRS5q9Yu73Ns8XUWNRaHalO3V2YQoWO-1HrHTr7NrLWnHkAy7V1DGrlOqsMIkQ4vvnyhZ-CrkjNj1eDmdzdpxuP97csBFb7M0fazBRDVQ8JhskUUH3dvjKH-24S03CLJ80npHsu1UNGpc1V2fIly-snvcNrSv9-2ehw9ORKcLyfxqeGFlN-_gDZpbyJkTdlNbfUnk6bHHF1vGamrN79kbt6o2_770H2hAawx30gDm82daPjwYGQgNUZ6s8U3xI_brQCqY2a6V9nXxcV3X3F4hfcf92ZuHerbziUieglOi5RNFvoESw1UsP3_26SffbmIUNlsKVS3lTnApbiYr3sCbUlVV-6WRJlJijyUT6Wd1XhZA0K_wUmoHk24XF1vRDYiMa_GLR15JyZ57Fug3xcboCKHs6A7rddIERADp6CfHmAr6ccpPiyT80q",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9614412107&itemId=28706584060&vendorItemId=95659538351&traceid=V0-153-2bc35f6ff6f25740&requestid=20261222125346861306672473&token=31850C%7CMIXED&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/mf1KkvJCFr1DughWmfHd4Nbe9OFAoT6fRBU4LSwSFAqLBeMPBItRfdd-C4q6RcU7qRyDdmh7KHMH5B44t2EroKUPvOGVDcGLgbBVYmP1pYZL1twq6tRDCZFlGuI2Q83XfJFu648F1jAGe9myweHbSkhrTY6sQ1WhuiDsqOrrYkWgbBJJVBj_6lKYfBuYT4TO2WRFOMl_NdQwkiEEDfPYrq0mNCh3QumuZSpTveR6KwU7pEmzwTa6_bw7WULUXZz_J3ExlLNon6HPSygBz5xH3RCryZynpxH4uw1tqQRW-ugKIyZfYLqs2F6YR-LKywBsmd_T54urIApvRsEQuAhz_2u9T4qy2d77EAVilTez1oBaLqEQF2ahfkOarAbjOOte1JQkifkxviDOW4viIoNtR38akZiY3Rm9pnpjXCnBYICl8Hcjrk_L6IF8cpVHitqgqGB6VLNady6EJAtaEht1XIUkTilTop88qWw4f1JFdylKg0ONjx39mZbfd-COu05joTlRZ5VK7k_20NDX-04vUWR02VN_XSd5ibmnZv3l0-STR0aveWlIUE1VBa6buhhybM2_EaGzGw4fpZUtFuwalukA-0lEZsgR",
    "price": 34200,
    "rocket": true
   },
@@ -43,8 +25,8 @@
    "id": "cp-9531970243",
    "kind": "coupang",
    "title": "2027 박문각 에너지관리기능사 필기 8개년 기출문제집 + 무료특강",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9531970243&itemId=28426674690&vendorItemId=95366104915&traceid=V0-153-79cf6666ded21ddd&requestid=20261221082910953108263841&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/afO6fe8Im00fd0lUaU25Z_1MWj0b74w4xu5pHIkeGEBLtJx4MGeuieHSfGWwzU0J4nAJPVDNDbjbOb4OVflwp1pQ61cs4HC4q-f6MrCXmyjGZow3Q_9HCSPnDx-9G4JOQIE5KBtbNUmEmi7sEnDOghj7Jor_H9uz3kkOKiRWMfkvnah5DIEjtx7FslicDZTQSpRhhxPzk22D4eG5XEzz1uDykgd-Sj_W67CLZcKEBRy0NhM9X13b0x-rlHXQ354V5uKGSaqfDIrpPFJxTC52pnUR5QM3BjHJGhqojw-40_Ix9yTTW6Te4mIGeR1hp58MOVRGTER4lIHLpG0YEs-ewuyZeT8eTi171bZ7NQLAkL3ly41T5aqniWCyv6CWQpBGSKcpkN5hDF-XCpL9p1BaLNdWKOwdrKYkwY61xR1YnIJYQgYZGGP0oxyFHpzMLECtjQ9AAUTx1-hdWlcx_swyWLsEMen6cawtgzSDhMKQ1EpDarI7aagctRU6ntF63hiwGvEZ8oXnfPbcyxHMyASAIU90nTCoxdzHPZAX",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9531970243&itemId=28426674690&vendorItemId=95366104915&traceid=V0-153-79cf6666ded21ddd&requestid=20261222125346861306672473&token=31850C%7CMIXED&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/Cr1ZmAp6AtzV2YnkCpfJK8pY_O4e5WSDpjGiXnMAoi_izaG4L2nA8T8suWm2Dfq6lX80Jxe0tw7jGygTB61IZlz70LJm4hFqY4q0HmVMQ4CFq6XEFNWIkym0qiOGeTddyiuKdFrEGZXdLOHPo57RuFXnB4vEa0rpXqVIpylIowc0pUk7QFoiw7ZPa0IiJoHWRhZ3Ti2_kPrOffEgB21UkI50EDeEZzwy-pEjbRulxe2zKozdie65nU_AWABybu0rI81gprb2lbmi9ZtGRXnqtqPCSYSD5snoKqsvk8LOQrSQjjYn6HvduFvLS7xwPHwghRUw_x6TPAW-Z8zOHHtxr-nZV8jTolUwJdsuF52MvJEVL38pDdfuiUq5t4YCbIfgvNSTYsCxiDzBTIKV6M1fV9ega9GIk4yl9pRySD07UashTrucs7TLn-DhOb_xXuUvYo1S1daldv66ZBFmi5ZEp4srmW86lVd0Ya_grOUq8uFNkWdDcZVhj50qRzWg490sIp0DQavofmy3b84gPKcYqqWHnisWv2yygF0IxEpDASaWqp_L0VAJ6qoOa-xgbw8nHTapIQI8gFaADrlgvhtImubHQ0IE-FSs",
    "price": 23400,
    "rocket": true
   },
@@ -52,10 +34,28 @@
    "id": "cp-9651354557",
    "kind": "coupang",
    "title": "2027 Win Q 에너지관리기능사 필기 단기합격",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9651354557&itemId=28847301588&vendorItemId=96005696151&traceid=V0-153-ee3275f1c4f6fd09&requestid=20261221082910953108263841&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/WQ5DW4UcBFxOf_7aWdhOUUzDyx6ie98HGkkJGxMLldZg3Pz0aqG7CDESRA-tRWpk1rIte-JZ_FZgyB2zTMxrLseVZWneWi74IjXnrMvplDjs6mlhbgyiH-6s0qTdrGVp71e6SwP9CfFmSuWVZXV2IGsV9Gg_QwdGnj_2sIQ6uS9gL9mPANKYEmKiR-jTqq_aLGWEdOE9lDvMom_8OyL-RMzWiFJhxhbd6Cy9aSYiczk-TE-eq-kt73xdhq-eNEsqshqDZ1ZYmjgQCOxHXWpIoAMaagYH2i0sFLu23zXJTeBYVRkM_sfAsJUnz39xDBEla6Duc3d9sq5Fo82E5zqaH-SEHpDojiqVYE_ygrYrhoA518v9HzUWoyZVIDqdQdVDcyAwsEJdn6YtTeeEFV737SjKAPXA5L7NwXqeDycbG6dFWtRONT8DQzQ9sL00f1rzWOdS-LiYAdWiJU9r09hv9XEhI1w2G7pRd8CbAU_K8kofHdA6AByaBQ9Fdvqze1GRAcAQJfGWZrRk3cJRr8Idc0WkyJwsodg_Xuky",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9651354557&itemId=28847301588&vendorItemId=96005696151&traceid=V0-153-ee3275f1c4f6fd09&requestid=20261222125346861306672473&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/7BKzyAKNMGqW_t1s7F2ggKVO3rWdGh0Sji89E9dd5KEi8X2heRnx_Fs3isS57ZktDAEKbGxsP9sIinjk86avANsc7UWRfGUshAvRw-pnaG3ZJWSf5UxP3h26GTG_AqDj-39IKob4nsGAcxysi5_rILKeIHdC_EA8-wXUOoxrFyk1Vd0KV87uWN2j54s07xwwoTqFi2Bc5ygJN3mU8CLoLAh7JH27O4nwYgvkr_SWJ115tRdgYaLyfj9A3sWEqZaIYFVzdMmLh9JGeaTGgD3kiZ1FFR7SJnzE4Pf3DXBqWRX2gCPgA1tjH2pZ4soVVW35O0Mp1T3T4ddhI1ZlOEXaKX-RllF0f0jFt-MeTGwuc1rZ6v8gHxkroef9YcvhGe_swbDrMIJhEm9IvClCjRElxTA0OqP4scwom8520Gcx2KQCKyo5m85lADUvLIBHb9JmUvgfLfVyP34yCp7-fB7eD7tZx7cO5KUybNpdsX2fByS1ZSg8GPPGk9YbXR6nnzto1za0p8HmRTz8W0vmYXhqDn96kKU-OzHF94Ivl9v18WAw8Y0C7_F2AKAMmLba4woy4C9vZGhfw70mvyUeFPzQRSiJSq0MVChV",
    "price": 24300,
    "rocket": true
+  },
+  {
+   "id": "cp-9579228312",
+   "kind": "coupang",
+   "title": "2027 에너지관리기능사 필기 + 실기 10일 완성 필기 기출 5개년 무료동영상",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9579228312&itemId=28593470087&vendorItemId=95576652755&traceid=V0-153-1c796a816e9d09ac&requestid=20261222125346861306672473&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/1Bc4DNWbpAWqrcwn1E8_KEuLv4cYTrTmfCO-XvH6T6E3cTZV4Y-U3XJUAHk14kiv3eiSRL-aZgY-Ey0DIdv38Fws4e6El59u0XpA73H0MaHTJOTJ3KPL7UgqrZIcKUux6HIeGTR33x-psSuNLchz07oWDUrVnk7MLKYbMPsVsy1jzwrpxPMxM3g5VrZQpkBuDRUU0BSQ0_jy4Oc6n-R7HfvJLr2JNVSSi-muNoKwJBgG0uWN9Y4_Jtwi-8Dnz7cuVNewuSISZkJkI9_GKfnzWv9gKWahv5GstheGiIfZ4E-GKc0wOV7NgYYI1eJv1zSfQoaCRcJ5Op4BWNQzRYMa0RlCGfbvxEyI6DgkCPBaPO02CI9TLkhooSOyS66-2BME94UzRw6oicVDd55lPruuL0g2_8uzCZUHIz8oDj0o_U4zu6y5pMNEYARBHaMBD8hRphDV03IB8wBPpKMHcYjBXCC_2MBqZidB5EFCgrx9DQG58eSixWAX-Gf-GeMdb9w0d4plscWRpa3Q7RjmU8n3F5BKyzW3hm0l6D7WhPGeMAjqQPJSa8X-gllHuUJ9W0IFpWFgnGP-EJw7Oq5dkTZ9b0aobWxMg4Q=",
+   "price": 22500,
+   "rocket": true
+  },
+  {
+   "id": "cp-9867730288",
+   "kind": "coupang",
+   "title": "2027 에너지관리기능사 필기＋실기 성안당",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=energyapp&pageKey=9867730288&itemId=29558984155&vendorItemId=96468829977&traceid=V0-153-b1a7118a19215f80&requestid=20261222125346861306672473&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/qmvv1IElgU-vQteCqlNeyl4tLDMXf5Fq4d8PTlQ2Pyfvb214aMLeVLvyqUN7rgypqmz7oibqOnDJnRE_KWTL_DnHEwrpI7etd9-xT_du6Wc2Z_Dm03BC6lx2VkBgF3uQszHFvR8oDogBOhe1ASbvmb1zXu4Z8XqdRFw2q41gq7Mw2CHdLGZgM3tmjjexQ0UGJgaimiRS73UegvOJyAMMu967NQqgcwqYaWdyJC_TipLMCW_eERNneekDpkU4hlHXaV7Dwxu06kyQZNX-4FzsOcPQQeK3VrYtjV3Z7Hji_XS3813FycS04TKfnv9UtV8QCIjk9g7N05utcxbxXEPs6b6V6SNol6nlv9v6t5vQyzwvHDIt_iGd3B7bmVTnlgT5BNqvNqP93O5kR19CT7REfDEa9xjpndlt6I_GTIeKWhCg7Z9Tu47wG_oUAXeiyPBalCkez_VpH7mDCrT-LhIdy14cgojpqnz5R5gyGW8D8lijETzyJwn97QRKOxdjUJZdAP0wT-67PwZiEOlOZ_GnhWwMCps4H10wHj-n8tU7hmIK5erlU-mBRbiIUOnnEGBnNvLR_lvpvQw5dezVSPlsOz1x5H2WrdV3MpExWbgkwWIkRBFfOYRPCe4=",
+   "price": 25200,
+   "rocket": false
   }
  ],
  "house": [
