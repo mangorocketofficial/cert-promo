@@ -1,23 +1,32 @@
 {
  "version": 1,
- "generated": "2026-12-23T05:55:06+00:00",
- "coupang_updated": "2026-12-23T05:55:06+00:00",
+ "generated": "2026-12-24T06:11:59+00:00",
+ "coupang_updated": "2026-12-24T06:11:59+00:00",
  "coupang": [
   {
    "id": "cp-8505117469",
    "kind": "coupang",
    "title": "이기적 바리스타 2급 필기 최신문제집 개정판, 영진닷컴",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=8505117469&itemId=24617426399&vendorItemId=91649702747&traceid=V0-153-1382aa5d51a9af2b&clickBeacon=6a8f6280-fe95-11f1-917a-c255c63cd613%7E3&requestid=20261223145511601291937769&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/kqTw5NaLEdteKX4Zkv25AGGkF9p4t1l3l_lc4jDGJZClkpXTp_c2vFeJ2tiPHDO9UNdBYeEk3z0LgRE0rbpFCBcfpbs3lcUCIUen4qtynmPs2aik7AB744s72LBJIanMAsptqjw-DoBGp4VFvZO5S2CQmFCkKN16_28uHymjjFp3HjuXXORG3M70wJ497SPHtteZG88TQeAHZ4HLY6QPus5Yu2R9XcMha4LTh4byIcmuf532wZ4pI3SAGEWwpByWTZ2KjSfYs_38CxzgZ_CP-x3e5p3_xkeYXOmCObFNhcckHOMcNywhFd3bS2Ah63rdSsmJjLJTLTL1xSB3J__ZqzkVsMgxxgmd5YkUFP23rhpUOCfSzQuruRrXoCliwuqGCXwchtspwbODWr_wk1WcUo-BH6UsNiSy3AZnwKhMuLJhgjHSDTMo-bNqHwXPuNfC_bwsiLqcaQr55izLpNd71JWe5GLqVbHFTYfR3IVmArG-5WaPfLhAbJDZTOdfqYGnaNQTBQp5tuGh1Nlmmqcze1choMKODpaiQMShRGJgqp5M410=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=8505117469&itemId=24617426399&vendorItemId=91649702747&traceid=V0-153-1382aa5d51a9af2b&clickBeacon=f06b1950-ff60-11f1-b3c4-f08f228f0930%7E3&requestid=20261224151203963286195805&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/N6gUxWCfmoboMlZVNxpxdVAiU3mJ82GmiE4vp-WggZkmRwMlCcYJVeQfNWYTcxeOb4Euqp_I-jWjPcvBOMBARHGC4abhlhunbxd6JcOC0jYAEscGPPHBdeCnhABChcvMlqXkuJiE7V7SKYN_D1AqalAq3V8oJORw5znuKdSdhd4vlz7KG0Ha7bGkcxS-I0c-rG-EhK94_yhI-bHzVYxDy7J1o28xTUQ0E_TJPhA7nwECoP29lF6swzjfYVcdV722AK_JU7yPyeErJPLfirfisplxDdJwiKXEB1EZMG_X7G30IsNTROd4tTjQAg0UxojEu3fL2OjI5R_3GIfMssidUNUBAo5uxmelLIfyypQX94pblIgRe_FbxM4c9n91wojfgCqtHnFElfXEX7gn8c62y_f4XWfAJ6uUag8qPvIRl1G4t5PqQxLUkNZ8KNTmInCNAnCkKlh9NTxR1c7tJq8JYu-uzaHn10dOploFLgmECoWvs530wG6XkVnSVSkXqIALY3Oe8DEhJxPdXxbDCKFW553xeBxDhRGhZ991UJpdIFyv",
    "price": 11700,
+   "rocket": false
+  },
+  {
+   "id": "cp-7173014819",
+   "kind": "coupang",
+   "title": "영진.com 이기적 바리스타 2급 필기 기본서 (마스크제공)",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=7173014819&itemId=29393780703&vendorItemId=85060068272&traceid=V0-153-3b25af9eb33eed54&requestid=20261224151203963286195805&token=31850C%7CMIXED&pt=0&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/H6WqZFQaveCYRAXkH4Q59zq9MCdIB5fyctHO90G5xwoyHUtjhdX-RTnGw0s3_4ztujsQQgWzLIHmq9nAS4SSE4bb1GxR5JsulajJSjWQH-Q0axLx1ZJWXk0yNnuQNNaUVwPZ6wgEfmxZGYzZjnNhwjYTV7D1VA7ZhHZwntlwHwRbmByBVyLspoith0miH41kP8jBT0Ql1IEK99JmAqNVswyUEWhxK6TT2p-Ykkf5ZgOEENW2R-aPF96m5dAOIgf1pd5OoZzyBy9N6HFMby_T90Y85m5HgHaRBHxqRZn9xUJS61vuTPo0qoc9MpQgEyLMQKbHAVvyHVdchphsK3shEukkfUqFzHMUrWgg8Agc2k4Ww7GKuTgeFouv0sTOcaZvYwS4jNfQd2f5kE3I1_7VNf3ESZEn1Y63jEMNXZpEMqgTrE9M9uOpvJNdxoMeyiRhEVz5GOG9A8vZmCk1gjB-mfOMVTVqJ1Pe_P5p5etEDsClcRhgRRgSY1yXQiLNsBLqKCU29wNVWFC67J5REv92nz5f4JBvQ8Nx_AHHI-dM8Jhhq2Cv9y3GjZeoyVE=",
+   "price": 14400.0,
    "rocket": false
   },
   {
    "id": "cp-9276326353",
    "kind": "coupang",
    "title": "이기적 바리스타 2급 7일 끝, 합격",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=9276326353&itemId=27460304230&vendorItemId=94416234504&traceid=V0-153-624a25b3de4d1774&requestid=20261223145511601291937769&token=31850C%7CMIXED&pt=0&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/1VLNIfPXyMqn0BZr1cz5nFNzviEprUGRIVmNv7oQ4vKoM8rU-GVPVd7KBO3CxteTyQnhpHfRdFH6_SoIj979sVIgoO8vzthUv9egzPoJznBeOqdxlmDuI_ZsNzcFEqnLKcmhe4oi9N9JY4H3g-tUhSLDEmEU4REibaLK4i93ck9rJcibtJB1ot7ayFzoUnHeE_0_J9U4Vwh_f97hw8Gs-UmPTjjxOeH7kdF6REDgCSsLlWGHoYCAebf2syGILrmndQzbqzMTIU1Jtdln7nDRa2LG0ophrIUWfUA5xsobcTwDrV0k58nfi-qX3Qf4Ubxs5vojvetH30AJhhyN6QHSkJ7OcEAWxJFxpa55fntQsycxYYWykUrE6aqJpdclKBA_xhmI5SmX0zGydl42JN7vZHFZADGY8j0YAZ0lpBiCcYQWUC9ALR1in10le2E2GbT4XReymhqqgnzq1geHj0LB-FR9O6T6ZKYRxPgg6yp28YeOmfbxvcPUnbu0XUqxh1KRowiAinfB0Hb_IBiZkHrNOSmSm0plSEIghc8_5ro=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=9276326353&itemId=27460304230&vendorItemId=94416234504&traceid=V0-153-624a25b3de4d1774&requestid=20261224151203963286195805&token=31850C%7CMIXED&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/pnJ-YGhDWJ0iR3s9pit_b_UZifRDTveD1vk0p1QAtrDxN91JeeWuGVAN-Vey_tXZujySlM0uGOwboHnjS65qPtJ-JfyBKxDInCT_HdF4VEKcmWaCGjtzdzFgRV0YtXMPEO2iHCWWK42-lJbtgykuLn-e4ZWamlaypn729Hg1Wv1mYYpEzEhCarTh7kL97FAjf_NRF7cd1j1sbBWOBgW31xA-im_X3ofUawLTxVWnHRSjIgy-ZHpWMKGZprNJNiJhWr2mjscc1I3sR253dfXYVY3ee2OXK1BOfhHNcOI18yblo71Yi5uSfqvhhfL7a9hx9YvW39ViLP9v7zsRMp7zbYGfFoQxrWQiltV8cQdjU5J0s48idag1ZPXoNZeSokm7XfDshEKDEst1p-UGLrZdOVPFPlWDQaQnmkspItlQBTovHatuWeM6-kvzgQvHjD62bMijTCtscDgVh3PJxqLPyceCh8QZO3PgROdPBVWOFzRW_4OEmd2LmekRmnkpvD2f977oqfnok_UoRZK4Ho5jlnTKN6kSbyyxTJt9HQ==",
    "price": 11700.0,
    "rocket": true
   },
@@ -25,26 +34,17 @@
    "id": "cp-9571377973",
    "kind": "coupang",
    "title": "바리스타 2급 자격시험 예상문제집",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=9571377973&itemId=28567965492&vendorItemId=95537478058&traceid=V0-153-174260b8532a2177&requestid=20261223145511601291937769&token=31850C%7CMIXED&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/jmDVA_seIq6y_jpajhUraAFln_bTk3gMfjN9m5iIFlNkrsH8q2SKGxxXs-hOLfYH318xGKod8U1DI3lJyH8YJEnwTq3BEAEK2mez5OwLiXSe_rnix9DV4i4cRoR-6k7WmXFukFUq-nrvJQfzjzYnYaxzz_J_gl-oxlV3e5xfYYATbE2KR6tYZpTIaRax9vS2-fE_W2taSCU1L6i64x_tsBWu61FKB36CFeeuKHcucXXP8W7UrDJ80uWsb49LHRlmFt-HVe0mS6hNmymwOQLz-8z4tyWzB2cKxbNqtUt_GRRWMzmKlXibFeSXkI10AGwF5sI8jCgv5pCzPfFdF2iM37ljB_SkOSPvoWhLbMKb_OzCtsuQz0a06oE8Yei1TJ7IyURJEGWxLByUE0UFi_gTU6HT8tr63F0fZ05A2l9oGsQUYmA9o2jNcuIzwubfdfWtZI50i2G7VrDLT-3C_lLDx372O0bC9sClbdEtzTvWea60rnXS1-a1bkKE9s6zDRj71De2Kf1MyBL-yF6MVkGRKP4QP_ZmACE-l4ZDBl1c",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=9571377973&itemId=28567965492&vendorItemId=95537478058&traceid=V0-153-174260b8532a2177&requestid=20261224151203963286195805&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/6fDizpo_DM8hRxtM6bX1cDvyxIVzYprjhpSCeh-f3_PG1bx-4bznXomGv_fYAbmucVeQch31RphXAP0L07S_dzzyTjCt2TnEa2nWpSFVjv05E9RDeWp3kgE2UyfrQQSUD70aRun3e1f3qV_sgTmNvjOdED5SGsHfybqd-xpba6ee9-vLkCbCQeOY8OpiEOTAUIISo2qNoUKM1mD7V5ESR5qGVrGCAq-Hty93LfRR3NGbn35UM3GhtYLsvBDjNiNn9KoZLltNAjyb0Z4_uDJkeCtG1L9_kSrY3kAZI-PS5-10dyxyxfdmO1YYNqI-AC9h_lcRyu5XPwN27jzz57l4IEIZOUrj24p5gJYilyDrgD-ef3uTyEVfrG-rbWGSK1LrinREHebJYvSR5lERIlI5rL9LHO95KZuFIIjpv3LfUYoBwyki8Ool3XDNHrYuob0pMWYTOaBB7b5CrIXx6FNF-BdJp2UE3hPb84fP5Nlqli-M4y7_g0VAppE1CfArrsSNJkDNM4OPZY9u6ExF3i80ofcLTz-pMvxy1J9kSe8=",
    "price": 17000.0,
    "rocket": true
-  },
-  {
-   "id": "cp-7173014819",
-   "kind": "coupang",
-   "title": "영진.com 이기적 바리스타 2급 필기 기본서 (마스크제공)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=7173014819&itemId=29393780703&vendorItemId=85060068272&traceid=V0-153-3b25af9eb33eed54&requestid=20261223145511601291937769&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/1cPPCBwCpXLC99OA1eKGil6WkU1W0qYTdJFGRT1px5_dHlOFlf4QtsX1uv_kW3EHFeQAGtMsNFMkPhHnm3W6OW-_Q96KxibSehnaIfqQUiX63srFK0ROHZF_YcKXJZrNN96l8NrBpTPYoTlj958_tVrJ4CKUJdfUZ3YV0xEjK4NiDfKxfp71l3rzAY2jymkTpxaAVkF4hi_GlP2MejTVmhP99BnJmB8ZZCqpP1vL1Qcg5Vxi1c5jGga9-NqANlzc8oPLMZo2zoOa8lyXw006cWCxhn861nZwyHHdyItLQRBXdptsjmWP1A-nv31_1g0ApkXGIxjc4juFO8v2A9P0l9UuR3T8qGrot-rfqEiDoE2M9DwMM8z6GDG9fEjelcQU4ZIiiBjujn9sDk1Zrdl7zqW8E0TEpvwAmmkv1PXyreCG9zpb4m5-9Ij9PmRmEuOJr9lAaWWnVWpNAJ8bpH_WNTxQRN3SorN0tMnFitKfXHPv7IHmd4V_lOBaGDtSQiJQlZoT1sUVwU92AQFuTIL_zopm2QINFSZ6VE0MerJF157ZMVZQTCaH9Ih9cWnm",
-   "price": 14400.0,
-   "rocket": false
   },
   {
    "id": "cp-9046907003",
    "kind": "coupang",
    "title": "이기적 바리스타 2급 필기 기본서 영진닷컴 [스프링제본]",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=9046907003&itemId=26551721748&vendorItemId=92731447053&traceid=V0-153-78790cfc55b8a473&requestid=20261223145511601291937769&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/NqojHhVu0c_qQxKfNubz3weOrQeCKyFSztOb_zQa6iwAo1ZKVJgSwLZDlEqZMWMpxvL55IlX3ZRTTzFJNtzJppHE2n_CeOsMPUOcknj6pKJClpSGxM2N8OJcwkQW_EA-57nK4YLhFzL_g-hIsDOGw7FW8dOUZq9Jy_8W-U-_X3Au2txRYLSdpibgWIng5NiFMw284HZMY2hQMt9XtU9UDGDL5YwjPH48bfvPJpekntJiwpIK9F66PbvAAJbHNyIOsBOkg40lLR3PvP1RW0vb7JMm-TTkOeJsfm-WO8xf6AToygWTYp-XusSqWuQJHWxVoPd7RHrTxKBKqFJbnfd92ftPEttktdkq8ARe_mEAlviAvmgGnCXD9SG3NaDiLspHgTll3QST63g-Fnz747z_yCu3p-ZqF3PaOW9efRoqQZsdvxzZnjwbkcJZESYj1Agt3zoJUqMJvqMvc3Pw1bCmJEs8dgXUiI6w_nt-xNStCBWxgI5YeGxRayqSbfJ2tPZ611MvCEDPXSNTO_rXIMoc7f9piGQh8OzXzVBdrQnY4WkjOvNmElpSvaZglCvc",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=9046907003&itemId=26551721748&vendorItemId=92731447053&traceid=V0-153-78790cfc55b8a473&requestid=20261224151203963286195805&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/23VwXuRgjgS5oNZE20-W-ZIsB7-NjfeHA5FNeqqfcoE5yX2KZPGbmuIYfvBF-xKHv352PO_rhHpX1jPaxO76ABv9_66Ess_tAd4cnVp73v8YXEsAiEA5LJz2d7nGtcnZmvkJ5ThgKc4Xpdjwq7GVHxCqlPQIc1UIQIvvIxTaQNlBkOpuT5jtsncmdEwKJgQr8Qzoa55cPxjNOy8r06QhH66LLqHZHZ8WCeMrqaMdQiMCiekY9jmrJNO8lcLZROVO0PJSITxBarof6RsBaNdiGILDTEz-ZHk9dV7y1IxROJGobBVeo731pPWEprPDHzl_FBWFs732u4VRcc8GgDDYC9Vc0yrYi-ykHdZE2vvHlhkYnVglt5B03MA2kNck1oXjDpJJDBlDarRhBJI6qN7-fms4JAGUhQozbeQPfdnigHDZ9Xgb7gR1kXV7icYu4i6-4K_9Jpn0Xnw7sd63ox8r4QwGx7RInyVJoPNTeFromtK_9ri2Q9T8Cp4Ss02FglipK7_GwMXlgZwHaKTQPN5nkZ7CcCRWf3-vYF_JvASI1pk2927gKDGpoRyV2c0=",
    "price": 19800.0,
    "rocket": false
   },
@@ -52,8 +52,8 @@
    "id": "cp-9019382475",
    "kind": "coupang",
    "title": "이기적 바리스타 2급 필기 기본서",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=9019382475&itemId=26444263717&vendorItemId=93419808019&traceid=V0-153-18671e1f6b83474d&requestid=20261223145511601291937769&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/dxyypgedkVuamIWKd7-ggvBT2mWnaiDVoN31XDkju1oHlAOplRwwODSeTsKjhWwoXL1uKYHH0l5O5P3mycD3q5IDWDo3ZPtSTNKk3QqxuXSrl_H9kttD3tC9D621Rm1_x613cZjaFCAubOYGRoQdeSQg_juaaGUXETHBvUJ1d4QVKO6gSvBI7jQRtliyk2LBGs7ZxUP3mcz1OUowjhFqROFMirDcPyDanjrlLXvxQ3z0-hFN5OmBHf6rqY5pGNUOq1mqEvPObXUKPTBONDd5mS_K4BTJmNRem32vOyJdL0ZkxPIyv3XOvtFUqd9s3ZUGzRpfNZ-vlzEleL0hXWo0kcAn6BsJsBEM_vkCdGvGc_9fi38mJnPYvPdSogh6hW93JWuSN6LvsWO-G-djOZKEwQEXWKm3AKEey8lLBQANk1nKq1KYNft2e6TN6g0VzNip3Rld4X92MxTO2uK9DYO_lyhaUKn7QQRVJ18iOzGL00OPb0Wir0l2KTUVzUhFOBPaqPOyhCZTTzTHTafwwhpxKD_fVsqPq71KG-KN-w==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=baristaapp&pageKey=9019382475&itemId=26444263717&vendorItemId=93419808019&traceid=V0-153-18671e1f6b83474d&requestid=20261224151203963286195805&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/tzTHJkiJNNMO5IGht_qgBInQ9t4-g3jw4GZ9xeeyp89hdvzoCky9zpDXQnCUK9PV1-NeQQej0Ez7sSiTmGWjRaRYrzbixY_7ACi9Psnq3i5Ao49GjFmeDZxyKhKXXfHH6soPfZfpYiddlA38JCYH1rZG3aoCsHoHPEvIyHyIlpFuBL7sswQLnom8PfFpM3j5vG19YuWBxI87THmuWqcQ5i91EZoTNA43irbyo3bBgfk7HOUJgadhz7ptN-Aq9WwSG497xW1iMZGSMDVeK7JSwJs6ca7L6vjtOoWH2879uqtW4M3LtOFAOy7n6dp35jI3kULyYNxgqLeY7ecwTpg_CXkdj-BSCel-ZdELpNIh5KGDYS72EN8Dn0d73RNuhNa202Gsz7BCicWqA9NalbOPhdc5KXNvKkmJ-9qVHU36GaQDfa3lIFYXM90dSWmOmSC0NC_ZsjZFxfNVM9l9VsbJKA7k7agCDPOxPTBIIDJPmTrFPgU9XYT61xnYzfCcbgRXJXMj3hkjojxxzew2FpDZ5d85LOK0ivqoI_Ar1fFt",
    "price": 15300.0,
    "rocket": true
   }
