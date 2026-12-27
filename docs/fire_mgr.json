@@ -1,23 +1,32 @@
 {
  "version": 1,
- "generated": "2026-12-26T05:46:39+00:00",
- "coupang_updated": "2026-12-26T05:46:39+00:00",
+ "generated": "2026-12-27T01:28:32+00:00",
+ "coupang_updated": "2026-12-27T01:28:32+00:00",
  "coupang": [
   {
    "id": "cp-9874275910",
    "kind": "coupang",
    "title": "세진북스 2027 무료특강 소방시설관리사1차 필기 이론+기출, 세진북스",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9874275910&itemId=29581731517&vendorItemId=96008941539&traceid=V0-153-94e220c9e037e30d&clickBeacon=bdfcc5f0-00ef-11f2-b50d-bd4a05b5f4ca%7E3&requestid=20261226144648547105802061&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/9uFQWIju-HS5PrE19ilY8ca-dkeHUPBViBbG6srD2RNBKGFwS1Z0q8tLv0atDEbX15_F74WnrH6dsmAy8ACQHmX7dr8OjgJMJLQybgwBi-ThSuHXmGTyJaI87FrTLOhdOxeoaXqeEsc2lLPYMPGQ3ExzIeCKzrNW__Q5EQkS_76wXw6LEqqEHaw9lRYRyHNIjgCSKQ0TSEEb0p_EKJcGZQ_oOFO_8aWlD3EA4rg6c3fCZlqRuk6LxFsJNaN4M-gbf_n9HHwdwWdgingzM-zHZkVtZJKYUIo7ka6ko4NC85W5KP-F13hPWT06-kCWWARjR-hkcPlwVWNwtQXTe_udQabgKR8pVq2szjo7LxDhcUXtjGz0AAjs4Z9nVfncWw72TkvAMtmgsnNxJ1D_sSS1Ohhh2W_UmiJeLh_0ExlMiIYhmtMeocoKsWCj0q4XkkPLu2J_qJyAGwsYWS7Ok3LIw5SdTTkT7ZYzBAOOP9zRWNG6ss0Fn0Ar5Xpj1shpiNcaA6WhQgDtHa9c8TbHPSEetRIgy8BKEcPAX2t_qBPPdl6nzA==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9874275910&itemId=29581731517&vendorItemId=96008941539&traceid=V0-153-94e220c9e037e30d&clickBeacon=d934f220-0194-11f2-824d-b24caff89298%7E3&requestid=20261227102841209069992732&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/ydYwcCBKl4BWAKpwyR06ogdsdOa6T74poLuN_9ncQacpl1_FvaV5EVmeAhbtZkFtBLV2Y5zlPTLUclN4bH-08fanC_4FvgfAZ7tqwsNiykaD3FDOvt05jIFBTgZOB8e2l31pXAHouF4vFLHylI0nK38fxOT2Gakud211QxNDpo4DK7ikmaN-JuyUuRTcFnxcoda_bYxURk0D1ghwBbjF2l2OLJ3JNMBheqUJ_GicRQbSGk61IyUwRzpelQw3Qpbb7R_gLlzk1L43-8xkayUVoum2nGUXZ_Gz6GXVrUv8gNJqnK54F-Vp8Yzxvx30DHs2jD0w1-RyPKu-l8JwQCzhAJj7JNV8v4z5sOCQJLGwXzToZMMrAzM0BWpYa8X4IQDs_MGXP4eNOJ5KxOpZIs7CRPKaJpwd_Hi9mO6YPUHcaeF85XrfmnKhCU7OBUsQ-QA-X0ZylPZk1UbANWaNKihIlAe2VZcnyqwXaBZQrbOOQPGZuQA3fNVn7Q-7M6yhz51Z8KmwKsGc_8nL_NqNRhveuQSPzzImCqeOt4pOrwptUYTj",
    "price": 72000,
+   "rocket": false
+  },
+  {
+   "id": "cp-9742873078",
+   "kind": "coupang",
+   "title": "2027 소방시설관리사 1차 본문 + 10개년 기출문제 세트 전 2권, 성안당",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9742873078&itemId=29163022549&vendorItemId=96252374751&traceid=V0-153-491debd7f7c40d33&clickBeacon=d934f220-0194-11f2-861e-88ce7d93d9e5%7E3&requestid=20261227102841209069992732&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/ICSNp_6xOJnggkX1IDy5wOONx4RiBRg0IweCjhGcN3lhbS9xekg8gBLeL6NLLtS-l_q1hlcxAeji9xZCUtRPUZZKIGVFWxlivrRGNGGa4UzuB1xsAJC21ECJwuJV7sjnOG6E216dz23WqQ6f5Sypzsg6dB9NdsEyG-1eZqNHJfEoY6SLWQTo9t3_WaYL30ANUiMcXUTKlm0HvADv5NeBzGO3SA-8t56Btj-GjmEAGeJC1cLL8Xf9ooKMpXjwroGsguWaJYzwjeLC3aj1rcqqct3qvoGjySHEzmQoBDbGpSKDaV5GiY7nbsOwCAH9w-m-nBMr1SPXxnH21PME5m-FIRIcvXwjIZQRTwJXNGj-aJlQLOpkPuTf3fG-EQa4ixQj9NGSL8JZE2X4OpxTDD7ay35amjltsi5nF_gCct7m0GD9uB1kO7NSmnwt2mlDF9Ppr-5zKrdmSHoqHxiJHPiEUHxhHZQepA_p3T1F4OEi4j-54lhQd59rEnhH3dawslaFgSMjtye2W5Hhx349KyfB7TMLbJH2RBH8kjcGaZ7tFEVNcEU=",
+   "price": 50400,
    "rocket": false
   },
   {
    "id": "cp-9578689714",
    "kind": "coupang",
    "title": "2027 소방시설관리사 버닝 업 필기 1차 1~4과목 + 전과목 세트 전 5권",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9578689714&itemId=28591744643&vendorItemId=95561697516&traceid=V0-153-f66227878819414c&requestid=20261226144648547105802061&token=31850C%7CMIXED&pt=0&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/1j4DAZwBF4qtC4Bw1udzJjKrcA05gTvFdPWgnC4VaN-4IvYvyTeNHyDjUGwZDHJ-WHC2nwKxbSURCFWptYuRwNrITp-qjMnoyNQYz4MLY5pdxHIm8cX-c70gosJ0wEXg3zJ3eA4vIAwkGsZ9lK8K7t8ZIxUeJy5xjmTPhKFFHm5os49JDE40Zs4-fPEKB1zWUR9OpEf2CSXlDopt6OT2XsTgVxeST8ASOErX_Emo3DIzbhgExWDJKjL4Zn8nDuOq6FnVeJDjw2dnNnphWHTZ2LoIGnVqOPG7uMv9923CdzFQdrDEl7aZJXMdhBBQvk7fqFMGzSvMGxoYmhiJ7NIZKE4PpxOJm0A9YfhXB1r-KSY7VmPFSCI6RVplGciLNF_JF1GlYRlTtb_HaS4ZB3XE6n1rIkQCqsB6Lq-9eHvQJntQVunLfjFOKetqviMHeEBLYABGJbzWGrRL8rznwBenRXfbhPj9KVvyWRymG7TjOGO9UOdeiQ7oijli2n1YWBQ2jnbkFeKKdHxp-zQBzcZckfg0XhLsdSKbl_Zj2Q==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9578689714&itemId=28591744643&vendorItemId=95561697516&traceid=V0-153-f66227878819414c&requestid=20261227102841209069992732&token=31850C%7CMIXED&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/_j5Ms9HhAvNeX0G4_uMufhG1EoIwXpKxT_t9tAPH4jeejc-qV7uIzOggz0BNjSUBYK7UyN7bB5zwkPwbpUYgmf-mGNReVrYnfDrlzo_vzNoQWZn0dxNJqwycFXTdLkxhroG8QjnkXa_asi4uH2r6V6wxaoNUGrv-14wyWH_4378jqkv1ARqxDVAxZB9EdHt-T2wMLfuxsb9boPfiUQVAeBJsv39a8c4qdspPcpmhLx0RFniLh29SXiueVQbuEBHSbLG-7k_KCBk-xMG0D9CXIVvpZZxxGz74L3fYtyVzdPKwTIiwUm4ArEMmT4TcfmEnBvA-42Lc0V4MvnwRG4Zu8JLxkJrosQSXTmGDkYxnjYcq54G0OJM7f8bjHLWmR0QNtTfeWPW_zWu2mZ4Pv8iXaV8xShp60NX-Un25ZfeVDAVVYfY-0rtWBVHrxzQWjjKlLKMcfqNbAzpMC2gs7TTHHidFiVxYW0RkG7uP6RHsFERKC6qqIZhWmlx3tUEH33c5HQeNis4q9BYu4ZBE7Pa3aWj4LY9-6ONQyna0Wg==",
    "price": 108000,
    "rocket": true
   },
@@ -25,8 +34,8 @@
    "id": "cp-9742764442",
    "kind": "coupang",
    "title": "[책갈피 세트] 2027 이것이 찐 소방시설관리사 1차 성안당 [분철 5권-기억법/파트1/3/기출(2)]",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9742764442&itemId=29162617178&vendorItemId=96084708833&traceid=V0-153-3199048cfa5a9fd1&requestid=20261226144648547105802061&token=31850C%7CMIXED&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/liTqEgRzWjigCKYxlhW4QEtdrqqlnS6l_smqpPrUBHTCbMD9W3W8lEb4W-gHnDMJlMOZ4cWBxjEOSgBDVHryWABoLClkHeaxoQRBMjtMivbm9TxPjR5gJUuFcf6dH910VVWxesGbQ6CbUi0uUtXWUBnJZ8UG6IPUhe3YcGQqB-BzMP3DMLCXaseNxCuvtTk1FZ0oPvrwSrE6X7p32DGAVqErrZvkoXU1GuYm87dD889FgwxhudS68LJxspB6MYBjTaaZ0tWDdSLSqWGG1rKWjh2uRcbogSO-Apflpb8tOATD2XwuIyUqP9DaP5-kjm0QxwMiDtV9iQ8Z72ScakBqZBNh2TWl3YJBJKD9npbScbMxPN784xMK6xaoRDK6G4AV0QlUNwmdV0lntoMa1ELP_kxSOnc3tEJM6fN4MKQt9QQnTk5Z5DcueiWo5WQM5iN0lEqO7bunyQK0pYuHdKQZBW6DiZ5h23gg8GTtOBV9pYil_fP2Ji28KoDAIu0Nwynhff271A0uLe8rbYCCKbqN76mRCFhWqBgiLZD3kA7mdCDLcwdkqYdlwZBpwHw=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9742764442&itemId=29162617178&vendorItemId=96084708833&traceid=V0-153-3199048cfa5a9fd1&requestid=20261227102841209069992732&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/gbc01FqpS3YN7Z9ZgYFN6vXK2Y7Rii7EFdmIVlHkm4PSMh7eet2Y8-HxQbG_49xh5nzdAMJ1E-cAGZZrS4Bdy0LC_WRytfafaLtpaBmwHS6OXmFI7jdRVIcXMUikoTqUE70d1PwAvhlDReIJ9ukyBEvIoC_KsRSiRcODUaqsgPCvTpys4E7DdXbtxLKxdn78LR04fUpWnbMHBWdNyFcbIivWP89ybkQI4w5FfVgrp2UHfHRiaQa3790nKtLIVoozeuF2vMgnWwH3-DFiWaEE8eubxjmjBLCLhHQ0HHeXO9SmMiSGUY0dx7VSmx2oPICInqGmrRmHogNjIPB_xV4DVpTwoWaRB1X3pXY3frIKIGERJa63URO3OZkwlfMlfZYB5hfEKdBWGJjkZ_RW5R7KD9_ifJIDNL9QB31IlPWbTEQBIl4ADHp70xc9SnwMORxxvpUnk_aA5bIeYuG9dilzN60JRpKFmVHWI6VpIRhb7AupGfByjQ8EWE0konoMIn8vPsJFtNn1O482Tn8I5OFRNzflfTiqkyPi8bBuv64ccLb_--HXUHh1UeAVXMbP",
    "price": 60400,
    "rocket": true
   },
@@ -34,26 +43,17 @@
    "id": "cp-9658310510",
    "kind": "coupang",
    "title": "2027 소방시설관리사 1차 한권으로 끝내기 개정판",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9658310510&itemId=28871665316&vendorItemId=95811379618&traceid=V0-153-c931375ec16afa08&requestid=20261226144648547105802061&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/qEPM9qVhvrMqjr6tqN8Cc-eo4twf4haKzQbYgdZi7SHm0f-rRbXXR8Mnv0HpD7H6mZtASf-zGCAQCZkfwdFIk4D9FwteQrSHhVkdFPTyqXAMFfQWvkfrz1G1-zgdf2aW2-HNssVBatErYbOcc2MBuCQytVm-VRYnAsrOUjqpvJcq8IbUdvh4qFE9dF-9wbitFLKkETJX1SaPE1p-1DRcarb5nX9q6KhVhWxUieZp2z8abSev-STSLyRo-EgIvLQ2Qi1ElcpHeHK1LKKLs6mOFh5-QtxiogAAhA_i90NinMqkzV7a0XalviOZ3rwXUqBGoixclSyWUgktovSDQ1VxWvmY59A45QpbhigW65Zsu8cb9IFt9mt1LCmkdvvre1hvl8WjlPr1CgtyAehzdOFv7sBx5g2wgEg3-pEZKB7VtwF0Frqqo1l3tapKbyAJR2PdTE8QlYRaF8Lq8aGvYsUjFIr1kW3sfaLgIhHBqQoqkxg5x4vPTghW5AlJ4caLHDyP7sOMZPjbPFBimld5SeDjJIeVNfEwml1eZLOJgQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9658310510&itemId=28871665316&vendorItemId=95811379618&traceid=V0-153-c931375ec16afa08&requestid=20261227102841209069992732&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/ui7qUZTtz4uUloy_uhvmWLhQEpgdC3LANRNp51AXV6QLrU-L4-3CZbeCe_O6M168eTh-ujDJNU_mOJ0jCBVMcYLP7ObTvpA7xk0vjseLl4uDADEDDoYDQ7tLR38klAmnDjnu-KEctI0spaaY9HTuGZd-C44oWX9eVFQNJGqWmdSm2Lfnndd5yNKP4uh1pmU4f0sDs_EU44JA0LwuVnN443b4ZLG-toWQwzxCPmkLUeTYkaCFKOh-kqTJ3JEeY-jK1oDMYPNh-loO5XH04wyYOEMeUm5oM3yqdHDjnNH89YE2RBr9-arhfIUd3Ftg_3FocSPuTUWh2HdbSgkBd_GpygtNYwTza9QW4M5F0-QeP1Q7CC-fa3Pccfx3oo4qHaMWJmb3Z6L0QuGZh3au1uLmLoAMGNVTgzMEh7ZfWhe1D0614ekRPduV8HY2yHKv5-HRLf7TxeeLdR0bKNaAMl1Yki0c6ouA5gAXpqjzmEVikCEA5zQUXvv8BVAoI19KI2mZ7JrA-7XpNda4ev_ZtD1qlrwKr86U1kZ_NBok9w==",
    "price": 50400,
-   "rocket": true
-  },
-  {
-   "id": "cp-9707326779",
-   "kind": "coupang",
-   "title": "2027 새로운 출제 기준 4과목 체계 적용 소방시설관리사 1차 필기 15개년 기출문제 최근 15개년 기출문제 수록 + 7개년 기출 평생 제공 개정10판",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9707326779&itemId=29042247661&vendorItemId=95979904300&traceid=V0-153-12c95e7221984f6a&requestid=20261226144648547105802061&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/vT9cNsJ95Vn2-hkRvWXEM3MTMM44HJCdf3dCf3wWs4Dbh9Rsx973KWQw6w00QOpi1J3HeIWC3S9jh45supTfGXpJCPkVNRuF6F7Ayb6XgGB1FqNTbLaCwodW2doDwtVy4j_5kIaev3yZKBBSkfMQaF5Fo8AvQt5tC64ClJP03O1TlZZNvh7usv6Kos4cf1oqcxKfPZZPn3AKaZYfLCYvY-Wxqualb5y0cXCi8MGDFeVUSKNQMRD0kkE8TtEvLsQCs-kpFlQKR4kDUdPRch8SVnpCGDxbDIZ_EdVeoa70h0ORFE29Z6Iy6YHPfTirOzSCBbJJnIV2FEDZq048KQEEsoOBPpDxgGEbiYkpVisjNlWXqoToAX-YigEu-pFTiNS4yh144Xx2mrnDCpiyXl4_jkkIlmtUUs-UsVFIv8-cx_tiNlhrz1bBgDfu93-GNqZehjrqRgKgP2BxYzaBwlnWXJrRTcMLVqST32KVt4cEfNowfLVrWNHCgfu4m7NQaXWLzbzOS811-o60uhulioDtQLaL6UWcG90BtPiijg==",
-   "price": 45000,
    "rocket": true
   },
   {
    "id": "cp-9840306730",
    "kind": "coupang",
    "title": "[책갈피 세트] 2027 소방시설관리사 1차 한권으로 끝내기 시대에듀 [스프링분철 6권-파트별4/요약/기출]",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9840306730&itemId=29475587084&vendorItemId=95810482309&traceid=V0-153-ccbe94ef6f8a3a35&requestid=20261226144648547105802061&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/Vy0X0YJ54L2Dgwq3VwarREjLAcV7BhIJ5TiZQXbpOfTn7wgTaGIpGGBVgzNTPghB_-GeUfuN_O3MwMWtrHTknsTZAPhuOFNNmSzv2nw2EKn1YMvZXO9kcvnq_81ajjSHvp7eWYDtR4tZjuMirBmf3xXt3miHM-sJD4fv3R_FvjBOoQDlUKwcX9nik9Yg8Ka3wo-IGPZyyGNYLHoc6tsL6AexLjU9BoMccfXua4cNSW_q6B6wk0Z0Mt6TyuVxMZAr-SLOGNG2s4fio7mIFYGRkd6j34BsNT5plmUbp0yVXBxPeV9hRaGuKFPZ9asa7MBQZLys4Hp5F2elXNF5I-hKBp-Mr-2tn7ZQiERfI5XasCUTI4bTtwBqiVFT9w2WLRvNWGNmRCotHULwl4MeXXbGTS9Z57Jme-V3E5Zk3ix_ZKhEtVIOcx-rsraYoVaGXmdV0bJ3boMKOQlkbkovAihLasgYtwWI1mPjXX4PVOo-oGD3MNjOqislhOJjl1r4VfOm2x8p1EC0CmS4kQ2za3zg4G-8ENOvvxeU117pnvsUJDRKPWrENfhvyUl868M=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=firemgrapp&pageKey=9840306730&itemId=29475587084&vendorItemId=95810482309&traceid=V0-153-ccbe94ef6f8a3a35&requestid=20261227102841209069992732&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/h1zOSJGEx5h62UTkhz3i-tuWdJ4Mvl5r3eIoU3B8x1bnLUvJmdut_XgHIy31pVyGFHRVaaP_k0Yah14S6qf7kin7sveeF79OjckOX9wVlDj8qtjMBvL2Ofwb3G15SNipuHhtxwUG5F0SuNjySX97r5_ZEu4OZA2zmFQgftRuY0jIn73BKSHohfqxwL6sVZAkCwCo_xTnJMV9dn-A-CaQY3wnM49PVMg64qy8llzuwY5Scx4qA3FRqwpAKiY2fdkanj8uXbrEQJ0nmF5OWhJDiZYTdq4ZUMCmCTDhBVo_w8yNexta38oFQKGIdW1S5oRhFcN87IjRCPc-zjxNE_b6SvcWS50BBzw-l8ywzygBAPTTuzV0_FcOHxr-UI3u5-p7dxb-xEXRXTFI2Gf_35K6MfBvsYZM9gn-8h4aKFxW9qonIgA6Har7OzxQsl0aKmGcQgdt5rZgS_6056dYVVTpJKMXvhj0xPxYLfnZL4dPNxt2Spg8y5clI4Nv_1HO4_yfRB6_6ci7TYcHNaQkzPHiCtJeWprvFclvMRvgpc9lyhVVDKOFGtzQWnWYGM8=",
    "price": 62400,
    "rocket": false
   }
