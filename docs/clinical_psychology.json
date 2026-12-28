@@ -1,14 +1,23 @@
 {
  "version": 1,
- "generated": "2026-12-27T08:46:01+00:00",
- "coupang_updated": "2026-12-27T08:46:01+00:00",
+ "generated": "2026-12-28T08:02:03+00:00",
+ "coupang_updated": "2026-12-28T08:02:03+00:00",
  "coupang": [
   {
-   "id": "cp-9875709115",
+   "id": "cp-9776609018",
    "kind": "coupang",
-   "title": "에듀윌 2027 무료특강 임상심리사2급필기+실기 과목x회차 기출 세트, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9875709115&itemId=29587188808&vendorItemId=96184383156&traceid=V0-153-34f6c8f0f39da8e3&clickBeacon=f47b4a60-01d1-11f2-8bc2-8f9d6c10ab6c%7E3&requestid=20261227174606283315995240&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/XoONnctlL2h7TJo9XpECJiasbhD8XurHQ0_rwBri5lUzKVtJuNTlMF4DzgX8nP49oLQYxTZndtzy6h6r17N9oHQFxDmCmCi1UAIn1rP5Nq4KJgnSGaGc2pqzWpyNPQEQUtuLctWexhJKs8HL4RPZmmlq-Vnr8Q_2PIpRkZN3MqPTEAiVsrKkIS9hn4p8loqLKH0N2Z_v49mTHOXCmF5R0E5t55cLVojB9C6EtONfb_8PlORl5SCF9_aDDj8f_C627entHhrbPhBooQazJQmTCUo9y1EPKfunqFG32L3BnxbhK7X0WvLmvUYhCpgB7fgyy9ex_JpY-t3298sKe8l63ef0G660pq0WcEFr-HFYBUakI1NN31UQU_k2VSCQf82GpsXU5uutF9PuSnuVqLP5QBglNqYphuIeJSdwiAzaJughWyIXfTwqmRsAunkVgiXCMNG5l4JIwz4mZ4X7xDUbL-xtvopK4EwfMm4ijfOnOvjv6Led7U4RqtXL0UvhUlmjLhNdEEjH9wIly_aqeqTLFBKAgsisLmJj188fK-gHeWBfD77u7EX6hcaOptGq",
+   "title": "에듀윌 2027 임상심리사2급 필기 과목 회차 기출문제집 + 무료특강 + 모의고사 + 핵심OX 학습카드 + DSM-5(PDF)",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9776609018&itemId=29266889759&vendorItemId=96192972198&traceid=V0-153-824ec7b798fe2de2&requestid=20261228170207881166053641&token=31850C%7CMIXED&pt=0&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/yJAi5CUJyUyHgPmKyDfvtHG-r8LkAoSAKjm30tkh3xj9eVQtUuq_a5-MID6SIMgFvel8guX4AO0p_-amTO_lCiSKUsktJElvcFW0I1UIjz7zhw2Ala2n6zm1IptD3vptlBaekZ11O9pUZTmBL5tqikUnRMQaVf_tJpYct_gGbl2xjA2EcR41Oj8MDovB_VewwdGvUsXPwa38JNhqcOOL079gqMg8Y2eNLfRwaaWqzVkyCjNBU0C-IRHuNXY5mcQHp8zJcgKhcrP8UwoEc36GOZx4yXZ5g8g5x_To9EQzjyt3DGiOejZxvcUErAFxUDgjRnA1leShMCFkE8qaFZh8S4xZQ-tIIJYpRsn6SSoO1jWwENZ-7BNofV4z6kxJJ4jUJwZWFLDZ_7-YdUkeM3fE3VTxn-4V_KvhXmvRoGrh3oQMm2WbmFvFvdAN6zGmSS7IphHcPx1g1pjIOgGpYMTjL4OAnMIgM3F88tqBMgJAnSIVtYfccW4jzJHb-RqPoHbv4FvXONnhvCexgPGaktsGP2_zWvxWI-GsvsvCBpBK-FY5NCxJ6V80Dtsc5CUhOMw06EU88awZZGDh",
+   "price": 27000,
+   "rocket": true
+  },
+  {
+   "id": "cp-9877073860",
+   "kind": "coupang",
+   "title": "에듀윌 2027 무료특강 임상심리사2급 필기 + 실기 과목별ⅹ회차별 기출문제집 세트 책",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9877073860&itemId=29591731268&vendorItemId=94410145998&traceid=V0-153-4eb8ab4b426a0be7&clickBeacon=fa4b2230-0294-11f2-9cfe-a12f9be9beaa%7E3&requestid=20261228170207881166053641&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/buDD8EjIxMXy4qFnbtlzzYGmZxleH6_mVwOZi4XE8rsdqPEzcO8ExcbUCHtLq2Xqb-EuZ6SY0TV7nzoHA7wyCJc4M7pSG6c8OyGf5vX-x9bs_Aerz3oZbvSoEGFCKESSvFXEKSxTBtc9KvQFtzFZP-RZEZ3334qpxRWghtJYqfTpni3C6nfKqrAELU1mAiIXt1NSR2mwCGqkxongPdJ81aHzLBJZ-B_DTq2KHYQV3sANOQobDVZF4qECkYGppAhcQGcRs-FdLpIwRm5X-lptQFR_mqDNC1Ibqz95m1iTBjpiforVeC2pgCjXtXOS708OyzbWXphVp5FkxK5dCp-hj_hwJyqTJnsqy-siijG41m6SHipClJwDKJr5D-zbtLl_gXmtsNjianhj6d_5A_d81TkEf_JhI6zGHkyk0kZ2rdMl7SMRdydOWr8bdRkTkaKKgIp-yZ57P7NMYID6mJwywSvjNem-izbO8UzeT9uLoTc10om3yuTzAkkAkROl8TPt5tzt-YjZRMJR_LL4Qj2SfdkiXLya2DsIbhSklLs9NYWiJb6dQvPlvP6gh_Vu",
    "price": 47700,
    "rocket": false
   },
@@ -16,45 +25,36 @@
    "id": "cp-9774678148",
    "kind": "coupang",
    "title": "시대고시기획 2027 무료특강 임상심리사2급 1차 필기 단기완성 시험",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9774678148&itemId=29260016075&vendorItemId=70142182026&traceid=V0-153-0e92457f2f004f0d&clickBeacon=f47b4a60-01d1-11f2-9519-559d9a77bfca%7E3&requestid=20261227174606283315995240&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/yVk76qIEBZx1zoREyZhDqbb1Qc_Cy8PUkl_h_AHjC5vpdPdawSxlvSN8NAHJHUGUs0piHhsbq9w7JfQ8JzsZJb7VHIPhoJ1NaETt3alckhvMFqKd7aruumH48Wlm4-K1HwX4fUfBB0XSZ67C1ClUSBQN4sFwNz-vV-YQEotIUN4SogV6jwXbhSXzwbjyD_mwLT3WwP1ho7pNREW-zRhppSQPuRndDKzNdlzNAbUtgYK20kE4MC1p6A5jD0MLbP722VEOpaOseMbJQGNeaOmpNnf6ufDdDQO2UwXmbAl3m5g38FFz8ue8k_EyWH9La0dp0T2kvGwWdBhGW6hD_s-gvseIfoA6pdD6F2ihisxQMdBnpANIa7wWcEFGn7iQ5aAYthz1Fb8ZXw54ph6ZAshmlXjGyvuBvAWid1L7Yy-YRdXLlPOJixzuj-l5SjxQKCq_EKbkiPt8WGEprbT15kKt6pGs5lQgvX5znn0UntFbZ2E4d4BIxXfIpWlP8km5fjfeMHAo90Jyqc2ssCaK-2Y11ijOX6aoVn8589LNP8K_CsGKk0FKd8K_2nO6Xkc=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9774678148&itemId=29260016075&vendorItemId=70142182026&traceid=V0-153-0e92457f2f004f0d&clickBeacon=fa4b2230-0294-11f2-b71c-51f9933880f0%7E3&requestid=20261228170207881166053641&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/DP-v7-cTjvEuy-NxDFEfMsm97YLs1judkP4VJnw1oilNeLl6GOcvQGT7jveQzA-74muUwB0NziLQj7rj9ubEQFtDkAuIv7HKL3JIwu0bL2R1XHJ9bNo4rPK26AnXG69pdhLK9LqW6WGWQSFfVx2i8nUBvlG4-6XEijwDYlC0McvxdG7SAhNecwiTy9SWa7Hm7aymzmpIkf7_9proy1zoU2qAzw48LnOSlBnM7SPleieMqnU-i1tZxRvgxgS6CQTlZN87FKsmQSvAvUyovXZDPjk5aX2Hi_kcdrQUNdvuWE0Z53eDMLBAc8gTe_zkLYBOM2YnRd_EffMN4Hnmn8QkC4x4LPHEaDlL3r0MvPuTRilxxP3NoWcXbYZe6ALnbmXCJzHINpT1ldP8WlCxBpqG7JH9-SDZ4LnMGof9EwSbLm8T1qe64t7qGYAXOYoAiPWGNREtJnZpSySz0vCZGNG_R60XMWqpZp18Koi4r2Xdhygx5uJAzfr0bpVd-UE6diRG4Hj0M22RLWyk-nyvz1HVI7hIj0oihbR1si95bsq9UH0-Uap3VNAViavxr-xd",
    "price": 34200,
    "rocket": false
   },
   {
-   "id": "cp-9877073860",
+   "id": "cp-9850921088",
    "kind": "coupang",
-   "title": "에듀윌 2027 무료특강 임상심리사2급 필기 + 실기 과목별ⅹ회차별 기출문제집 세트 책",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9877073860&itemId=29591731268&vendorItemId=94410145998&traceid=V0-153-4eb8ab4b426a0be7&clickBeacon=f47b4a60-01d1-11f2-8bf5-e20a4dc2d19a%7E3&requestid=20261227174606283315995240&token=31850C%7CMIXED&pt=1&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/vPVjBg0UDuzk3wUcvGdYJKM4_NXkI614orPAG_BHFw_diLyT4pfAE7Z2OI2kpARu10EcLlh97-29UCMGUsASEmINEvg6Eznj2zLh-yH8REkw7gFsDN-kAs14Qo-UOfpB68Re8TYuLSomVDXPkQ_YG2Q0GWdQYot1uu5tawYcOylA_pT0kcspOaegHZZEFM2ug8rrjbLjOgk-t3Rt1kaatkv5IboKm_akboJHi3CiuuxGo7FhOZV5AQwmU-OCkRJiotzcSw18T7RGsSNG0Kmt2Yqh2B9BTCrYDjSDKr98_h49nb5cKoPnxI53ZfADh4sii2zKXvimaJYhPbU_Z06gmlhFa0VSL9_uj7-pjd4JKM7MvQklfFmkHgKIQTfdtXefy5oo7K_D1N_7EY9WbN0Y5RDdvmjd-ahTJqD5rnALkCcBBrckCwLePs8zsc8Cj6oCqgY9AIpkW9lpVJfm6RX0CU4E8axA-XPGSesxrM8mCk7orwGlEpZGicdfudMOgnfu2KcbzlVEPBC88QVw51MUKEWHcxFuZ5jxj3LVUa1MqnCZyoxclT2aSyOXB5s=",
-   "price": 47700,
+   "title": "시대고시기획 2026 무료특강 핵심유형 100제 임상심리사2급1차필기책",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9850921088&itemId=29507281541&vendorItemId=94021702793&traceid=V0-153-fc03bffb565c52fa&clickBeacon=fa4b2230-0294-11f2-b987-6244b040639e%7E3&requestid=20261228170207881166053641&token=31850C%7CMIXED&pt=1&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/DcIv9Yoa9YxACNJqDeJi1lG2g-sXYhs_MTfcYpqQ3PfQ7ni1Zm1p2PivLpFn-5YP6SdM-tNyb4iorckb1XdPPkJAHNWmAp3k1ucczaLbySjM5FZCjJBjxMq6xYuX1WAVxkGOGu19KIqAYjQso_cxk8QatA15YXwgc8qtFNcSNrC_qs6LB0k66nee4cky2RPvXdw-hq5DKUriBouYfBbQlS6g5jeryCQuiMTL0qYV5qyy_r-7JcqIQYcoVENY7eQJkUuGgnDVlN0-JGea_u3ls_r53y8OTUkysPVCKrBMsvILx6mFC5RTlvVS-Iaj5HvjZcFe-Ab_jC_ne7R6WZ6YTSHCV5pMdJg_NCoujGTka_ZQCD8i_rPlCt0D5V6pwN-gkSCDMi3ZDWKDygtLwvg396TXHDNTOEMcPlrBpBWvB5YnWJLp-yBVciUw95YmCb3XS6k6KsGihGJErqTohGelnMOYKiyOomywDKFLZqlaPYl7FVecD7vxpfeGFEpkBBtv9j4jnAZZp6jlPqtvNId0FJ_G79weQ0aizXe4mX2bgKW--eu5pgnmm0sb_lK1Sw==",
+   "price": 19800,
    "rocket": false
   },
   {
-   "id": "cp-9776609018",
+   "id": "cp-9868762603",
    "kind": "coupang",
-   "title": "에듀윌 2027 임상심리사2급 필기 과목 회차 기출문제집 + 무료특강 + 모의고사 + 핵심OX 학습카드 + DSM-5(PDF)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9776609018&itemId=29266889759&vendorItemId=96192972198&traceid=V0-153-824ec7b798fe2de2&requestid=20261227174606283315995240&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/UjYVq_GAGl5xPFduUvXNOrK1mOYqEdxhznIo2KrC2Xgc-Ix_IEiMVNImt6hw6H_fSFXXt4oUxMFGc9VW25pjMxO7P-Bgb2RPzz-Cy_09YaG-IW3zvsHYpgFFCuTOxajzbqEfcdK8whxL494Efz2JL4q-tc6R7H-H9871jiNDU9pXTxd-AmeNADU50cs16lBcaNHOv2rcPBYhbATTf9xQuW6WbzxF9QlxJuaokaiXHw0ERafrlsFyns2AhyHg0-sMT754uRj70t5iQfloagGLGVwI5GYEF0wueBZNQWYoPJCWYh7ZnQDLOamFdsTx4A4-R3bUm3yMLoKimtP4o_OVl8AeP-E1VBv-qI8YM6mlvqPWfZ-nQuehNv06KIBx2Dno57LUfJxAey7GIXeE8OuiZVDxigDe1ILkA0gIKbBya15ntWpQGLm9XzBIWpG_EdUIOELPiYsOxq1MHMyLSfqkSZ_IZdbXPgWOkj0u2DPpWaeJo1BQmiYjRV47gMaXEmWIO1FquDEg1k4JVvgw3mQLJdOoQks3lIaOY_R9SOpjGs6FK9kRLDH5_nP73-DotkjtvjQSqbqv8-A=",
-   "price": 27000.0,
+   "title": "2027 임상심리사 2급 1차 필기합격 핵심유형 100제 한권으로 끝내기",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9868762603&itemId=29562697988&vendorItemId=96472002618&traceid=V0-153-7b6c22b2d16bc42c&requestid=20261228170207881166053641&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/gyxG12sQqDtRH-NZg80xWI8TOtt0QtzZ8H3S7RqiIawhXbfIKTRQsQyK92FBKNJ_LfuaJ2gsj6YFiZhOi7Sm5ck7etK9r6yZa32NKxDljAYln83o1yBm6CO-r0XZasluN24FBnmPcQ_XAWrnGlHdgWVieGSDUDk9-9U2Fw4zvZwrND_IpfFVkBmyGFuAmsIqe78H3r09UNu9GCxHWPm6i-hBYWBwKUesNqw1R3SVFo7b-drUh1aVrMA8wjrAcX_7jU2lBe0LBYv6XppE2ypG5VNOfl_ulCziXAU0hYSj_7lCX0Hn2OkgqccRdO49jYz74YzWbxz6HTI-UlZMHqL8LRJTz05PYVkA_quyI2JZTEnjS5yPHPqvuOx33EIsHN2u8xXA9btz2xKRwjYlF88WUKZSabXDbkRKDYw6C3nqWSYtmKHRhRMplDaBQDAtoNLcomxqXWdu7HA5rzdII2OcHyurccPVnvaJHWPBjbN9J1DoQsQpqsrggw8pE0Riq5pOmYAQW0Ybth-JR15bCk4Q3NRqp4r_g8PSemMfEVL2O_D3zLRZwgiO",
+   "price": 21600,
    "rocket": true
   },
   {
    "id": "cp-9775623079",
    "kind": "coupang",
    "title": "2027 시대에듀 임상심리사 2급 1차 필기합격 단기완성 한권으로 끝내기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9775623079&itemId=29263403324&vendorItemId=96185786965&traceid=V0-153-cfa9f0d6c67bb81c&requestid=20261227174606283315995240&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/5-xvzCGoy2ddzf0p58MJJvwZISqgxgtiOoGP50hfFI9u5_ey4XnLJmwXPBTGQRmq4hMRze8pdLZEnzEyCNmsWg99d1G8uPYUptHuYjNslTdiWi_f2_XJKBK0_Lrp0AMc3Vdgw2l4CUpmZ4s1o6WFu3zTjmJSO743EPRBvq75XFN5jnB-v7KfKQa1j3gcswz9Au0Tf1jkqd8R5TywIYPlDTx2Xkuzz4UqKh7IKPo2vkynIyrMz3JcIytRFqtC8mbpeEMeoMiQmCUVLpMuZYS2VtR7Hm48Hebnvf6VkLzbuai1v5KUNA1N8j4gJZ4P0ft9pxPAbGVFb_qd5KIKeB1jDfuUkESyje9-u8IKHaYuOUyB2Y618tDgMeLqAkSjejHkd3XJ3igRvvlHXDPn_zCSJtcnO5ikKU2grLdXc-aoacFRiws-idYe3z_HPr1t9ogweOH6X0ELqUKDUzcfeYxFjW3xFZVK_MCgp_a66bx_1MPr06r50Ac7oLV3irpElABHcBjTRBYmzAS6RZAUzySiJqqFvG2c7YmI4S3kpWegxP8LkbfgD4BnIA==",
-   "price": 34200.0,
-   "rocket": true
-  },
-  {
-   "id": "cp-9868762603",
-   "kind": "coupang",
-   "title": "2027 임상심리사 2급 1차 필기합격 핵심유형 100제 한권으로 끝내기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9868762603&itemId=29562697988&vendorItemId=96472002618&traceid=V0-153-7b6c22b2d16bc42c&requestid=20261227174606283315995240&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/0QFZAAxa2O9v_NwG0bkXO52sHW0FvutYi8WV8nz4-kU-aFJ06lbtfrxA4rE8cMottsIfBxA_3hXKmJVtCoHlUHAHhgtwhNJEsF5uVu3fmSFO0qcRlHr8F7YKdmBs61Co1AZZQ90y5FOEMp_F2WqWtuBqbEbAWPRIsP_lUeiOg4fx2hgQXGUIbUqyjIbL_ry7NiQ7MKPuEjyn8pn06yAzue8LRh9jK8qtcIyeNzzPag33-cezLlH5Jf8fmIM7hAbQd2ybbtlsBduQ7-TeF3jV6wVEpETJ8Z9DxYthGiN9nx7aLMYmVDb-6ps0UlSDthO7uNZeq9anCsPBoTpy_Gtl261mre9LdEC4nCkY9T-tE6iJXDTGNxGpFNQI6gf4KQ4V88nZqWcAuopjsazObD-GtpvAla9pmx_1Y2n5ElA2Sg19ZZvBcCSsK93CJv7BG1TvaGM9QYPre1DU77oJOEzACpsxMlVHY54j6-6mOVsyiMh-RNrUb7LqtUzOWGyJSLa6uBiVhWWlpJccG1MHTqnvvX4s7EbOhNTVO5wtvSRq7fIlv_odTI1I4A==",
-   "price": 21600.0,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=clinicalpsychologyapp&pageKey=9775623079&itemId=29263403324&vendorItemId=96185786965&traceid=V0-153-cfa9f0d6c67bb81c&requestid=20261228170207881166053641&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/CtrunaTMT5ddZSaICldZJSpogww9ataXq62ir-LQC_VKxfHJp5LY3-aDZ0lMaL1j6DYyLfEbjVWMubXTT3a3hOX5GS-kpZu-banH0yBKdQkEXSvVW0E7-u4Pp0oMaPxjnlp-jeDWpJghxln4uvYDuWgVXGwTRDG3cWDSZzhWa1ePD0OssCzPCxm43zYco5hzYePtHRxWfspeMjHSQOtateiMlksJSPKko1coc73wzK4cY4lMHerXIyZ0MShRlNAUkVzE2n7FSdSkb2ZPxpMha5qSI0mVVSztcmz5Asm0-J9nCx_zxTOuI70ccGgs5gjqMb95vGqzTwHmehbjqtDuzqLSLMNs6ulRqMu-EPYPyifniZsh_nCoFXs8kqGNbbRrfmLbG0S6gA_xma6p9pQsDdc0SVUAB1uQ7qO6s3dB1eM4kxpSUyiT1SfZ0L8gmwLESGwCGPsPSZAuu7LnhaOBJsJ4-tLVH4d4NjToS8WYnefwKIMPOGZWocVTbkSm1KPQyQlYqdfT22j4iQeKQuQJf_l5uHERsicJVp2iV-It_faf57thFNMU5A==",
+   "price": 34200,
    "rocket": true
   }
  ],
