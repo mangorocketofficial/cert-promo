@@ -1,32 +1,41 @@
 {
  "version": 1,
- "generated": "2026-12-27T08:46:01+00:00",
- "coupang_updated": "2026-12-27T08:46:01+00:00",
+ "generated": "2026-12-28T18:57:56+00:00",
+ "coupang_updated": "2026-12-28T18:57:56+00:00",
  "coupang": [
   {
-   "id": "cp-9856282207",
+   "id": "cp-9725761247",
    "kind": "coupang",
-   "title": "2027 환경기능사 필기 · 실기 8개년 기출문제집 무료특강, 박문각",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9856282207&itemId=29521164815&vendorItemId=93773126343&traceid=V0-153-fc28092f9b414655&clickBeacon=f1fe3c70-01d1-11f2-8590-04ae89aa43f3%7E3&requestid=20261227174602069016000192&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/1jTbYzvV1q88LEws1sxOL6TBv8_oeZtb727UbPXrg6eczs9iFKrTcr72Ro73qKBgTklCZbH8W7HrEMuJawSDEKM3qF9McFWi1GETvpak-A0ORCHIWYx7LmAmA-u-sKE-nM-QfZ0QwodLcAMlzG2gnUA8QjCSgqLc2gvWHXF4-GPPdbShilLq138gqu0weq9tatR3JcmKIRAwF7sjL7aK-gxxg9qtm2vgRiC-yYxLUiwWOoEMAtyvGuveRDBs33CEFnpIvjzAZaGA5gKPScYulVP8OWL2Lqzxe838bmCIrMIBMXtKfRZWdMUTWsAHtltju5GOSOI56CTbkVwHJ83O0R3tYL8yRMUJ5Qgx3i1QYG4l3SnLgwDViHOQZfBawIbEmJM5ecH7liVg1gA6J1ozrEhNRGvtX6wb1KjRK4tzMJpX1kGCAVlVxfXxpQS9cK1_xQjA2x7otQLS89E_gf1zCowTjUT86iYbH_-PI_oVlHN_AMyv0uP1jwfBzZhvvLUd9x7NSE_58QOXTfupz5mj",
-   "price": 25200,
+   "title": "2027 에듀윌 사회복지사 1급 핵심요약집+무료특강 CBT 모의고사 2회분 교재내 수록, 핵심요약집",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9725761247&itemId=29104453247&vendorItemId=96376134763&traceid=V0-153-7e99e12c3b691416&clickBeacon=984a4f00-02f0-11f2-bbe3-f176b7450181%7E3&requestid=20261229035757171274226777&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/cv4JSF3IS4I_uFWgctQzhuUGtjyy1ruSJgUdO4wPiyeySgeQW5Nx_tcQ9VG7DyhyVWTOBh1C4T-1oh2lQOFCNtuh9kBqcSj1Vq_WGrAp_zpwAxk00um9U9mPS2xscjCDINpo9VXQIdKwrlceBG_HOloZ0Li4Hwu30_JIpsWTp_jRY2z3czNxK4SLTYU-7otBTKjth5oNiZYvFr9WgOwfThaW2Y2E1tjCuXFpuCxnnKouXObtXoWtpbMkEK9Y-60Asv9ioERqVWWQuaO6UVpcTDuf5xWBUT3xJt5I3e3Ps_wUoeFeqVLVaEBxYTJ-uOimfjNEFVwUWaX1QkoovDrZADmhZbFfEhQ7ZEoQTkEyiz8BbZRxGdJx20xrfPrJq6k_5lyiKhvl3977206XLFTU96TxzSIQgFXTUG9pafyS45tZNyWrRazVA3_XnlfXJb9iE976-iAgg_z5DrM_iRfQ4TeLGG_3wxiyt0IGVwkIzUFd2YxtS59LZjaVGnYoE8pl6pF1j3rnDks3eBl-Rmdz0hnZyzg7PmHSwYJKm37h1g==",
+   "price": 26100,
    "rocket": true
   },
   {
-   "id": "cp-9846431889",
+   "id": "cp-9544709988",
    "kind": "coupang",
-   "title": "2027 고시넷 공기업 사무직 통합전공 핵심이론 + 문제풀이 (경영학/경제학/법학/행정학)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9846431889&itemId=29494548421&vendorItemId=96463589586&traceid=V0-153-5ca1ea819c1d3885&clickBeacon=f1fe3c70-01d1-11f2-a015-1848c4434f66%7E3&requestid=20261227174602069016000192&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/p21tdPlPyVm83z-tp1lNp1oJiIXBLVhMdgnp6ik_KIPgFpsON_rWgJvAC_3wIUBt7F2Uursm6yrttPyEzRYmvySLWnSfMgzlH3r6CXxEtSrcFW3DkqD-0MFRsNDBb9Tog-aEwDWTXXqMA8TN5Ryo51B5sq7PYDUcpbYnjFBzFWYhKx9tdfjG1f-qChjR7vCFS9JP4TuNaO3xDJeeNsCmmxXrB-2tE8SxDpeccvNeIgG1axYjknjOa4R89D3gp5tAtp7N2zOZMr2RC6wMVqJCt4MIBJ-7ZSEbycU3A24Pf94ZpsDlsR_hUGjFBuP5bBnbo0u5I-XP2iQCyKqtCM1Ze59vUKKDFS5M41S8NGrhJPxO9xlIU0y0xLuhEE55RueXK4h3myqzNoic5hxu4OalzD-jIPaZ8Pxy7NxpzDdd6l24lhoB1_48gXj5zSawteHeRl2bRxD6JQbokQU6F1geJfwtUFRXKiu9wb7KUBfGSuhk0Mki56PhZ_7Hl2JiQPSU9CucDl5-nR_QIYAzZ3ucMPspAFkG0zdJJJvsyYmT5Zc=",
-   "price": 28800,
-   "rocket": false
+   "title": "2027 에듀윌 사회복지사 1급 핵심요약집+무료특강, 에듀윌",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9544709988&itemId=28474376956&vendorItemId=95415442212&traceid=V0-153-46483cbc24998e26&clickBeacon=984a4f00-02f0-11f2-96f0-f2ae036dee94%7E3&requestid=20261229035757171274226777&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/6_L_e4vvNoqNw0v96-M9QM0cDGMMF2Lxewm89d4XrUXv1wEvxaG5a6_itUxi5clBC1PfjoHZvX69celV-IrHy0zTAcnJbV59WFdw3Sr71jXXJsEjRMIclU-ctoWFbstiCFNuahyuke1uI03eM6Brs7w-rbbTIyzHuF0bpVC-Mc9FI13Gk8rZXV5jaeQ17jruDCkjuNFOeNq7A5TGH2__aEEGfqcq6J9EBWnIlxd_8gt_D28vIz8IHpslB2x9wbTUfc4wa0GQzij7GCcsXzb8cWYv8ZxmlL6xzg6owFXlMyVOWldHtv3M1sLp7FZqjBmnvUr5xRXSWIh5HvDuWGRCqfFoIVNn68MPDyClRr1HuEYsf2W5m5Fy7N0mw5Wm_grYdYdfYNyvjOQTGRY5ALsXQ2HIxJhw8mQIRSo-c80QN3QgPn3Vfw0cT-g7KPM8YU2m3GzqeSFHQSuUjyhvGK1hI1tcnkTuKUu5p9y9VmykcG4DkeHNR8eYWmKRrH2juIJNzrjrcQexy04Z5Bt2FUTC",
+   "price": 26100,
+   "rocket": true
+  },
+  {
+   "id": "cp-9461485111",
+   "kind": "coupang",
+   "title": "에듀윌 2027 사회복지사 1급 단원별 회차별 기출문제집(7개년) + 과락탈출 키워드 + 무료특강 + 모의고사, 에듀윌",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9461485111&itemId=28153990098&vendorItemId=95109257532&traceid=V0-153-9736088d2b5ff871&clickBeacon=984a4f00-02f0-11f2-bdc9-b4a5967af4d0%7E3&requestid=20261229035757171274226777&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/hA1vjli3eFU8Cm9BhB8XXXHN1OiFA_kZk7Jf-SytYds9T86vy5QTIajhybSGE6vVcxhgaqCCL-rvIiE9AltaDAXVtBZSLP-uFYtsa04Bct5a6fKjInHwBdgbFAIP2qmQxnSOdBjRUA7Wuisqgis6dFc7q39lqO3eRjNbzt9M0XEOJO_4TeTBz4Lx8-BIs86bOh5vC9USek3OzWHOGqEpzt7trtnGBKf0KBLSYeebYoU_r1ALa65i56wuzH_zlihG8wAl9iX7yjYliWgSe-rRLPDX5Vu9HLTDUHUfLX0pv_0c77Qg38ZAaPkjjBL6IC8EQC6iHNoM9ezrTOLrp30o7C8qrbivAMrWUokVZuM0Er9QaU_dw_3rA8rdFutnpn7tX8vWSCBSiWTvY9PmdnOrny5iNZ0ZN1tCTYJwACiRbdqz158WDZctQols3m2spCBpwQDWU_gPfyUBtRhLCEdYTXdNEgvb-TJ3TMQcwGOgngvKXalqw4xuhqi9iS6ZfXjUWhFtAN9-5WpDSW-xFoqq3A==",
+   "price": 26100,
+   "rocket": true
   },
   {
    "id": "cp-1776146982",
    "kind": "coupang",
    "title": "시대고시기획 사회복지사1급 핵심특강 최종모의고사",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=1776146982&itemId=3024401768&vendorItemId=71012533638&traceid=V0-153-9d286016bbb23f41&requestid=20261227174602069016000192&token=31850C%7CMIXED&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/DlO6Un1tTsxkHqlzDgmrzg7Fw8fHES3fpqm4u-YHGHbdXfV1Ctc1WtxQ9K0vgRKYDW8MlG-cB1DNcYBX34bOgiKn3Zk2rtdWrxoilPGVhxN60V3gerX-pccSF0qubvTG-l4vkhaWcCtyUEFOI7aBc6R_ylHFIqp5DbIYCgB7wwNhsLQAeGVETyFMxm8l6wMzERakz1hJ-SLVC_GY3WWNf7_fhoeCcW-7v50m3I1kXu0Bob3JoHcS9N7_FppnBSA6iPVLX3zHIr8HlLnBUZZKTDZvmGbbFSzxISy6OQsERndjWfyS-BzyjO3ElH2Ru1_f6jK-V2quKgUYQbQFhjjVFVtkywt-V8jPYdrSgs_udL-g1TCeXyXv3heamgM-I4CBIY4pkQnKJ05UJui2wyEqFkQ9rSLB4N4QAzumSC-tlbux1-ZIGKRqLOGWNXQQJNAk4s92UNrbRGuHqTm9_8UIBizaGLz7G01ixjwNFmS0euO760t3wU3KnqUY4_jzJzij4FzOjB4zxwqOityCWmUue7zVPRk8yDeZpfbsFbbtTaLeUWZLRmITopPYOg==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=1776146982&itemId=3024401768&vendorItemId=71012533638&traceid=V0-153-9d286016bbb23f41&requestid=20261229035757171274226777&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/1cRZL1NGYsS1pFQh1d7RoXat6H2tOtRrMlhc_422mPrLlUi2rBNbMUA06ulEHu8GtxMUCSAvL6oRxR9MYTlnlRW1ndHBtpIRqQUb7u-lRVmFCz82PdEOqEwrMB8Vzi8ybTA6AvG8Hi3VGQ2L0aOtv5UpMNCb9pSckof-mbkoOk7bIFhAB46zyv8yHRs9GZ53VGAFrKG-zhDGe6iqfcb5c8sepLCq8i9tIu5Acfm99CVSusKVPpOqU8XAFl5YeJbQnfkB4IzMzYsLSi77RTgYvaOR2AjlDM72F5bBm_FjQRQ0xyL631R3xwIjzGd9QF_1n9eHq6Y18VOekxJ6MTBqOe1A51oiKT5BLrSpEs27rMLdj99M6Su6tDBDLp1Ph1dZBsxCC9d8vvqxVhYBxpDerfHDZBYqFvww-QPzQg6WYR_IGTr9BMS_racNLoMbGarFjpluwNzz_MZvvTChTzukiviViE987Fxlb_IZ6P4K_s8WLSI8kcZDxNs-gJChBFvhzyAfy5jUDf07MZMAP3Krlf7lqewWGqdgVETfX7tF1M7qzT3XFGbQi_zRphE=",
    "price": 21600.0,
    "rocket": false
   },
@@ -34,27 +43,18 @@
    "id": "cp-8728331574",
    "kind": "coupang",
    "title": "메인에듀 2026 사회복지사 1급 기본서핵심이론서 4세트시험",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=8728331574&itemId=25358863328&vendorItemId=82228724523&traceid=V0-153-993cf45bff6b966e&requestid=20261227174602069016000192&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/O-lkMkg65Z8oqbhlO8aWEZyRdYZd1SqXVSAnGK_Frz09Ptqv0LdI0IoKbF4N8j_CEomhCItvf7oF2SYN2pf55LnBwwXWhNN3yiRPJOzNgB5f2oM7X03zEEzqaYXTTctEuD6leu86UMRlLbnr0df3KAbLYf8NFTRnzOLFNO5IfJLvloUlkfkej9rJ3WKnr_F3uB1_OvjRDdxvi5Hi4u6P9Cveywd5oMlv1OYa-h3CK7IXD32ukPPvsiRwVUC-nLFzRcfPG-tbJ_Hg1A5iDFG33TSMePi134j1Ru7DjaQQlr6uVFVXUpYBrjamKjGyBbA_yBScSq_Pzy75pkv7-lXSNBjErsZ5nUQHgjsKeesS7w6-9JYcyeJV3cM4OLhjB9mVV2n4W1LhwPDKSgmIxvlhL6N3gzbb4-GBQQhvQ1qPWuA-fTtbyvBi_EiwOJabKdQmN_o1_iVtY5V4-flbtjHF_Oo9X3xtqGXMhqEwk5bQ78PvYgfT1_K-3jWYBTUgRFXUA5KyssE_LUx_1NirJ9uNP4JT0fGwk1OejDzvbXfcIitX9O8-CCF-LMhV",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=8728331574&itemId=25358863328&vendorItemId=82228724523&traceid=V0-153-993cf45bff6b966e&requestid=20261229035757171274226777&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/f5FkhLHNF0d0CAP9f9HWT1U-1Yl-Kvr3G-s5coUZn36qsi9x18avj3GMt3-mpAip_KWo9r0lOQBRqmW0LIcpJPAnAuxbQ6ZGsRqDl3EAfgbHpWp3YVY2ZHL7X6K-eRdz4JJRXEMbm6Dq37KnXkh_J4T03PhUoKgscdooiZjfD3t28uKW1UFJV9R9rUsRm3rpsW5WADFVmW4eNAX9kdV1k7AMKEZ3AGmjU4mTS18E2JxI6vimmJ9SeVJFErcB2hlODh1rNLIqgKnPZKS5_B8htKhbcOGs5bjzUMTYPc8PFm_ZoBgdj0osDBAI8hd3usuNEAe2BDuFpa9aaUzxLIVG_DluZ9uMrBQG3L4qSRk37ARbXiQ02qvsL8eCaIzZ6BSqVt3a9w8DYk70sGHjfyJaWQbl8xgfGnHe1is94IqQh5I8eY0WLHMmWjU53fpRGAJpZtRVN1_GJ15J3hVsRu0KaSYSiZVNYXWCvLMaUA1PGf1fgS0grU0L3k90Ba1xYhotmvyZxR-D96U2-RN2duPLVBGOI8_-koyPolqjdfVj-GkQPAec6yAhuVOr3w==",
    "price": 101700.0,
    "rocket": false
   },
   {
-   "id": "cp-9883985406",
+   "id": "cp-8725431634",
    "kind": "coupang",
-   "title": "사회복지사 1급 기출문제집 문제은행 필기 pdf",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9883985406&itemId=29613478076&vendorItemId=96515876851&traceid=V0-153-01878c24ab000791&requestid=20261227174602069016000192&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/RxVVMtA15Tu3JV9hR01Fi62_zL9VSAfKO1BweEZsAuUSlBkdvm_uWVn8GZW8jvS0dprUb3YuseIPybfhK9vd1c8f-sYhZqLi4N62yp_JPuDOy2x6G54FE3b4_wMxcT4AXHUavO2opAD0WHkLJYpr-bDpi6bi07EBRKZYtLxF4A2OQ7Ohyl1OW9NWgAeR_ggeEntjSkbHrQWYo0qDoK3zVbihyd4PpREYgQqyQakW7gs8DACppBu7B2TwinqfeXTNjmKF0ZZJvvONimiZZ0jk20tsyrYBFRVLBNkJx9_1TmSvrv0A3Zs1eOJG7YEuDJgb6OP3-pZSrZu1QPMvlRWTOHhtTKps--6cNW1q6OrHdemAx3F84pExOFn4yK4fO3pOzZHlciabdhke1TnSwFwDxsqP9hY_oUyTb5g-IomBYFSK5xilSTtm7E18MeJD7A2LdlCIWLS5DeMYqKhZJQE9i89gBKlzFaaCnBCIfhE78Ky0TV4vEcIVkP-mLBgypnNyUyRuKQrDAODUiPkXIMqtKdA6sif1PdFVLdWWmKNqU3XYEJr7sCQ0XQPY0PY=",
-   "price": 12800,
-   "rocket": false
-  },
-  {
-   "id": "cp-9883985406",
-   "kind": "coupang",
-   "title": "사회복지사 1급 기출문제집 문제은행 필기 pdf",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=9883985406&itemId=29613478078&vendorItemId=96515876852&traceid=V0-153-01878c24ab000791&requestid=20261227174602069016000192&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/5e-oyit4VXOG3iaq5QbXHcrTe483mOlZH51yzbtqoepXgtZOkapABfunbKJauya9-hTju1OhOn_46PS2V6DxfxeuHBQNskYDHaNkzVP9uC0NYiOIgdKl2o1VKSUXVHO-YZljU_6KUtPQxzgb6FWOlVlONJDd29C9PaW2HBXQHzMzXic0wzyU7aTHAEFooRIMKhT_eQ0NUnYYbVvily0JghP5ZkbqaTf9tSa-AkVMHsP0vGqo4L0anPOGKxsgA-XIKnpet41jxqKaIc_iiSmJuvfiTmGu2hgnvf0z8kzbynN_mryYc-0nMg2ijjH-s-C1KcjrpHRzAD1NtiPRTnFE9ybirwvW2UKc-PuNfseOMdqio736CbzQJy_a9jKdu6LeURIHU4t0VFA-m7tQqAOJ63lkS-C8jzrK2uJUh46iXkbiDOqaFgNXcyx5ppldeBpi7TOXsDhRBz9XnhN8mD4mk6ITDqAwU7j1aiv56jLcLlJcKd_h-BdulbFbh2kNjDmT_Bx4Z3mDtQsUZD8x8lbkt45rt6Uy6iN48vow45mIrW8GIFF4LkfUY9XK",
-   "price": 5900,
+   "title": "메인에듀 2026 사회복지사1급 기본 3교시 사회복지정책론",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=sabokapp&pageKey=8725431634&itemId=25347725950&vendorItemId=90865984996&traceid=V0-153-04baa57fae7f4703&requestid=20261229035757171274226777&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/HfJz9ITBzhVjJZzTHeGpq3_wX9N_dkk1eNOWjcqdtq1tZX8INRP0VbheoxDCbaN1u-rAJO0bD1PPNasSe9Fesg_5jOuw-aXUVCU7dbcFee_86CKBB5HiBxD0NjijXVMx4xpJH50m08chFYaBPGxPyfWYmqL8f4ETg3JE00dlXB_H-eg3pUVZHA6MYqjAbF4yyPuPtajfkrWOB0cKs5brEj5wzXv_OnOh-rwlsvXdoXLOYyjbqqBa-NvQfKKdwgymIFlPlFF9TLPJyrrVOLA2hSaj-5TfiLUx6HjaH8a4FfwcN2s0I_JQxZgyQdrXF9R8mnr4V8BaD4O8CT6oA_x_Ae-KSiM6DKp7gR3TpxgwylWP0OsbfeZe0xibvNA1vqKZatveLT8517Z4qO3V_BIV1T4jaOit99MMAFg8ZPLcCxgDdCU1LsmRmQKo2v5z-dfaxp1n6RpUdxRwpzY3OHeGbLJJXbzeASYCoDk96rgcwi23XX4SxVrGEhNWj90IwyDutgRFP-5F-wZtONPDCKiIaDJEMJs_S0JruVE3QpEBx6-kPoS-lLZ5EGGBMVE=",
+   "price": 24300.0,
    "rocket": false
   }
  ],
