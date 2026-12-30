@@ -1,32 +1,50 @@
 {
  "version": 1,
- "generated": "2026-12-28T08:02:03+00:00",
- "coupang_updated": "2026-12-28T08:02:03+00:00",
+ "generated": "2026-12-30T00:34:26+00:00",
+ "coupang_updated": "2026-12-30T00:34:26+00:00",
  "coupang": [
   {
    "id": "cp-9736192051",
    "kind": "coupang",
    "title": "2027 에듀윌 용접기능사 3종 동시대비 필기·실기 한권끝장+무료특강, 에듀윌",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=9736192051&itemId=29240474457&vendorItemId=96084892348&traceid=V0-153-8a719a20a784a780&clickBeacon=f8b3e060-0294-11f2-8641-43e781e37a8e%7E3&requestid=20261228170205237252749655&token=31850C%7CMIXED&pt=1&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/lBJiCgJUHYK7A115lNu2kSyZumM03usKUruzHBdlR43-8CG6pw_X-jR5Cvuh4ZrLTAYbH6zyrrqNQr58FZbMtf-HOnFa61CzvkFBan5ItQ9e-qKoc4pHfe4cSiPU2Lh1K9PdffGa6stOGvhcFZ8hhvp_aZ5Kq9tvndTTEWILYJbhiKB3SZT2xq0paCGm2r4NJ7-sbu8HEWpXhXzzxP06CBmEuRrVAlUi7r9ovmqIch35LTcNG77SGQsnvNWM9D7xdtgbHNWbUH0waTmzRhRDTlX7PvDWmJ4gf3n92eY-s0qJtYR83GaWRblPO0FNOhvaxjK7Z9KogrZ59nWfl-hgCWCbVOcAukIYueuOB8QyW7HyReBNfQALMVu2I5VJWKklamVKo5MdOgZIWJ1Fqkret03PqtMK9qLCcV30c8BkMzCQuWwqzA8LdXT1bkpOFx5qSaPq5qKE4VSfvJjcbT6NDfy2sGuE-StDNNrl2B4XI8ZPsv8OuA4f0DhQ7DWiLC_j9AjaCW_d9gd5qt2-wngPGi0M43Yt7YojgsvHACfJaqySVJM=",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=9736192051&itemId=29240474457&vendorItemId=96084892348&traceid=V0-153-8a719a20a784a780&clickBeacon=c5e74230-03e8-11f2-8ea8-f86307128056%7E3&requestid=20261230093428886154538534&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/6PxqxU66Jl4gy3F86MUtslQrTYHGdModAN8v2NwpLQRZNuPia7nj_e-8xAfnBSxkhUJGIGKSTYqSlxKo3gafSORSSYRBoTrGU5uqS_5Kvy1AO7Fv4c8jj1FExu1bVm5mgJJwZPLGyMYs7v6Xx7iPvE-MWlO-DRLIzVyLpjgfJUAb5ak5fc5d-BYcTHwQfVgOQFVDziEUveKcvQeyXvVAWD-nN6Ty8Mta0JG8eY-j8-fv6xuRbovi73A565NKhLp8iHvJlmWpbYLTcY3b-UPyhb_KdoL85QE3TfMkB9CGuq8tQtfO7PLwdxib2ezyctw5oQ7HE88azMhG5LKCh7diLOMLw2XuwchdbuB_y3Q_XeWV4d01kfgw4xNV_M3h-O-UqvizO1nmqdA40OmOMGJJYf7CtkC33E2T1e00fOhMjnWA1rPlq_5f1oJQXi2v1NXwIcdDGI-8DSIfU2RrNgdxGRPzOqDJAf0OBPHtwmhQU5Kmmd-klLeZgyV3J-BIeNUfPKrBHZzcX27LNuyuM2SMpi3J5Zo0b8Fp8R8AsNyqhSM3",
    "price": 21600,
    "rocket": true
+  },
+  {
+   "id": "cp-9187376562",
+   "kind": "coupang",
+   "title": "단기완성 이산화탄소가스아크용접기능사 필기, 세진북스",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=9187376562&itemId=27104567324&vendorItemId=91432206850&traceid=V0-153-709c07ff40eac700&clickBeacon=c5e74230-03e8-11f2-9930-d04ad8ee9b9e%7E3&requestid=20261230093428886154538534&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/_d8ScqANDlUw8ygK_Ywby0B7Wik1RKTLD-fjripV_knwE6gvPdXNV74KF9Xxm0l942pfH31GIW2VbrpcNm01bX1VPSsT71IhvN3fBZZZG-iCcwJEL6PB111-TnQZz35V-c7LdxIvhuYDABJov0AfoISyEMAJ1b8NfZ6gkvXmvRtxjSOGCXfnAzo-RbgzN_CEPtQpb_-SPGA3o1wLtP4c0kXSBQ0PB2gS0O_-SzgPoRvdN-ij79lZy0Ghyeqf7PFbxfvsfxS9b8KyMMRUAiSdEAOxxOcAS73UuIEyBvm0RWSEr94MeiJqRBSsWURtOPKoAw79wQR5K37DRqHafIt-9MwN4z54UkGn-MP7DNnpnVx4Xa3KjBtxM7-8Pukd06wdpuJXbGY98rtK84EjNm9FS5oc-rSHKykKQxyfgkAUMYALCo3FNEw6sfB6rxnDaCDULKwteHKb-rrKnzyIJxgWCcYBjIqBvG4NYIInh2oJ8C8KD4umBt5O1IjnBlB9IOx0O53FxpHslJlyABOl3b21gSjCoBfF4QawFZ_0GN_LeoTUzPE=",
+   "price": 22500,
+   "rocket": false
   },
   {
    "id": "cp-2354608216",
    "kind": "coupang",
    "title": "2021 기발한 용접·특수용접기능사 필기 CBT 예상문제, 크라운출판사",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=2354608216&itemId=4085148360&vendorItemId=71935645313&traceid=V0-153-ca1bd16167bf1113&clickBeacon=f8b3e060-0294-11f2-ae9d-2936eb2156b9%7E3&requestid=20261228170205237252749655&token=31850C%7CMIXED&pt=1&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/cViHZdL2CUgVWX7IccsugCjta7nz4mdSMj4fwMq18J1aG2fqqfK9U_uocdINtf0YZGBy2LPwYEVmKO-OCctQxbMDEjy-tkp1jeU5xn45tvW8NPxee1OM2gcvGbPEHiNRyh7mWbIXcF7AlPMd-AUJZeorNJaI5krnsj8iZ90x1i0wp9YLZl9Rmq4QtfYNRIlvVTjw8RAx1kACgyoQzKEpG1yMPuzbYJ59RaFNh2Q2bg6KqkO_uXctykWYn5gqPhgDS5oR7SCykfodxCxNSMQLPYXskjY15MgIvssn7eDPHBHc4Nt9ndPv_0AvjQedDLnyjJwqWclNXj5acMY_2RZBEI6qUNfp3SVCuk077m2n8D02HHY472eVfRmBhyBn8zUhr1PvC45fDCZXknqdZj3nvo0i6nux56Q0SRF4KXc80FhLjPThbfN5RjVW74Kjha91LcTTC6ItCPM14A3IN5drwDKXCigmW0f1okNXSacHFqonTiQfALV_rV9kgYvDiMZSZkDkvEaot0EtvaDHBqWQL1wbWEp-UZP4ZzfV0qynkMDW",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=2354608216&itemId=4085148360&vendorItemId=71935645313&traceid=V0-153-ca1bd16167bf1113&clickBeacon=c5e74230-03e8-11f2-b065-894af7ce58bf%7E3&requestid=20261230093428886154538534&token=31850C%7CMIXED&pt=1&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/2FR1ChYr4e0Ysh9U2HesUhrXqcegZSC11YrOJ48wl1dWOYkpPk0LikiDbRrQQGfA_-VROa59xNn-vgnYeA6-E1HSV8N9sBxFyWPE1Zk0Srf4sId4H1_J-LGy1hm_jZdur9fvbKxEIUHY1OTVK4HOksEKOeG8sWWQAF7KJzhvroM0kDvHCjM7xfK8Os2u6TmsxchEbe5UolUGF_5mVeXf9EFO1TBns2oLzUzSmTiFD_nEEuKY3_LlQVC2eBAZHIG99YC59Ef7fmtcHyCc4hZq6j0t8-Y12o5HMGE1VZsA_MyApsPPFQCfzIQYDtp7zqEgA8v4ILwwwhc5J5EzZLiimqkkQZu7XfpYMvWxZgb2eajZ585k8nSrtmQcCB41bJCidFc4IwGhcduapYI7kGjVxroI-ioADrPhlWLvhb2mcIPE5MilmzbJSckX2TzeukLkaidITzyrDxSwdFCi6AjihT1lC8cjm9BFSPmrR-s0N0VwJ809EpyLl37XkeN4QusLF9a-vgRH_pkeSpuRlBnbqo7rMPluwsomejEqYCBCDimW7D8=",
    "price": 19800,
+   "rocket": false
+  },
+  {
+   "id": "cp-8814596116",
+   "kind": "coupang",
+   "title": "2026 피복아크용접기능사 필기 한권끝장+무료특강:가스텅스텐아크용접기능사",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=8814596116&itemId=25682025614&vendorItemId=95671344661&traceid=V0-153-c5138304d5ecf58c&requestid=20261230093428886154538534&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/8hNg9FosoLPKCS1W8gepLmF-dfuDt5jioDSfO6Hs9hd6a5LiPRuV9PNNT0NFpQA3odRs9--h-vbHOexeTvkMU_TXpJGNif8h7a37uKXIqGyKOWOJAhQ7RLO59MXGLR-JH_5sJBwvdZyHFH2JGqEV1B6wqJgFkeF0Gac5qeAfITUXrL01QT5J2jPio6ibGB_Oj0G-MM1-otQCVsBIoLJEVD7_v9wuXN2XAgXvGwntV5pHabJD8wRK3hIgUuzSrHxOHwdwQi6XeQro_WMzVNfU0hcpkTauNDB9DoZkFO_3i9pkIk4XtUjWurgdTKzvPUcA9Z1vPiOJoutGkrmCc1aXJYCGT4s8h-xNTAK7uiMTMua9NLbYyy08gbXIGYiFoK26Vta6K8ULKnKj7rF0eaPT-6lY8WszoNsuNdofw4ZwpkjlMWVl0RS_ifgcAS_eF3lO7L-F4_ouImKWPcqxBIypbQa0hsbmvrA35u9MauWOnrJZ1sHU_7U8ukoTKSynXtXqbsY2Wsy-pRBcrQ9mfdsQwMi-OC5ErnLDWMCd3r06NHoCIlNKvfm8u1IEhPpD",
+   "price": 20700,
    "rocket": false
   },
   {
    "id": "cp-9230953738",
    "kind": "coupang",
    "title": "2026 Win-Q 피복아크용접기능사 필기 단기합격(가스텅스텐아크용접 / 이산화탄소가스아크용접기능사 포함) 개정판",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=9230953738&itemId=27286730292&vendorItemId=94200955263&traceid=V0-153-dc344814e7f3b85b&requestid=20261228170205237252749655&token=31850C%7CMIXED&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/KdEsgw-r8chqbr0xKWMA2_4Y3CllrtHgXGBIUnSx6tVLum1_xOC7vLbJFvKSiRa9jTuc0iDQ5Kcf3H42W2N8aJyk01kgGSdTFdQ_v-QrzHjDgOB3_yM79RKmQRtWw2lgrc_yE0-sVjYuY_r_F-kdt_U7nqOo25gy91LmhNMNYgnK-pritB1_C5pU6U2Yzlt9kI1bD6b5Uxk_rUXFa0MUlIc-9eBL1gxINQuVq2k4nDhEJ9CG9U2w2vx6jgFqlHMeLr9pk76AsCUqGzy6JgT30mU08H_Waw1bfQbrV7xAmeI4hbHqZJ00W3WGEknOMYPkhg6Y0dJw3JwIeuNRsb4-qTYC23dRsnKQPhvbSQW5tPd_hcMs11Q4ew6GYiefyzZUpetW1xdw9vdnH4tM0yuKIvSmAfVvWVuDjT8CX_OLo6PW5cvyNTq1cXAvQpnqN4VzuFuYNm7tXPxAF4BjrUmj32YQv6B5zpsdaJCEc64xA-FURWHt0R8VAC59of_2vv5YiMWVpFoQIasl2y4sYT-wRQLeAyarrTSV1zDZ6g==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=9230953738&itemId=27286730292&vendorItemId=94200955263&traceid=V0-153-dc344814e7f3b85b&requestid=20261230093428886154538534&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/sEMh_aTGhj8_ObHFsJE8szHlpx_sLa01bWSwXUVAbQvlhbCO1ehwD0zFDOK3WziVNPjsGgOwvvuesORoO2zpWcmGh2n5jmCjKYoeUIkexehtOphD2YOV4E9g3EXMLrAEg5TwsA04lgVkGXdjhCVEYIa-67FaQT0j8vJImcb0LCm8U2UcstXTxMKlvOFRuIZz4YJLlMnSuTgzHERawEmNm6gHgKVHmT82WgMsfa2WCfjUEPurnxgHDT4nSW8ntRoQ8v-ogTvTto8QG1oN9q8A0jDQ2nsZoCpsvf3G9UHfioLsVf9X9XcmG3vS65kjTrktENnVqX0e3XNUaQOTZhh3gAVaK1J3rqbh1W5V_z9bl4GjiPZ2Ott__xOYthQ5szRU3z1ovBQcNdaRnV3H6RksH9GLHOzgPS8ckWJ_g6koAfzaZOk7gb81e66jDWA0jrKNiAO9jJMqvOm4guCgYVxK3gVE7EgPLu35iRxMjO992gEBXqjRAPtBoPFJcKc9JVXRKZNQW0TzM035cciY1rHRoo5Nr9ucSPA-jouVFA==",
    "price": 20700,
    "rocket": true
   },
@@ -34,27 +52,9 @@
    "id": "cp-9774106483",
    "kind": "coupang",
    "title": "2027 시대에듀 Win-Q 피복아크용접기능사 필기 단기합격(가스텅스텐아크용접/이산화탄소가스아크용접기능사 포함) 개정판",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=9774106483&itemId=29258405394&vendorItemId=96185786959&traceid=V0-153-25925a51cfdc4a82&requestid=20261228170205237252749655&token=31850C%7CMIXED&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/xwTCcMRdzcWSAT67x10ooLei4cQeYa-DUBW47vYpeyz5uzYbxJyXAmsF-2dl2E6lDbYQTZ1CphJubBV3R0TbLjINP_Ln28c8fU7Kv1yERd-FbLsFxRvPOANGss7ybmd6gsQ85_XS6WP1f-dLNxEHddpFO89ywIYyn5DxDzznP_Hid62xHiRxvhjFskzgZYm0Q87bJ08BoOJ5kpe6tGLCZBWQCQVeizKI6eA5ephZvgho_i30vs6BT5iCzk2YLbMQV_fIDMyIlExSOIk29Zl-xARYIZfeOYMQdKE-sW1UYCV1n_1faeBsTaS0awFE4KIzw8zIXHJlIgBsCoRBM3t7yU23ivAv73UoY-jzaZJQBMjIl0i0xMcVVvcNl3RPyUidsKI3UPLLRdQnA0bbp_lcQKU1pHB6sNS9HGWm-QdRDf1EHGxAM6SDB-eF5FC3kirVBIZDcAY91u0zX4PlROPTxlb09UxycAOk2T5Dji6r5Y0G9Krn2cHjKFJbYdl9Nbfo7Ku9SoetmTmD0bFU8H1FeTOs4fo9K4RchoKWSQ==",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=9774106483&itemId=29258405394&vendorItemId=96185786959&traceid=V0-153-25925a51cfdc4a82&requestid=20261230093428886154538534&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/50woLGtTDhS83w8f5wE4Buv1cF9wHsHupN2tRUKpqdh5urNRFpWDdfsypcDtGPzxN2eRMIK_RT9Z3LGWk8IuNLtL0MQVjwEWRLfW3_344k5nWQVYXlxqBQ65u-ITKprwZDRvK_wEfdy1omajcjrsXGQLPfuV9F54M57csM4St3I3mRKan8XOg7rvo1v6cn0s8K7UEZxg-qljUDSZURYQJmMEiwnHetVaVzFwaX_IPXEcTJ18Ir9oXB0WoaXTTp8aRnKUFD7Z5SgEQQGEA0IzSJwdHOii0xPOUEgCODzGMgKkDTWUqQ8YP4w1au5KaM3uudnt3OjURL7NeX_Wze85hLbP5xEwVzr6LE-HHQ48TWlXti0iV3WqinOCDLurVsUCUqk67wdb6DRBFmP521uySdA5UpyyqHBf0al4QiB0LSGEHCM5FUeeU5-DOzJao4UVpaa0BI85Sdj9yTm-lU-dqJ2VCTeLqZA5SEbZgsJjP5eTBTJx4KyigUaC61Cxxe0ZJUfq5pJVR8nFHPwxo0NNexj_-8n1GW84Dr9qfo8=",
    "price": 21600,
-   "rocket": true
-  },
-  {
-   "id": "cp-9349891813",
-   "kind": "coupang",
-   "title": "2026 피복아크용접 기능사 필기 8개년 기출문제집 무료특강",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=9349891813&itemId=27737037166&vendorItemId=94731287149&traceid=V0-153-d33a8c873b63b0fa&requestid=20261228170205237252749655&token=31850C%7CMIXED&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/UqWM_MTpkzw7ns4OUgPl_Fa1c4hbLJMSpt9sTK4NgFKgQKKp66hSMMTYdwhI_rYBXOfQt0nUXziFzApOJE6rDWT4ZZpDNIS-CWvPff7TOLoCZ0gzGuhN2TBwD9DD_h6v7sPc5Dr7pTC_1ZOXKVnBqM5bWZjDHSuAqnXFALgo955Llq4ePkofpaygaePq9QMU0lFt9YKDYn1O3rKA-D736kLHPvgXsqijAMZQQx5Eh5R5hsnQtVv-sQuophj1EEpl5pesGdpkqu8ci5idFU0Qv-wMWQJTjLt6YlhN2j0-O2e9IssP246-pxwywkkcjGRp24cwPBP6vhPq8-MJiBWN_1sj-MulEZteuRP6n8NGnK-86pP4xJuppfuO798_s4yE4qW-mODNguRFrxYnJrCW6btHxWnQAgfyBug8a28fFyD_BZilFJB6T7z6cbttjnFTJzz1rajQ46tYPKCczUPMGUAKVG4J3g_qj4H2g9yql_IZF97eZPlJw3RocZ2v-6xAtAN0tQAVGGOGPSJgYRq4ibVprm-7OM3_vxsJMQ==",
-   "price": 20700,
-   "rocket": true
-  },
-  {
-   "id": "cp-7446904515",
-   "kind": "coupang",
-   "title": "용접기능사 필기 2200제",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=weldingapp&pageKey=7446904515&itemId=19378024074&vendorItemId=86490650891&traceid=V0-153-cb19253928d98fd7&requestid=20261228170205237252749655&token=31850C%7CMIXED&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/EDHfxGlr6kvoJX-CEHGDmASpqIsw_LWnzHOKytk1MuXN6HqQAYOey4bjzckBOj5YiJZnVKDCIzFHU9O4WcewcqxZVbrRDWvXbH6ejepCEp3d6-izbuPKhg8Yfnshqya-sh8vyO4cJpJEvMepuVRk3DkgmcB7R3I_JKEnY03OeN5HH3Xt8GOm5aaelGo_pTPdAB1Tsx7lqJPfxyF2YmhPrTbIsMI01iOAgEvgBituqh0CD8JpPTgpXA_c3-n267KKFQg0XGerb2TrKtEM1Ipn8yg0J6qGsl7N7t8Mjp5oVmAfLyHzraUUxl5EehNRphui7TLp89aWuU0PQCFvA-BdeLC2mOd0z9hjLX2Wgcs2P9odEBz4hBq35wPqsiaMEDgym4wGofCWcIGsVDnouNKT-V69irviq9T_s1UgdWqyQNv7vqu-Zzvzm39aLvxb_93sxnQeRhIitc3Fh0uW1m6-EYxYN4uwL_DYdbMCq9l4WkzA0eDWJZe9OWwnuBaAF-0J7IVdNM_bnhVhZLF8oSHgOzFKZVTynbjE3S7MiBBkdg==",
-   "price": 25200,
    "rocket": true
   }
  ],
