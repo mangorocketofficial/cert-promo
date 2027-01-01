@@ -1,61 +1,61 @@
 {
  "version": 1,
- "generated": "2026-12-31T10:44:51+00:00",
- "coupang_updated": "2026-12-31T10:44:51+00:00",
+ "generated": "2027-01-01T16:38:23+00:00",
+ "coupang_updated": "2027-01-01T16:38:23+00:00",
  "coupang": [
+  {
+   "id": "cp-9889383534",
+   "kind": "coupang",
+   "title": "에듀웨이 2027 무료특강 기분파 이용사 필기 이용사필기, 에듀웨이",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9889383534&itemId=29630866111&vendorItemId=90048887225&traceid=V0-153-0d76b70494457b52&clickBeacon=c496ae50-0601-11f2-9ba0-bcf2e4d0707e%7E3&requestid=20270102013826441035777723&token=31850C%7CMIXED&pt=1&slot=1",
+   "image": "https://ads-partners.coupang.com/image1/GpeBJdGwWBvJWozMGuKi0DJTqIfpV1_-wYp8lqhu-ov7r0bq0Ne9964YwKFchV54IM4FYduo0cBAtOrO_Ej7xmx_kMLGN-VL56aVf4qxqHDDvLelhCAt2NRkvdXu7KLxVl522Jfu7Jtpi3wThD4Fe1FOuE5o3vMUnM9bUvZeLeg6Jj3xKnhoVtTpX1XsOopxQ_c2r87RpiJGs6qCqbBBddXGhGhjjDMHUJMZFYuZa25XvZZqNgMHqf0vg5cktdkiwX6ZeUtx2oBblkLeCyqgpduAq9li-9ObSxdBeSm8SwgG-q7aWD9dCOIcEaFVGpUcne4iIfSHVsgKi-ZBugynJtXOdy39QO5kuZur5E-cChX7zR8Hv2y6PfnIXH0HiVmJM9CGXStPCm7QQwKxEU6lxm9q1gyrTwhabs5aht0wFiY8Vf4bfu13VNBsvnBt7Jm2glHFJeQXNGOfqI1ZoDrHqTUZsCle_jqC6QzYPxfyUO8NQCf9DeO7M3xlUbKascWyGhMGy2yxKq6ru6fAabbYXftc2f7hw7otU3uwjGombu1gNw==",
+   "price": 22500,
+   "rocket": false
+  },
+  {
+   "id": "cp-9887874539",
+   "kind": "coupang",
+   "title": "[전자책] 2026 시대에듀 Win-Q 이용사 필기 단기합격, 시대고시기획",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9887874539&itemId=29626327686&vendorItemId=96527547031&traceid=V0-153-624f268b43359e12&clickBeacon=c496ae50-0601-11f2-ad7a-4b58999c830a%7E3&requestid=20270102013826441035777723&token=31850C%7CMIXED&pt=1&slot=2",
+   "image": "https://ads-partners.coupang.com/image1/jAg6E0oXqTZm6291jEljqiDJzGjCuq6yqLMBqhPNn_LlJgi8fiYvsupR88Kms_OZYqVo0v8yUtKEFkgLCKJb9tyTX9bbCm-ONHd3vM3-4qv3TbKri4el740UkCVIOBmvtYovZW8_2SQ96PfqOuuMlpswblEf0UKipDioRnqZ5cluAcXwuN9vyDmG08rSRRrn4cP8GlWQrrrcu97UZFWeGUA4lG-9kOvb4CUPJzgaoV_cD1NEgjtcRKS92x5owADlrOCb8oZwaPy6dopYGiyc9NRd5X4QvrllbKSf9T81o55rCmxSyPe6PaBru_3T0Zqj9l3FEPBZJ6qjjwOrBQGVX47L3enAe-jSmCVgfMeq__ICXI2qfI8h5sKu__cGXbMyue0Ao2a5ij72STxvrAxdSMVfUNHjyvEIqo1qwvwOh8Jqc0rk1Rs_V3s6YhRw3BCuY_tx3KYZshPW40HRtz5y-rwTCcFcN46zTtTKkgz3_7bALWPKTIlQUcgGdW4vaTbY4dVzJKAjUJcYIeOtbPoF_WrEBEX2kqkl3IODFM_wKKnm",
+   "price": 16380,
+   "rocket": false
+  },
   {
    "id": "cp-9753132820",
    "kind": "coupang",
    "title": "2027 기분파 이용사 필기(동영상 강의 제공)",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9753132820&itemId=29203427605&vendorItemId=95978577507&traceid=V0-153-c829a3143021dfab&requestid=20261231194454703073955257&token=31850C%7CGM&pt=0&slot=1",
-   "image": "https://ads-partners.coupang.com/image1/HasQx18a2NPpf6B5HZdpz9aEBacV0UIOxfuC6bIP1DzjDataDckotpLhUYV2I7loFQc_brYzBs7FQqxvwnIVCtXxbUSsBW49eAyed63hUH8KmZd2VkKDESQ3Q4B7ckx6ArdUOcafq-hjdZRcXQbDpxjTO5gAwatclAwg6gmVpCLDKfIml9_UWGJnwXMLr7njOR4BVmBaS0dFWk-OAQmH_OlX1aIdJ2vA8bYfo3epIvLs-Ya53VsBi6m33LzCKF5-c1chYPUpHIWNLI8jLP8H-i1pYOQKvrkcKZi-MsJ853OAsK6afLbMj7VfeaJTGY4WMOEmBYQYAsfrg2b8KAnTi1z2RLMGz04JllgLA2S6dXraJJsiYQz-j__TVGhiLfOXXYm3Avg8ewh4piHJQK6btrRPvINkvBc_3RrhZnOMvOa76s0OD4vn9zskl7e7MBsX9fwu59HxjslPnRnBHFi3GZP3CUGffEzjrU_TBETlGnL9Y5Q3F-dIb_QmRBcvRDyalrfeS1rzI56PqKn6OG7regCUTVUrCQCQ8lo=",
-   "price": 22500,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9753132820&itemId=29203427605&vendorItemId=95978577507&traceid=V0-153-c829a3143021dfab&requestid=20270102013826441035777723&token=31850C%7CMIXED&pt=0&slot=3",
+   "image": "https://ads-partners.coupang.com/image1/mGr6M2aqq8tZ-jEUmFkikgbi4Oc1BtXWLrnSe--IG49fNZNNRrieSXiDwV87bft19PAZZ4ImskR_11gYJxGb1MEHXXmc_orMHLnRId0fQXO8FQwA4HbBQ4RWfFcdBGqrpfYkED10ny2EwdwNjJbsc1T65sUF7LI_ZHN0uzn3--IHY80DKDNJOCxbl9l5ftJmuEt1cqvqm3susaRu9PBZDxPma77PBgtUPUTZAnK5G2VztFYNL_2agDwQAEM6_nsrxv1S_jmmclfVetlUiBn5BG-6nu1jnENgr1rJBuTrLlcQOV4NKRfFg-vCu5CJQFi8k4q3eXrMnLAObqd4RbiztM7ZChbKUuNqtMe0f6M77Zpn3PS4t3Sj5LROcHqCD3I8atxKOsC8HT01x8I6h3EqwvNT7vuMEpxqNtbfklDlBTiF67IdIaJvBWISe4rLXDH3GX04Kw7HJ3n7stBg6Tvesgh8tYeLM-2CfWU0qGqWgFHNWSJBFoXeTkxBBrwREEUBVf8VeyiB7wOWpb8O4qAtISNGEgJE5CMgpgmc",
+   "price": 22500.0,
    "rocket": true
   },
   {
    "id": "cp-9853253289",
    "kind": "coupang",
    "title": "2027 이용사 필기 10개년 기출문제집 무료특강",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9853253289&itemId=29513433623&vendorItemId=96420414544&traceid=V0-153-1a38c23d5108e13c&requestid=20261231194454703073955257&token=31850C%7CGM&pt=0&slot=2",
-   "image": "https://ads-partners.coupang.com/image1/e486tA98rleCfpmFe6zkaumOSDMF3ShZPLjmEw1IR8dARV5bP-Kwg-RBRahJMYaCVVczuGFUqu4hSU1LQvPxSPoFdGxHL7qeSDJnd4I6TT_NBHtSZNmYGFu37mNUtyW5tPAiBtD7ydtZhYPCzbs2Wnt9YSw9UX1zdttvP_5vGH_xXgok6ubyTksmfQyLMLAQJ-5gwMoqrrD98zF4zZRfHpEuEzTI7uxJyg8vePs-01wNMt8OZ8me4lmj3iZKsJf4jGbGrH4_dVNUnhP7Mr7643xI1_dLdWBDkpiqdX5ctw6nb2pYZpojHm615vbaUTnQrYIHfyQWVAwKHUcXVePkmQ_8ZpB3CLGmgjMPZSrEdoL1zEGhfo6McjJ8K3pxhQo3HWQMlbbms6PXqxeotTlONpB23bI3prALrp1umFLSMN0SBComP4WTjfhzlD3yaQC63NEXH9qVff2u_uhwf9Kd6jPxdzrlQ-I9Vq7HQKBBtT_Nl3tumzDh5XTlSm-XLp2HXqyqZqkkdQjes1MY30XYNbU0vIMEbRGLrg==",
-   "price": 16200,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9853253289&itemId=29513433623&vendorItemId=96413553705&traceid=V0-153-1a38c23d5108e13c&requestid=20270102013826441035777723&token=31850C%7CMIXED&pt=0&slot=4",
+   "image": "https://ads-partners.coupang.com/image1/7JsCrZGKLAefTnXJ7FhnoaZ7GuHQ-lD-TvzOA6s8XC9neM3OHA5zaXE5uNX8x1c7B163OiQzW75VPD0zHioNv5r0sPiBmQUgI5N6kaqlMfJLTHk-UQlXIzX_Q-BEzc76KIV4_3jLvFIDAE6_hHmh_iDIMvUq-k2Wl3c_T32TK3TdFWHd1aFG8vccYve1gDE-3hoOeKeTN93n0y22R1_cdELzoYN2yRoRxgqgGR8duXOcAMwucLL9HXyxaWmQZl2Zgc1GqwNhh2jXyXdHX9eMIHKuPOutH9oZQ1gEH35UGTs7DgnbRXGXWl-eQfrv0Q0Yc52mMp6ghuFolQnbU7FxasAnP9fWbsf0w0utgfcRt5zMtK-2FPaMB3qPVFbkEqVGQ4-GwsfYduoptpRS-NgOjNQ--VvWMmw8WOQcpoZPZo0GLMv6sC8kDNiDOQHTfGZW_5oBunRYQiBYrXDzs9SYDzYniiIogTrfAAL1XKPY3q23O0__t1xcHoardzmTZJ_9JPlub6PgDP2yU4r_GPVDeUfiIy32hvBa6DQ2hS5-xLsdIC4Lh1poc5H0CQ==",
+   "price": 16200.0,
    "rocket": true
   },
   {
    "id": "cp-9787232760",
    "kind": "coupang",
    "title": "2027 딱!! 한권으로 끝내주는 이용사 필기·실기 시험문제 이용장 포함",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9787232760&itemId=29303558614&vendorItemId=96234654166&traceid=V0-153-65158c40b8a82e9c&requestid=20261231194454703073955257&token=31850C%7CGM&pt=0&slot=3",
-   "image": "https://ads-partners.coupang.com/image1/GHvGtJtQuhyWYIxAGLp6y3R91CSZ3__M-xDKX5_w1zoHxaL03kXHNDFnH_cCou9TxuAZ85MZj3-YbhBXk6QSfdH9qJsfvDg0n-CyMCqZG2BUbN-_wIQZ2Fk2Ry1Un0Vd96NYoLNRchtlze_AmZPGzssUXDMrh69vWYkeG437aVtm8uiRJdQYjKflNpNNbASiXyK6M7tKcaidHlYovJhomm44bmV0IVsZ9zmRvgomSXmpi1GmlmMnMy00Ino-DnzJwk5XKcAohL4q7nIAmzion_WUYwZN18XaaqwJygyh_V2tMxOCSAy1k3b95jD6LTlEfY50o9ac5y4ekPHsR4I22ngXx_4PvV8pLX9RhMfS-vfBOWA-u1m95rheOGbR2UnTowUE4-k2IrNvM-eSgX-Wvs2Zni9G68gh45tIxgRc0D4iZvX-XPG0B9vHDemhLPcAO2xh4i79SN5f6kbsUk9MYPyuTZim2-8_-saVORnNSKo3fVsCD0eSOmrJlq2FQqDRdozrm1gORYRR9RhNhacr8lHb4X63Ms4a",
-   "price": 25200,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9787232760&itemId=29303558614&vendorItemId=96234654166&traceid=V0-153-65158c40b8a82e9c&requestid=20270102013826441035777723&token=31850C%7CMIXED&pt=0&slot=5",
+   "image": "https://ads-partners.coupang.com/image1/H9e4kkB0rotnYDASHy-pGZLt-HYTsXtckLrQUHXez7AcCbCw5hHxD7_MTlxtfNArq7wOzMPNw5sy-ilxY2UkjBzS6D3NMbQ8rUEx3qps0qDl33CRbC6trc4YciIns4beFkFy4E9okdmnAlulVMcNq0XkN2prthEkOLo7ssD4GASTV96Im_Od70rTa0pMK4fpL-fHASES8qHurJ_yw0YS2YIBSJxrrahK1kvLMTO_bkOoOxAx_2Bh6SxBcCD6mRuN2Kp-qpwcOn529yyw4fUCdtfGhi0bP_sG6kSsrnldK2DhKNK29s-2VQaWo1g9-Muf7Udqe5CWUjfuocBRT8Et6xq2yGPLrjrvI3WPb2kQLiDTTeiMPE6JbyVGd5qfM3YYtr_EyBu214And-M0Gm8TyNPSMLe-3FhCsiyN91mQb0fg0MonqVtLlnH7j0APrZbtOSITErOQ8FBD1TLg7oMWEM6jCq0CpLdWtvFvoa0wgj-JJRH-2BHYjRr6FBS65i5Iha-QIYLl_HHQ-z46dEKX5HrRrhi1AZZ9looPaw==",
+   "price": 25200.0,
    "rocket": true
   },
   {
    "id": "cp-9268225694",
    "kind": "coupang",
    "title": "2026 딱!! 한권으로 끝내주는 이용사 필기·실기 시험문제 이용장 포함",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9268225694&itemId=27428557463&vendorItemId=94413819114&traceid=V0-153-7af2b66322c9d903&requestid=20261231194454703073955257&token=31850C%7CGM&pt=0&slot=4",
-   "image": "https://ads-partners.coupang.com/image1/Bhfd7Jqb2e-tZgROBh9lEsWQ6zl8Y1NuXgZLgqr2HNMoUJ1ejTLPt1ZW2bKmgjUYflvhIcvueINm8wdZleSzHFXmrsMiaP2xJgYTws3h7yWRazwGqZRzulY3pS2vQWfucOgE803TBBVRoUHVXukODZgSaWaDQnCOj0yxn7VMH7wF0Q7K8jEDl6StC2JJhq-X4pkJEY-HFlsvcbt_8XdE_ZeFZKy5ofMdCoqyAnAxvFU-wDaL4DcqsiZYCbHjKnAEOrsm1WJGrRaqqdEoNE3xYRDbtPD455bDJ3WXqS8rRVLouXPGmOEGxj3d-lcsjeMCWFDtG3WHYcwex6ZH8FkoJ-S-9_4r2k3BDaghiTF5gHm-iyyMutymES1eL1usN541PU0YYA9XrCi-ofgAmHiM_uCUy4fkek1K4qojQbPVIIG8Hy3v4MI7kmMzm1C73hlk4WKDUtaOG5QWmVKkWIE_W93W2QY6PsdhRHxYFRet0GlzUfpYilH65d9zIRofWu3iBWjAC-87WVbLGV_o8SSkZsPlbKCclzjDuA==",
-   "price": 25200,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9268225694&itemId=27428557463&vendorItemId=94413819114&traceid=V0-153-7af2b66322c9d903&requestid=20270102013826441035777723&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://ads-partners.coupang.com/image1/JI7dJJyJ0cMtVXoQJEHWmrMVvhkDEhH3Ux0lDuYoenU8G4_UwaXIkiJr_-hfKZB65nerC1hcAo7e_02s0jjy-5t4HVDEq3GP-72usf_WyZzjo5MWg9bzUCdPhQCRM2lFUjPs-bVFYfphX2RqgDYToSJNDAKUpuWthWalZsXAJXY4qqbb9pwOWGGl6o9qp6jv5OzXvKF_17Un4uAdThns3DXD8QphYptcbXi7Tf1i9o23K01LrgBdpZooi0jtx2_NenGa3kOuU6ui1LMWNvoFvl32OR8VyIoLwuikjUxmyYToHIwX88SsxAqjpexWMsidpwn4nFCzhzmtGNIRFwvRQHD5IsZkDqWHbAwyoFA4IZluKrMzcvB7jwrKWbp9ZxpkZO-75zr-oOcuKdpBnTqfLZH_GTTPAQ1xJ0Hv3uhcWVmyfmLEGeFbux9E82alF8W5Efte2vhjb84nl085JKyAxRVAzq8E3JG4K1T6giyupQ-fBqm1vIz9e1ftoN4BxnEGKd5La55nq8sTXO23I_Gh7gQQy67kVedw5xHz",
+   "price": 25200.0,
    "rocket": true
-  },
-  {
-   "id": "cp-9788671369",
-   "kind": "coupang",
-   "title": "2027 원큐패스 이용사(이용장 포함) 필기 실기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9788671369&itemId=29307607656&vendorItemId=96262677739&traceid=V0-153-d322bb085f0215d6&requestid=20261231194454703073955257&token=31850C%7CGM&pt=0&slot=5",
-   "image": "https://ads-partners.coupang.com/image1/iGzklorts7cMhhThiGLlLWa1Gvh5Q7ADVG3hGYgBjyevZJCQ_BTGSlxocvMXdnCAg_MjpncKWsXqAfrKdzeuP8WV6dRVhkfFg_qMyJVM0qCdCZt_zlos4aXQqfsU_ekvqpMuTDVOzUOV7mnJXlnMuKxFsl-H776AM1-3oPMh9fra8U3QD9javjFKGSbjxBr7aIWFQlcxMI4FZEfdoiOLjAK0KokNCeDs1bmSODStVvBCEwzL7gwABHVbiIEGZM3TPBt0FFZ4_4iGFePAX6S43ipOFshMesgJ4qnT0WsACaCLXAlvI9id5bGzip3gOBP2AFr4KLGmdOAwP5BO3gtxXQlDJD0vNbnQJzZx_3m2Z0ee8gcLzX7QXGfF3D7hy1HVn9zxRBhhR6VHV-9IFn6m4msdnvJyxS6HClNSt_xboFD1-DuPDWp0YsVCHZDRiDbiShghMZ3MErv87dOd_MTv4E9jtQiQzRd1gtEPIIkVhGJVqYheuAnZpD_I3EeG5ZLA5pq0ZCRnj8Xr5PFIcAYuKjdzr3r8jwwh",
-   "price": 26100,
-   "rocket": true
-  },
-  {
-   "id": "cp-9889383534",
-   "kind": "coupang",
-   "title": "에듀웨이 2027 무료특강 기분파 이용사 필기  이용사필기",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6663820&subid=barberapp&pageKey=9889383534&itemId=29630866111&vendorItemId=90048887225&traceid=V0-153-0d76b70494457b52&requestid=20261231194454703073955257&token=31850C%7CGM&pt=0&slot=6",
-   "image": "https://ads-partners.coupang.com/image1/-_I1BA0dbFPpESNu-4ll1y_aoXnHrSILF8RJm4VxXpClx9eaOon-mlsCnPUGw6hwHdhYIbUIrk2QqaMpWpa96zC18uy62UgwRl94_5HB_GAca9XPZVerGCUYj4dj48g83aKq1YQ6SGPQmuUURqNWgSezFH9Sqq1fb5LvSpLePQs0qA-Rycc2vKn3bANfDXuK1wSE3_lMNlw7ffKEULP7BgCN2MhrhA7uJMvwzB-udUSdogOGW_spds9XrrO3reZjJZGbjQQhH2-5DuQZUEbjIRex60JxEUBBk-lds_SbvZ1n5SX_M2JKqcAtlZR376FlWaO0qdSjCiKHsf2O3Tg0B3E4rhT4Xw6yzBtKkXWCwLxaLyg5gLI7tMYHnBhBa1pCkoOOvCt63sqXyg1LxjWN54xNzzM_oJShqN5K6ctnUiSWr_x0JhXOSjpLXQpjz8PQE_lvqG2weK794Eq67wclnLAmxgkdKS7bArTiiRVIIYBrMa2a6wvVeP7ui436J3qubkgeLC4fvV7EeJ6XB7-gcilFiXPnCzDR37A8pQjRCSrJDg9dZq5sB00=",
-   "price": 22500,
-   "rocket": false
   }
  ],
  "house": [
